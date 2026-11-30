@@ -1,0 +1,2086 @@
+{
+  "schema_version": 2,
+  "report_date": "2026-11-30",
+  "generated_at": "2026-11-30T08:06:16.280357Z",
+  "feed_build_at": "2026-11-30T07:43:24Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "This report covers 51 unseen announcements: 15 high priority, 20 related, and 16 low priority. Central themes include pressure and equilibrium measures, local and core entropy, fractal dimension, symbolic word complexity, and higher-rank or space-filling group actions. A paper by followed author Ruxi Shi studies periodic weak tilings of integers. Related entries include invariant tori, complex and geometric dynamics, invariant measures, and cocycle-based spectral results.",
+  "papers": [
+    {
+      "paper": {
+        "arxiv_id": "2611.35312",
+        "versioned_id": "2611.35312v1",
+        "title": "Growth rate of periodic points on closed foliated surfaces",
+        "authors": [
+          "Luis Hern\\'andez-Corbato",
+          "Alejandro Moreno-Becerra",
+          "Jaime Jorge S\\'anchez-Gabites"
+        ],
+        "abstract": "Let $M$ be a closed surface and $f\\colon M \\to M$ a $\\mathcal{C}^{1}$ map with isolated periodic points. If, in addition, $f$ preserves a singular foliation, the number of fixed points of $f^{n}$ is bounded from below, up to an additive constant, by its Lefschetz number. Therefore, $f$ satisfies Shub's conjecture.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.AT"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35312",
+        "pdf_url": "https://arxiv.org/pdf/2611.35312"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Periodic-point growth and Lefschetz numbers on closed surfaces directly concern topological dynamics.",
+        "tldr": "For a foliation-preserving surface map under the stated regularity and isolation assumptions, the authors give a Lefschetz lower bound for periodic-point counts and deduce Shub's conjecture.",
+        "problem": "Estimate fixed points of iterates of a \\(C^1\\) map of a closed surface that has isolated periodic points and preserves a singular foliation.",
+        "main_result": "The number of fixed points of each iterate is bounded below, up to an additive constant, by its Lefschetz number. The authors conclude that the map satisfies Shub's conjecture.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Topological dynamics of surface maps and periodic-point growth.",
+        "keywords": [
+          "periodic points",
+          "singular foliations",
+          "Lefschetz number"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35370",
+        "versioned_id": "2611.35370v1",
+        "title": "Box dimension of spiral trajectories near a degenerate focus of type $(m,n)$",
+        "authors": [
+          "Domagoj Vlah"
+        ],
+        "abstract": "We consider the family of planar polynomial vector fields with a degenerate focus of type $(m,n)$ at the origin studied by Huzak, Vlah, \\v Zubrini\\'c and \\v Zupanovi\\'c, and prove their conjectured formula for the box dimension of its spiral trajectories for all odd $m\\ge n\\ge1$ and all integers $k\\ge1$. In generalized trigonometric (weighted polar) coordinates the radial equation can be integrated explicitly, and the two coordinates of a trajectory decay like $\\varphi^{-p}$ and $\\varphi^{-q}$, respectively, where \\[ p=\\frac1{2mk},\\qquad q=\\frac1{2nk}. \\] Decomposing a trajectory $\\Gamma$ into successive turns, we prove the two-sided estimate \\[ N_\\varepsilon(\\Gamma)\\asymp \\varepsilon^{-\\frac{2+q-p}{1+q}} \\] for the minimal number of sets of diameter at most $\\varepsilon$ covering $\\Gamma$. The upper bound combines the length $O(j^{-p})$ of the $j$th turn with a cover of the inner part of the spiral by a rectangle. For the lower bound we use a fixed sector in the first quadrant in which the turns are graphs over the horizontal axis; there, consecutive graphs are at vertical distance of order $j^{-q-1}$. Consequently $\\Gamma$ is Minkowski nondegenerate and \\[ \\dim_{\\mathrm B}\\Gamma =\\frac{2+q-p}{1+q} =2-\\frac{1+\\frac nm}{1+2nk}. \\] The argument adapts the covering and separation estimates of Burrell, Falconer and Fraser for elliptical polynomial spirals, but does not require a bi-Lipschitz comparison with such a spiral; for $m=n$ it gives a new proof of the known isotropic case. In addition, for a scalar periodic equation satisfied by $z=r^{2mn}$ along a trajectory, we construct a finite-order normal form with constant coefficients $g_j$ and show that if $g_1=\\cdots=g_{\\ell-1}=0$ and $g_\\ell<0$, then $r(\\varphi)\\asymp\\varphi^{-1/(2mn\\ell)}$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35370",
+        "pdf_url": "https://arxiv.org/pdf/2611.35370"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Box dimension and Minkowski nondegeneracy of trajectories are central fractal-geometry interests, despite the ODE setting.",
+        "tldr": "The authors prove the conjectured box-dimension formula for spiral trajectories near the specified degenerate focus and show Minkowski nondegeneracy.",
+        "problem": "Determine the box dimension of spirals in the stated planar polynomial family for all odd \\(m\\ge n\\ge1\\) and integers \\(k\\ge1\\).",
+        "main_result": "With \\(p=1/(2mk)\\) and \\(q=1/(2nk)\\), the covering number is comparable to \\(\\varepsilon^{-(2+q-p)/(1+q)}\\). Thus the spiral is Minkowski nondegenerate with box dimension \\((2+q-p)/(1+q)=2-(1+n/m)/(1+2nk)\\). A finite-order normal form additionally gives \\(r(\\varphi)\\asymp\\varphi^{-1/(2mn\\ell)}\\) when the preceding coefficients vanish and \\(g_\\ell<0\\).",
+        "methods": [
+          "Explicit integration in generalized trigonometric coordinates.",
+          "Turn-by-turn covering and sector separation estimates.",
+          "Finite-order normal forms for a scalar periodic equation."
+        ],
+        "context": "Fractal geometry of degenerate-focus spirals; the abstract includes the isotropic case and comparison with elliptical polynomial spiral estimates.",
+        "keywords": [
+          "box dimension",
+          "Minkowski nondegeneracy",
+          "degenerate focus",
+          "spirals"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35398",
+        "versioned_id": "2611.35398v1",
+        "title": "Forecasting tipping times from data: extrapolation of critical transitions and uncertainty quantification",
+        "authors": [
+          "Davide Papapicco",
+          "Lauren Smith",
+          "Graham Donovan"
+        ],
+        "abstract": "The long-term behaviour of complex systems in ecology, biology and climate science can sometimes experience nonlinear excursions away from a regime of stable evolution around equilibria. These events, often called critical transitions or tipping phenomena, are usually associated with the loss of resilience of a given system to recover from external perturbations. Due to the potentially catastrophic repercussions that critical transitions can bring upon the sustainability of complex systems, a great deal of effort has recently being devoted in the characterization and early detection of tipping events from timeseries. In this paper we derive a fully data-driven pipeline for the accurate forecast of tipping times in complex systems. We combine a range of existing techniques in nonautonomous dynamics and statistical estimation for stochastic differential equations in a novel extrapolation scheme while providing accuracy and uncertainty quantification. Our aim is to provide an out-of-the-box methodology for prediction of critical transitions as well as the generation and collection of data to scientists and modelers. This pipeline relies on a series of assumptions, which we discuss throughout this paper, that provide an optimal observation protocol for the forecast of tipping times.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.PR",
+          "physics.data-an"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35398",
+        "pdf_url": "https://arxiv.org/pdf/2611.35398"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract centers on data-driven tipping-time forecasting and uncertainty estimation rather than the profile's entropy, dimension, symbolic, or group-action themes.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35444",
+        "versioned_id": "2611.35444v1",
+        "title": "A Takens Embedding under Stochastic Coordinate Erasure: Topological Reconstruction and Finite-Time Prediction",
+        "authors": [
+          "U Jin Choi"
+        ],
+        "abstract": "The number of surviving measurements does not determine the stability of state reconstruction. We study delay coordinates of a fixed dynamical system when the observed sensor indices can change at each sampling time. For a fixed $C^k$ diffeomorphism ($k\\ge 2$) of a compact smooth $d$-manifold without boundary and with no periods $1, \\ldots, 2L-2$, a common open dense set of observation maps yields an embedding for every known length-$L$ mask retaining at least $2d+1$ scalar measurements. The resulting dynamics on each embedded image are conjugate to the original dynamics. This assertion is qualitative: a mask can preserve injectivity while leaving state differences weakly observable. At a specified simple-spectrum periodic point, a sensor--phase rank test is necessary and sufficient for generic local immersion. We also bound retained state separation under specified independent sampling laws. Exact circle examples distinguish the probability of embedding from the probability of well-conditioned inversion. An executable torus example and a simulated nonlinear phase oscillator illustrate how different equal-budget sensor schedules change which forecast leads can be certified. A local dimension estimate can guide window design without certifying it. A whole-block torus control separates dimension estimation from mask-specific state identification. The bounds separate measurement, initialization, and model errors. No claim of exact conjugacy, calibrated coverage, or predictive superiority is made for a fitted model.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35444",
+        "pdf_url": "https://arxiv.org/pdf/2611.35444"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Topological embedding and conjugate reconstruction under changing observations directly connect to topological dynamics.",
+        "tldr": "A common open dense set of observations embeds every qualifying known coordinate-erasure mask for the fixed system. The abstract carefully separates this qualitative conclusion from stable inversion and fitted-model prediction.",
+        "problem": "Reconstruct a fixed \\(C^k\\) diffeomorphism, \\(k\\ge2\\), of a compact smooth \\(d\\)-manifold without boundary using changing sensor indices, assuming no periods \\(1,\\ldots,2L-2\\).",
+        "main_result": "Every known length-\\(L\\) mask retaining at least \\(2d+1\\) scalar measurements yields an embedding for the stated common open dense observation set, with conjugate image dynamics. At a specified simple-spectrum periodic point, a sensor-phase rank test characterizes generic local immersion. Separation bounds require specified independent sampling laws; no exact-conjugacy or predictive-superiority claim is made for fitted models.",
+        "methods": [
+          "Sensor-phase rank test.",
+          "Retained-state separation bounds under independent sampling laws.",
+          "Circle examples and torus and phase-oscillator demonstrations."
+        ],
+        "context": "Delay-coordinate reconstruction, observability, and finite-time prediction with coordinate erasure.",
+        "keywords": [
+          "delay embedding",
+          "coordinate erasure",
+          "conjugacy",
+          "observability"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35778",
+        "versioned_id": "2611.35778v1",
+        "title": "Bounded and unbounded solutions of asymmetric oscillations in the completely degenerate resonant case",
+        "authors": [
+          "Yaqi Liang",
+          "Xiong Li"
+        ],
+        "abstract": "This paper is concerned with the asymmetric oscillator $x^{\\prime\\prime}+a x^{+}-bx^{-}=f(t)$, where $x^{+}=\\max\\{x,0\\}$, $x^{-}=\\max\\{-x,0\\}$, \\(f\\) is real analytic \\(2\\pi\\)-periodic, \\(a\\) and \\(b\\) are two distinct positive constants satisfying the resonance condition $\\frac{1}{2}\\left(\\frac{1}{\\sqrt{a}}+\\frac{1}{\\sqrt{b}}\\right)=\\frac{n}{m}.$ The discriminant function is \\[ \\Phi_{f}(\\theta) = \\int_{0}^{2\\pi} C\\left(\\omega_{0}\\theta+nt\\right)f(nt)\\,dt, \\] where \\(C(t)\\) is the solution of $x^{\\prime\\prime}+a x^{+}-b x^{-}=0$ with $C(0)=1, C'(0)=0$. Li and Li \\cite{unbounded} proved the equation admits unbounded solutions whenever $\\Phi_f(\\theta)\\not\\equiv0$ and the zero set of \\(\\Phi_f\\) is nonempty. However, this result does not cover $\\Phi_f(\\theta)\\equiv0$. Moreover, Li and Li \\cite{unbounded} pointed out that, for \\(a=4\\), \\(b=1\\), and \\(f(t)=\\cos kt\\), \\(\\Phi_f(\\theta)\\equiv0\\) whenever \\(4\\nmid k\\), and left the corresponding boundedness problem open. Thus we will investigate the completely degenerate case and resolve the above problem, and finally obtain a complete classification: the equation $x^{\\prime\\prime}+4 x^{+}- x^{-}=\\cos kt$ admits unbounded solutions if \\(k\\in\\{1,2\\}\\) or \\(4\\mid k\\), whereas all its solutions are bounded if \\(k\\geq3\\) and \\(4\\nmid k\\).",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35778",
+        "pdf_url": "https://arxiv.org/pdf/2611.35778"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is boundedness and resonance classification for a forced asymmetric oscillator, without a central connection to the strongest interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35828",
+        "versioned_id": "2611.35828v1",
+        "title": "Periodic cycles of post-critically finite endomorphisms are either super-saddle or repelling",
+        "authors": [
+          "Van Tu LE"
+        ],
+        "abstract": "We prove that every multiplier of a periodic point of a post-critically finite endomorphism of $\\mathbb{P}^N$ of degree at least two is zero or has modulus greater than one. More generally, we extend the concept of post-critical finiteness to polarized endomorphisms of normal projective varieties (possibly singular), namely to the class of polarized endomorphisms admitting a branch boundary, i.e. a proper invariant algebraic set containing the singular locus and the branch loci of all iterates. We generalize the result on multipliers of periodic points to such maps, where the associated eigenvectors are considered on the Zariski tangent space. The core analytic ingredient is a boundary theorem for rotation discs. A maximal irrational rotation disc whose punctured image avoids the post-critical set has almost every radial limit in it. The centre of the rotation disc may be a singular point of the ambient space or in the post-critical set. This gives an analogue of the boundary property of Siegel discs in dimension one. When the map admits a branch boundary, it excludes rotation discs altogether. Independently, we prove a multiplier-transfer theorem for finite holomorphic semiconjugacies. It allows the inequalities of multipliers to be transferred through normalizations and finite quotients, including at singular points.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CV"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35828",
+        "pdf_url": "https://arxiv.org/pdf/2611.35828"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Periodic multipliers and exclusion of rotation discs provide a substantial complex-dynamical connection.",
+        "tldr": "For post-critically finite projective endomorphisms of degree at least two, every periodic multiplier is zero or has modulus greater than one. The authors extend the result to polarized maps admitting a branch boundary.",
+        "problem": "Control periodic multipliers for post-critically finite maps and their generalization to possibly singular normal projective varieties.",
+        "main_result": "The multiplier conclusion holds for post-critically finite endomorphisms of \\(\\mathbb P^N\\) of degree at least two and for the stated branch-boundary class, using Zariski tangent eigenvectors in the latter setting. A boundary theorem places almost every radial limit of the specified maximal irrational rotation disc in the post-critical set; branch boundaries exclude such discs. A separate theorem transfers multiplier inequalities through finite holomorphic semiconjugacies.",
+        "methods": [
+          "Boundary theorem for rotation discs.",
+          "Multiplier transfer through finite holomorphic semiconjugacies, normalizations, and finite quotients."
+        ],
+        "context": "Complex dynamics on projective varieties, including singular ambient spaces.",
+        "keywords": [
+          "post-critical finiteness",
+          "periodic multipliers",
+          "rotation discs",
+          "semiconjugacy"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35943",
+        "versioned_id": "2611.35943v1",
+        "title": "Growth of leaf counts and a logarithmic criterion for holomorphic first integrals of foliation germs",
+        "authors": [
+          "Fernando Reis",
+          "Bruno Scardua"
+        ],
+        "abstract": "For a non-dicritical germ of holomorphic foliation at $0\\in\\C^2$, we count the intersections of a leaf with a transverse sector outside radius $\\rho$, taking the supremum over all leaves. A non-constant holomorphic first integral exists if and only if, at each separatrix, some sector has sub-logarithmic counts along a sequence $\\rho\\to0$. For generalized curves, one separatrix suffices. This gives a sharp gap between bounded counts, determined by the multiplicities of a primitive first integral, and counts that grow at least logarithmically. The proof uses a sharp logarithmic threshold for periodicity in invariance groups of one-variable equivalence relations. We also give an explicit family of non-dicritical generalized curves, parametrized by homogeneous quadratic polynomials, whose leaves are closed off three smooth separatrices with trivial holonomy; a member of the family admits a non-constant holomorphic first integral if and only if a single linear condition on the coefficients holds, the family contains exactly two analytic types, and in the non-integrable type the leaf counts grow exactly like $\\rho^{-2/3}$. Finally, in the spirit of Suzuki's theorem on open equivalence relations, a germ admits a non-constant holomorphic first integral if and only if it is non-dicritical and the closure of the set of pairs of points on a common leaf is a proper analytic subset.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CV"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35943",
+        "pdf_url": "https://arxiv.org/pdf/2611.35943"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Leaf-count growth and periodicity criteria offer a conceptual orbit-complexity connection, although holomorphic integrability is the primary topic.",
+        "tldr": "The authors characterize holomorphic first integrals by sub-logarithmic leaf counts along a sequence of radii and also give an analytic-equivalence-relation criterion.",
+        "problem": "Detect non-constant holomorphic first integrals of non-dicritical foliation germs at the origin of \\(\\mathbb C^2\\) by transverse leaf intersections.",
+        "main_result": "A first integral exists exactly when each separatrix admits a sector with sub-logarithmic counts along a sequence \\(\\rho\\to0\\); one separatrix suffices for generalized curves. The abstract gives a gap between bounded and at-least-logarithmic counts, a family with non-integrable counts of order \\(\\rho^{-2/3}\\), and a criterion using the proper analyticity of the closure of the same-leaf relation.",
+        "methods": [
+          "Sharp logarithmic periodicity threshold for invariance groups of one-variable equivalence relations.",
+          "Explicit families of non-dicritical generalized curves."
+        ],
+        "context": "Holomorphic foliations, first integrals, and growth of transverse leaf counts.",
+        "keywords": [
+          "holomorphic foliations",
+          "leaf counts",
+          "first integrals",
+          "periodicity"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36365",
+        "versioned_id": "2611.36365v1",
+        "title": "Local against global dynamical entropies",
+        "authors": [
+          "Michael Blank",
+          "Maxim Polyakov"
+        ],
+        "abstract": "We study the relationship between the ``complexity'' of a dynamical system, defined by the classical Kolmogorov-Sinai metric entropy construction, and the ``complexity'' of its typical trajectories, defined by M. Blank's local dynamic entropy. A key feature is the narrowing (compared to the Kolmogorov-Sinai construction) of the choice of the family of admissible space partitions, which turns out to be related to the statistics of a specific trajectory. This approach is extended to the analysis of arbitrary sequences (which may not be included in any dynamical system).",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.PR"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36365",
+        "pdf_url": "https://arxiv.org/pdf/2611.36365"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The comparison of Kolmogorov-Sinai entropy with trajectory-local entropy is directly central to entropy theory.",
+        "tldr": "The paper studies how system-level metric entropy relates to local dynamic entropy of typical trajectories, and extends the approach to arbitrary sequences.",
+        "problem": "Compare classical Kolmogorov-Sinai complexity with the local dynamic entropy of individual typical trajectories.",
+        "main_result": "The abstract describes a restriction of admissible partition families linked to the statistics of a particular trajectory, and an extension to arbitrary sequences that need not belong to a dynamical system. A precise quantitative comparison theorem is not stated. Not specified in the abstract.",
+        "methods": [
+          "Kolmogorov-Sinai metric entropy construction.",
+          "Local dynamic entropy with a narrowed family of admissible partitions."
+        ],
+        "context": "Entropy theory and trajectory-dependent complexity.",
+        "keywords": [
+          "metric entropy",
+          "local dynamic entropy",
+          "trajectory complexity",
+          "partitions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36497",
+        "versioned_id": "2611.36497v1",
+        "title": "A Low-Dimensional SIR Model for Epidemic Propagation in a Network",
+        "authors": [
+          "M. Soledad Aronna",
+          "Mariana Bergonzi",
+          "Ernesto Kofman"
+        ],
+        "abstract": "We propose an extension of the classical susceptible--infectious--recovered (SIR) model that includes two additional compartments designed to capture the dynamics of disease spread across multiple interconnected cities or populated regions, while avoiding the high dimensionality and large parameter sets typical of network-based or agent-based approaches. Instead of explicitly modeling individual locations or mobility networks, we introduce aggregate variables that describe whether the epidemic has not yet reached, is currently active in, or has already passed through different regions of the spatial domain. This formulation allows the model to reproduce key qualitative features observed in aggregated incidence data, such as prolonged plateaus and multiple infection waves arising from asynchronous local outbreaks. The resulting system consists of five ordinary differential equations with a small number of interpretable parameters, providing a tractable framework for analytical investigation and numerical simulation. Our approach offers a parsimonious alternative for studying spatially structured epidemic dynamics when only aggregated data are available or when model simplicity is essential.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "q-bio.PE"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36497",
+        "pdf_url": "https://arxiv.org/pdf/2611.36497"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "This is an aggregate epidemic ODE model with no central entropy, fractal, symbolic, or group-action component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36577",
+        "versioned_id": "2611.36577v1",
+        "title": "A Discrete Curvature Action for Origami Dynamical Systems",
+        "authors": [
+          "Ryutaro Ichikawa",
+          "Mitsuru Shibayama"
+        ],
+        "abstract": "Nonuniform folded configurations in rigid origami can be described by a dynamical system governing spatial propagation between closed boundaries. In this work, we close the folded surface with oriented auxiliary faces and use the contribution of the creases and boundary edges to the signed total discrete mean curvature of the resulting polyhedral surface to construct a curvature action for two-dimensional dynamical systems of tubular origami. Using the Schl\\\"afli formula, we show that the differential of this action is expressed solely in terms of the input and output boundaries. The same construction applies to Maxwell origami tubes with unequal left and right edge lengths and no assumed rotational symmetry of the folded configuration, as well as to non-tubular polygonal Spidrons in which propagation proceeds inward with a change of scale. Under a local twist condition, the sequences of boundary angles that determine the overall folded shape are characterized variationally as stationary points of the discrete action with the endpoint angles held fixed. By imposing geometric constraints, we numerically construct origami surfaces with distinctive shapes, including knotted tubes, opening the way to the exploration of new folded configurations.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "cond-mat.soft",
+          "math.SG"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36577",
+        "pdf_url": "https://arxiv.org/pdf/2611.36577"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Discrete actions and a twist condition give a conceptual connection to variational dynamics; the abstract does not claim a thermodynamic variational principle.",
+        "tldr": "A discrete curvature action characterizes suitable origami propagation sequences as stationary points under a local twist condition.",
+        "problem": "Construct a variational description of the two-dimensional spatial propagation dynamics of folded origami configurations.",
+        "main_result": "After closing the surface with oriented auxiliary faces, the curvature action has a differential depending only on input and output boundaries. Under a local twist condition and fixed endpoint angles, boundary-angle sequences are stationary points of the action. The construction also covers the specified asymmetric Maxwell tubes and scale-changing polygonal Spidrons; numerical examples include knotted tubes.",
+        "methods": [
+          "Signed total discrete mean curvature.",
+          "Schlafli formula.",
+          "Discrete stationary-action formulation.",
+          "Numerical construction under geometric constraints."
+        ],
+        "context": "Discrete variational dynamics arising from rigid-origami geometry.",
+        "keywords": [
+          "origami",
+          "discrete curvature",
+          "variational action",
+          "twist condition"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36597",
+        "versioned_id": "2611.36597v1",
+        "title": "On the classification of volume-preserving Anosov actions by higher-rank lattices",
+        "authors": [
+          "Homin Lee",
+          "Amadeus Maldonado"
+        ],
+        "abstract": "Let $\\Gamma$ be a lattice in the higher-rank simple Lie group $G$ and let $M$ be a closed smooth manifold. Let $\\alpha:\\Gamma\\to \\textrm{Diff}_{\\textrm{Vol}}^{2+\\textrm{H\\\"older}}(M)$ be a $C^{2+\\textrm{H\\\"older}}$-volume-preserving Anosov $\\Gamma$-action on $M$, that is, there is a $\\gamma_0\\in\\Gamma$ such that $\\alpha(\\gamma_0)$ is an Anosov diffeomorphism. We showed that $M$ is $C^{2+\\textrm{H\\\"older}}$-diffeomorphic to an infra-nilmanifold and $\\alpha$ is $C^{2+\\textrm{H\\\"older}}$-conjugate to an affine action. If the action $\\alpha$ is $C^\\infty$, then $\\alpha$ is $C^\\infty$ conjugate to an affine action.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.DG",
+          "math.GR"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36597",
+        "pdf_url": "https://arxiv.org/pdf/2611.36597"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Rigidity and classification of higher-rank lattice actions directly match the group-action preference.",
+        "tldr": "The authors classify the stated volume-preserving Anosov lattice actions by smooth conjugacy to affine actions on infra-nilmanifolds.",
+        "problem": "Classify \\(C^{2+\\mathrm{H\\ddot{o}lder}}\\) volume-preserving actions of a lattice in a higher-rank simple Lie group on a closed smooth manifold, assuming that some action element is Anosov.",
+        "main_result": "The manifold is \\(C^{2+\\mathrm{H\\ddot{o}lder}}\\)-diffeomorphic to an infra-nilmanifold and the action is conjugate, with that regularity, to an affine action. For a smooth action the conjugacy is smooth.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Higher-rank lattice actions and Anosov rigidity.",
+        "keywords": [
+          "lattice actions",
+          "Anosov actions",
+          "affine rigidity",
+          "infra-nilmanifolds"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36712",
+        "versioned_id": "2611.36712v1",
+        "title": "The Local H\\\"older Exponent of Core Entropy",
+        "authors": [
+          "Jacob Kewarth"
+        ],
+        "abstract": "Here we study the local H\\\"older exponent of core entropy $h(M)$. For degree $d$ unicritical primitive majors $M$ we show the H\\\"older exponent equals $h(M) / \\log d$ whenever $h(M) > 0$. For multicritical majors we give an explicit counterexample to the relationship.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36712",
+        "pdf_url": "https://arxiv.org/pdf/2611.36712"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Core entropy and its local regularity are central entropy-theoretic topics.",
+        "tldr": "For positive-entropy unicritical primitive majors, the local Holder exponent is entropy divided by the logarithm of the degree. The paper gives a multicritical counterexample.",
+        "problem": "Determine the local Holder exponent of core entropy and the range of validity of the proposed entropy-degree relationship.",
+        "main_result": "For a degree-\\(d\\) unicritical primitive major \\(M\\), the exponent is \\(h(M)/\\log d\\) whenever \\(h(M)>0\\). An explicit multicritical major violates this relationship.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Core entropy and local regularity in unicritical and multicritical settings.",
+        "keywords": [
+          "core entropy",
+          "Holder exponent",
+          "unicritical majors",
+          "multicritical counterexample"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36932",
+        "versioned_id": "2611.36932v1",
+        "title": "Rigorous computation of norm exponents of real and complex self-projective IFS, with applications to circle packings, continued fractions and the Levitt--Yoccoz gaskets",
+        "authors": [
+          "Roberto De Leo"
+        ],
+        "abstract": "The norm exponent $s_N$ of a self-projective iterated function system (IFS) on $RP^d$ or $CP^d$ is the critical exponent of the series $\\sum_I\\|A_I\\|^{-t}$, where the $A_I$ are the products of the matrices, normalised by $|\\det A|=1$, that induce its generators. For $d=1$ and under the hypotheses of Bowen's formula, $s_N$ is twice the Hausdorff dimension of the limit set. We present an algorithm for the rigorous computation of $s_N$ to many digits. Our method builds on the method of Vytnova and Wormell and changes the way the computation is carried out in three respects: (1) the transfer operator is applied directly to the test function; (2) the discrete eigenproblem is solved by mixed-precision refinement; (3) the proof is run with a few extra digits and evaluates the test function from its Chebyshev coefficients, rather than from its values at the nodes, so that rounding has a negligible effect on the certified interval and the proof is up to ten times faster in our tests. These changes do not depend on the system: what a new system requires is its own error bounds. We apply the algorithm to five cases. We compute the Hausdorff dimension of the Apollonian gasket to 259 decimal places and that of the set $E_2$ to 17002 decimal places; the previous records were 128 decimal places (Vytnova and Wormell) and 200 (Pollicott and Vytnova). We compute to more than 1000 decimal places the dimensions of five sets of continued fractions with digits in an arithmetic progression and to $148$ decimal places that of the residual set of the separation-3 packing. Finally, we compute to 251, 58 and 27 decimal places the norm exponents of the semigroups that generate the Levitt--Yoccoz gaskets of dimensions 2, 3 and 4, which are also Baragar's exponents of the Markoff--Hurwitz equations in 4, 5 and 6 variables.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "cs.NA",
+          "math.NA",
+          "math.NT"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36932",
+        "pdf_url": "https://arxiv.org/pdf/2611.36932"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Certified Hausdorff dimensions of limit sets and norm exponents directly match fractal geometry and dimension theory.",
+        "tldr": "The paper develops a rigorous high-precision algorithm for norm exponents of real and complex self-projective iterated function systems, with certified dimension computations where the stated Bowen-formula hypotheses apply.",
+        "problem": "Compute the critical exponent \\(s_N\\) of the matrix-product norm series for self-projective IFS on real or complex projective space with generators normalized by \\(|\\det A|=1\\).",
+        "main_result": "For \\(d=1\\), under the hypotheses of Bowen formula, \\(s_N\\) is twice the limit-set Hausdorff dimension. The author reports dimensions to 259 decimal places for the Apollonian gasket and 17002 for \\(E_2\\), additional continued-fraction and circle-packing dimensions, and norm exponents for Levitt-Yoccoz semigroups. System-specific error bounds remain necessary.",
+        "methods": [
+          "Direct application of the transfer operator to a test function.",
+          "Mixed-precision refinement of the discrete eigenproblem.",
+          "Certified evaluation from Chebyshev coefficients with extra precision."
+        ],
+        "context": "Rigorous numerical fractal geometry, self-projective systems, circle packings, and continued fractions.",
+        "keywords": [
+          "Hausdorff dimension",
+          "norm exponent",
+          "transfer operators",
+          "certified computation"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36972",
+        "versioned_id": "2611.36972v1",
+        "title": "Classification of Higher Rank Codimension One Actions",
+        "authors": [
+          "Camilo Arosemena Serrato"
+        ],
+        "abstract": "Let $G$ be a simple, connected, non-compact, higher rank Lie group, with finite center(e.g., $\\operatorname{SL}(n,\\mathbb R), n\\geq 3$). We prove that any smooth and locally free action of $G$ on a closed and connected manifold $M$ of dimension $\\dim(G)+1$ is $G$-equivariantly and finitely covered by $G/\\Gamma \\times S^1$ for some cocompact lattice $\\Gamma \\le G$, where $G$ acts trivially on $S^1$. This is proved by showing all such actions have a $G$-invariant probability measure combined with work of Stuck and Zimmer. This gives a complete classification of all such actions. This result is in the spirit of the Zimmer program.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.GT"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36972",
+        "pdf_url": "https://arxiv.org/pdf/2611.36972"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Classification of higher-rank Lie group actions is directly central to the group-action profile.",
+        "tldr": "The authors classify smooth locally free codimension-one actions of the specified higher-rank simple Lie groups via finite equivariant covers.",
+        "problem": "Classify smooth locally free actions of a simple connected non-compact higher-rank Lie group \\(G\\) with finite center on a closed connected manifold of dimension \\(\\dim G+1\\).",
+        "main_result": "Every such action is equivariantly finitely covered by \\(G/\\Gamma\\times S^1\\), for a cocompact lattice \\(\\Gamma\\), with trivial action on the circle. The proof first establishes an invariant probability measure.",
+        "methods": [
+          "Existence of an invariant probability measure.",
+          "Work of Stuck and Zimmer."
+        ],
+        "context": "Higher-rank actions and the Zimmer program.",
+        "keywords": [
+          "higher-rank groups",
+          "locally free actions",
+          "finite covers",
+          "invariant measures"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37156",
+        "versioned_id": "2611.37156v1",
+        "title": "Differentiable invariant tori in nearly integrable Hamiltonian systems with $C^{2n}$ perturbations satisfying a Dini condition",
+        "authors": [
+          "Joachim Paulusch"
+        ],
+        "abstract": "We consider a Hamiltonian system with $n\\ge2$ degrees of freedom which is a small perturbation of an analytic, integrable and non-degenerate system. The frequency vector $\\omega$ of the unperturbed torus is assumed to satisfy a Diophantine condition with the smallest possible exponent $n-1$. The perturbation is $2n$ times continuously differentiable, and the moduli of continuity of its pure derivatives of order $2n$ satisfy a Dini condition, which is as such weaker than any H\\\"older condition. We prove that the perturbed system has an invariant torus with frequency $\\omega$, which is a continuously differentiable Lagrangian graph, and on which the flow is $C^1$ conjugate to the linear flow with frequency $\\omega$. In an earlier version of this result the torus was only shown to be continuous. The proof follows Moser's method of analytic smoothing; the analytic KAM theorem used in each step is proved in full, based on R\\\"ussmann's optimal estimate for the linearized equation.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math-ph",
+          "math.MP",
+          "math.SG"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37156",
+        "pdf_url": "https://arxiv.org/pdf/2611.37156"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Invariant tori and differentiable conjugacy under Diophantine assumptions give a clear connection to smooth and quasiperiodic dynamics.",
+        "tldr": "The paper obtains a continuously differentiable invariant Lagrangian torus for the specified nearly integrable Hamiltonian system with borderline differentiability and a Dini condition.",
+        "problem": "Preserve a torus of an analytic integrable non-degenerate Hamiltonian with \\(n\\ge2\\) degrees of freedom under a small \\(C^{2n}\\) perturbation, with Dini-continuous pure highest derivatives and frequency Diophantine exponent \\(n-1\\).",
+        "main_result": "The perturbed system has a \\(C^1\\) Lagrangian graph of the prescribed frequency, and its flow there is \\(C^1\\) conjugate to the corresponding linear flow. The abstract contrasts this with an earlier continuity-only conclusion.",
+        "methods": [
+          "Moser analytic smoothing.",
+          "An analytic KAM theorem based on Russmann's optimal linearized-equation estimate."
+        ],
+        "context": "Hamiltonian invariant tori at low regularity and Diophantine frequencies.",
+        "keywords": [
+          "invariant tori",
+          "Dini continuity",
+          "KAM",
+          "differentiable conjugacy"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37198",
+        "versioned_id": "2611.37198v1",
+        "title": "An Equivariant Approach to Topological Dynamics",
+        "authors": [
+          "Bernardo Rivas",
+          "Kaito Iwasaki",
+          "Ram Vasudevan"
+        ],
+        "abstract": "Computational topological methods for analyzing global dynamics suffer from the curse of dimensionality and, in efficient implementations, rely on restrictive topological conditions. These limitations make the methods difficult to apply to high-dimensional manifolds, including the state spaces of robotic systems. We extend a framework for latent dynamics to equivariant systems by taking the orbit space as the latent space. We learn the encoder and latent map from data using equivariant networks. Equivariant outer approximations then reduce the combinatorial computation to the latent grid. A bound on the latent prediction error modulo the group certifies that latent attracting blocks pullback to attracting blocks for the original dynamics. Under additional hypotheses, we reconstruct Conley indices in the original space from lifted index pairs. We illustrate the framework with learned models of an $\\mathrm{SO}(2)$-equivariant flow on the sphere and an $\\mathrm{O}(3)$-equivariant flow, and with a quadrotor model learned from full rigid-body trajectories under reduced attitude control.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37198",
+        "pdf_url": "https://arxiv.org/pdf/2611.37198"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Equivariant dynamics, orbit spaces, attracting blocks, and Conley indices directly connect group actions with topological dynamics.",
+        "tldr": "The authors use orbit-space latent dynamics to reduce equivariant topological computations and certify lifted attracting blocks from a prediction-error bound.",
+        "problem": "Reduce the dimension and restrictive topological requirements of computational methods for global equivariant dynamics.",
+        "main_result": "A latent prediction-error bound modulo the group certifies that latent attracting blocks pull back to attracting blocks of the original dynamics. Under additional hypotheses, Conley indices are reconstructed from lifted index pairs; those hypotheses are not detailed. Not specified in the abstract.",
+        "methods": [
+          "Orbit-space latent representations.",
+          "Equivariant networks and outer approximations on a latent grid.",
+          "Lifted index pairs for Conley-index reconstruction."
+        ],
+        "context": "Computational topological dynamics, equivariant systems, and learned robotic models.",
+        "keywords": [
+          "equivariance",
+          "orbit spaces",
+          "Conley index",
+          "attracting blocks"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37447",
+        "versioned_id": "2611.37447v1",
+        "title": "Stability analysis of coupled abstract systems with possibly unstable subsystem",
+        "authors": [
+          "I. V. Atamas",
+          "D. Ye. Kulish",
+          "A. A. Martynyuk",
+          "V. I. Slynko"
+        ],
+        "abstract": "We consider a two-component coupled system of differential equations with operator coefficients. In contrast to the well-known small-gain approach, we assume the presence of the exponential stability property of only one subsystem. We introduce a new concept of \"dominance\" of this subsystem, which allows us to find conditions on the exponential stability of a coupled system, and testing these on an example of infinite networks. The results are compared with a small-gain approach based on the Lyapunov vector function.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37447",
+        "pdf_url": "https://arxiv.org/pdf/2611.37447"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main subject is stability of coupled differential systems and small-gain comparisons, without a central connection to the strongest interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37572",
+        "versioned_id": "2611.37572v1",
+        "title": "On the Finiteness of Reflections in Minkowski Billiards in a Polyhedral Angle",
+        "authors": [
+          "Roman Barinov"
+        ],
+        "abstract": "We prove that in a Minkowski billiard in a polyhedral cone, that is a billiard in a polyhedral cone in a normed space with a smooth strictly convex norm, any billiard trajectory has only finitely many reflections off the walls. We also give an example of a billiard that admits a trajectory with arbitrarily many reflections.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37572",
+        "pdf_url": "https://arxiv.org/pdf/2611.37572"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Global restrictions on billiard trajectories give a conceptual connection to geometric dynamics, though the abstract has no entropy or symbolic result.",
+        "tldr": "Every trajectory in the specified Minkowski polyhedral-cone billiard has finitely many reflections, while an example permits arbitrarily many.",
+        "problem": "Determine whether billiard trajectories in a polyhedral cone in a normed space can reflect infinitely often.",
+        "main_result": "For a smooth strictly convex norm, every billiard trajectory has only finitely many reflections off the cone walls. The author also provides an example admitting trajectories with arbitrarily many reflections.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Geometric billiard dynamics in normed spaces.",
+        "keywords": [
+          "Minkowski billiards",
+          "polyhedral cones",
+          "finite reflections"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37638",
+        "versioned_id": "2611.37638v1",
+        "title": "On the dynamics of two vortices in a domain",
+        "authors": [
+          "Jacques F\\'ejoz (CEREMADE)",
+          "Qun Wang"
+        ],
+        "abstract": "We study the dynamics of two point vortices in a bounded, finitely connected planar domain $D$. The global structure of the energy levels is governed by two properties: the opposite of the Hamiltonian is strictly plurisubharmonic whatever the signs of the intensities, whereas the energy levels are compact only when the intensities have opposite signs. In the opposite-sign problem, every regular energy level is a closed, Stein fillable contact $3$-manifold, and almost every energy level carries a periodic orbit. In the same-sign problem, the energy levels have one end per boundary component of $D$, at quadruple collisions of the vortices with their images across $\\partial D$; yet the flow is complete, and these collisions are not even approached asymptotically. We then analyse three perturbative regimes --- near interior binary collisions, near the boundary of $D$, and near quadruple collisions, which we desingularize by a quasi-homogeneous blow-up --- and obtain in each of them periodic orbits and invariant tori carrying quasi-periodic motions. A dipole (opposite intensities) behaves differently: at leading order, it moves along straight lines and reflects on $\\partial D$ like a billiard ball, up to an explicit shift along the boundary. Finally, in the same-sign problem at high energy, the energy levels are of contact type and, when the Robin function has a single critical point (for instance in strictly convex domains), they carry a Birkhoff annulus of section, whose return map is a twist map.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37638",
+        "pdf_url": "https://arxiv.org/pdf/2611.37638"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Energy-level topology, periodic orbits, invariant tori, and twist return maps give substantial geometric-dynamical connections.",
+        "tldr": "The paper describes global energy-level structure and several periodic and quasiperiodic regimes for two vortices in a bounded finitely connected planar domain.",
+        "problem": "Compare two-vortex dynamics for opposite and same intensity signs, including collision and boundary regimes.",
+        "main_result": "For opposite signs, energy levels are compact; every regular level is a closed Stein-fillable contact three-manifold, and almost every level carries a periodic orbit. For same signs the levels are noncompact with the stated boundary ends, but the flow is complete and does not asymptotically approach those collisions. The authors also obtain perturbative periodic orbits and tori, and, at high same-sign energy with a single Robin-function critical point, a Birkhoff annulus with twist return map.",
+        "methods": [
+          "Strict plurisubharmonicity of the negative Hamiltonian.",
+          "Quasi-homogeneous blow-up near quadruple collisions.",
+          "Perturbative analysis near collisions and the boundary."
+        ],
+        "context": "Point-vortex Hamiltonian dynamics, contact geometry, and billiard-like dipole motion.",
+        "keywords": [
+          "point vortices",
+          "periodic orbits",
+          "invariant tori",
+          "twist maps"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37654",
+        "versioned_id": "2611.37654v1",
+        "title": "The dynamics of cyclic snap on polygons",
+        "authors": [
+          "Nicolas Jose Alvarez",
+          "Jiaxuan Chen",
+          "Anna Dietrich",
+          "Steven J. Miller",
+          "Uihyeon Lee",
+          "Max Weinreich",
+          "Chenzixi Zhao"
+        ],
+        "abstract": "We examine the limiting behavior of polygon cyclic snapping, an operation inspired by the midpoint iteration. We show that every N-gon converges under cyclic snap to a weighted sum of the initial vertices and that the rate of convergence slows asymptotically as the number of vertices grows.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37654",
+        "pdf_url": "https://arxiv.org/pdf/2611.37654"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "medium",
+        "relevance_note": "The abstract concerns convergence of a polygon iteration, without a central entropy, dimension, symbolic, or group-action theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37696",
+        "versioned_id": "2611.37696v1",
+        "title": "Collapse of propagation failure and explicit traveling waves for bistable lattice equations",
+        "authors": [
+          "Jakub Hesoun",
+          "Petr Stehl\\'{i}k",
+          "Jon\\'a\\v{s} Volek"
+        ],
+        "abstract": "The propagation failure phenomenon in bistable lattice equations connects spatial discreteness and weak diffusion to the large number of stationary patterns and the inability of waves to move. We show that there naturally exist bistable lattice equations that do not admit propagation failure for intermediate values of diffusion parameters. The collapse of propagation failure is connected with the existence of a continuum of pinned waves and a continuum of bounded nonmonotone stationary solutions. It also enables us to find explicit traveling waves of families of bistable lattice equations.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37696",
+        "pdf_url": "https://arxiv.org/pdf/2611.37696"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Traveling-wave existence and propagation failure in bistable lattice equations are the main subjects, with no central connection to the strongest interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37709",
+        "versioned_id": "2611.37709v1",
+        "title": "Bernoullicity of unique equilibrium measures and differentiability of the pressure",
+        "authors": [
+          "Tim Austin"
+        ],
+        "abstract": "Let $G$ be a countable amenable group, let $X$ be a subshift of $A^G$, and let $\\phi \\in C(X)$. According to the thermodynamic formalism, equilibrium measures for $\\phi$ correspond to supporting hyperplanes for the topological pressure functional at $\\phi$. As a consequence, $\\phi$ has a unique equilibrium measure if and only if the pressure functional is differentiable at $\\phi$ in the sense of Gateaux, meaning that all its directional derivatives exist at $\\phi$. This paper provides a corresponding characterization of when a unique equilibrium measure is Bernoulli, meaning that the resulting shift system is measure theoretically isomorphic to a Bernoulli shift. If $\\phi$ has a unique equilibrium measure, then this measure is Bernoulli only if the pressure functional is differentiable at $\\phi$ in the stronger sense of Fr\\'echet when we perturb $\\phi$ by continuous functions lying in a certain dense subpace of $C(X)$, where Fr\\'echet differentiability is understood with respect to a natural seminorm on that dense subspace. For a class of subshifts that we refer to as `d-bar-stable', this condition is sufficient as well as necessary. We derive this result via equivariant analogs of some transportation-entropy inequalities from the theory of measure concentration. We then illustrate it with applications to the d-bar-continuity of equilibrium measures as functions of parameters and to proving Bernoullicity for a class of equilibrium measures arising in statistical mechanics.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math-ph",
+          "math.FA",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37709",
+        "pdf_url": "https://arxiv.org/pdf/2611.37709"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Equilibrium states, pressure differentiability, amenable subshifts, and Bernoullicity are all central interests.",
+        "tldr": "The paper relates Bernoullicity of a unique equilibrium measure to stronger differentiability of pressure. The condition is necessary generally in the stated setting and sufficient for d-bar-stable subshifts.",
+        "problem": "For a subshift \\(X\\subseteq A^G\\) of a countable amenable group and \\(\\phi\\in C(X)\\) with unique equilibrium measure, characterize when that measure is Bernoulli.",
+        "main_result": "Bernoullicity requires Frechet differentiability of pressure along a certain dense subspace of \\(C(X)\\), measured with its natural seminorm. For d-bar-stable subshifts this condition is also sufficient. The abstract applies the characterization to d-bar continuity of equilibrium measures and to a statistical-mechanical class; definitions of the dense subspace and stability class are not given. Not specified in the abstract.",
+        "methods": [
+          "Equivariant transportation-entropy inequalities from measure concentration."
+        ],
+        "context": "Thermodynamic formalism for amenable symbolic systems and regularity of equilibrium measures.",
+        "keywords": [
+          "equilibrium measures",
+          "pressure differentiability",
+          "Bernoulli shifts",
+          "amenable groups"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37789",
+        "versioned_id": "2611.37789v1",
+        "title": "A power lower bound for the Hilbert numbers of planar polynomial vector fields",
+        "authors": [
+          "Jihao Liu",
+          "Chaoyang Qin",
+          "Xiaoming Sun"
+        ],
+        "abstract": "For every sufficiently large integer $D$ we construct a real planar polynomial vector field of degree at most $D$ with at least a constant multiple of $D^{2.221004}$ hyperbolic limit cycles. In particular, the Hilbert numbers grow at least like a power of the degree with an exponent larger than $2$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CA"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37789",
+        "pdf_url": "https://arxiv.org/pdf/2611.37789"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Quantitative production of hyperbolic periodic orbits offers a connection to smooth dynamics, although polynomial ODE cycle counts are the main focus.",
+        "tldr": "The authors construct planar polynomial fields with a superquadratic power lower bound on the number of hyperbolic limit cycles.",
+        "problem": "Give lower bounds for Hilbert numbers as the degree of planar polynomial vector fields increases.",
+        "main_result": "For every sufficiently large integer \\(D\\), a real planar polynomial vector field of degree at most \\(D\\) has at least a constant multiple of \\(D^{2.221004}\\) hyperbolic limit cycles.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Planar polynomial dynamics and quantitative limit-cycle counts.",
+        "keywords": [
+          "Hilbert numbers",
+          "hyperbolic limit cycles",
+          "polynomial vector fields"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.33224",
+        "versioned_id": "2611.33224v1",
+        "title": "Bistable waves and propagation success on hexagonal lattice",
+        "authors": [
+          "Jian Fang",
+          "Yifei Li",
+          "Yijun Lou",
+          "Jian Wang"
+        ],
+        "abstract": "Inspired by propagation phenomena occurring on media with hexagonal structures, we propose an idealized system of bistable reaction-diffusion equations posed on a hexagonal lattice, and investigate the existence and speed of traveling wave solutions. We establish a sharp criterion for propagation success (nonzero wave speed) and failure (zero wave speed), where the criterion is determined by an angle-dependent periodic threshold function and the ratio of two parameters in the nonlinearity. Moreover, the sign of the wave speeds is governed by the angle and the parameter ratio. Our results imply that the hexagonal structure and bistability significantly affect the propagation dynamics.",
+        "announce_type": "cross",
+        "categories": [
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.33224",
+        "pdf_url": "https://arxiv.org/pdf/2611.33224"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is propagation thresholds and wave speeds for bistable reaction-diffusion equations on a hexagonal lattice, without a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.34988",
+        "versioned_id": "2611.34988v1",
+        "title": "The Dynamics of Spectral Bias in Operator Learning",
+        "authors": [
+          "Conrad Ainslie",
+          "Ching-Yao Lai",
+          "Ashesh Chattopadhyay"
+        ],
+        "abstract": "Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the training dynamics of neural operators on the discrete Poisson problem and find that the bias is a property of the eigenbasis of the kernel that governs the training update, not of the wavenumber basis in which it is usually reported. A model that does not learn the operator retains its error in the eigendirections of this kernel with small eigenvalues, the rates at which training contracts the error. Under smooth forcing, which places little variance at high wavenumbers, every model, linear or nonlinear, has small eigenvalues along eigenvectors with high-wavenumber content. Under white forcing the linear models learn the operator, while the nonlinear models retain error in slow directions that depend on the coupling between training samples in the kernel and, for the GELU dense network, vanish when that coupling is removed. A representation that omits a set of modes has a zero eigenvalue for each of them. How the retained error appears in wavenumber then depends on how these eigendirections project onto the sine modes. When they are the sine modes, as for a spectral operator or a linear Fourier neural operator under smooth forcing, each wavenumber has its own rate and the error concentrates at high wavenumbers. When they are delocalized, as for dense networks under both forcings, the error has the same magnitude at every wavenumber. The spectrum of the true solution falls with wavenumber, so the relative error grows once the true solution drops below the error, and spectral bias appears without any mode being learned more slowly than another. The eigenvalues decide how much error remains and the eigenvectors decide where it appears in wavenumber. The high-wavenumber bias usually reported is this retained error seen in the sine basis.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "math.DS",
+          "nlin.CD",
+          "stat.ML"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.34988",
+        "pdf_url": "https://arxiv.org/pdf/2611.34988"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Training-kernel spectral bias in neural operator learning is central, rather than entropy, fractal geometry, symbolic dynamics, or group actions.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.34995",
+        "versioned_id": "2611.34995v1",
+        "title": "A scale-balanced variational physics-informed neural network for the inverse SEIR reaction-diffusion problem",
+        "authors": [
+          "Soumyajit Saha",
+          "Aniket Banerjee"
+        ],
+        "abstract": "Spatial epidemic models add a diffusion term to the SEIR equations to describe how an outbreak spreads across a region, where its coefficient, the diffusivity $\\lambda$, sets the speed of that spread. We ask how well $\\lambda$ and the transmission, progression and recovery rates can be recovered from noisy space-time data. The answer is uneven: the reaction rates are recovered correctly for clean data but $\\lambda$ is stubbornly hard, for two reasons we make precise. The compartments differ in size by orders of magnitude for a typical disease dynamics model, so an ordinary least-squares fit spends 99.94% of its effort on the susceptible population, and $\\lambda$ multiplies the Laplacian, so it is fixed by the curvature of the fields rather than their values, and any data fitting method can match the data closely while still getting that curvature wrong. The proposed scale-balanced variational physics-informed neural network (sb-VPINN) for the SEIR reaction-diffusion problem removes the first obstacle by rescaling each compartment, and the second by writing the dynamics in weak form, that is, integrating the diffusion term by parts against smooth test functions, so that only first derivatives are ever taken and the boundary terms vanish. Across five seeds, the weak formulation reduces the mean clean-data diffusion error from 50.35% to 13.72% in one dimension. Across all six noise levels, its mean reaction-parameter errors remain below 1.3%. Improved diffusion recovery relative to the scale-balanced strong form also persists on the two-dimensional square.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.QM",
+          "math.DS",
+          "physics.comp-ph"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.34995",
+        "pdf_url": "https://arxiv.org/pdf/2611.34995"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract centers on numerical parameter recovery for an epidemic reaction-diffusion model, without a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35155",
+        "versioned_id": "2611.35155v1",
+        "title": "Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks",
+        "authors": [
+          "Taheer Jooma Abbajee",
+          "Keegan Doig Anderson",
+          "Muaaz Bhamjee",
+          "Maria Vivien Visaya"
+        ],
+        "abstract": "A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on what these predictions inherit from the iterated map. If the reservoir has just received a periodic point of the map, its autonomous prediction one period later returns within a computable distance of that point. A global bound on the multistep prediction error depends on the Lipschitz constant of the map, a sharper local bound depends on the Jacobians along the orbit, and a residual bound shows that a periodic point of the autonomous reservoir is an approximate periodic point of the map. A Lyapunov-rate heuristic defines a practical prediction horizon. We validate the framework on the logistic map, the H\\'enon map, and a time-discretized Lorenz system, with 50 reservoirs per system. No proven bound is violated in 3.5 million admissible checks, whereas a negative control with reduced constants fails in 91% of its checks. The local bound remains informative for 1.8 to 3.3 times as many steps as the median global bound. For the two maps, the periodic orbits of the autonomous reservoir match every true periodic point of period at most four, with none spurious. For the Lorenz system, reservoir orbits of period 16 lie within $8 \\times 10^{-4}$ of the shortest periodic orbit of the discretized flow.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.LG",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35155",
+        "pdf_url": "https://arxiv.org/pdf/2611.35155"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Periodic-point approximation and orbit-dependent error bounds connect learned models with smooth dynamics; the abstract distinguishes proven bounds from heuristics and experiments.",
+        "tldr": "The authors derive multistep and periodic-point approximation bounds for autonomous echo state networks, alongside a heuristic prediction horizon and numerical checks.",
+        "problem": "Determine what autonomous multistep reservoir predictions inherit from a map when training used only one-step prediction.",
+        "main_result": "The abstract gives a global Lipschitz-based bound, a sharper orbit-Jacobian bound, a one-period return estimate after receiving a periodic point, and a residual bound relating reservoir periodic points to approximate map periodic points. The Lyapunov-rate horizon is a heuristic. Numerical observations for logistic, Henon, and discretized Lorenz systems are reported separately from the bounds.",
+        "methods": [
+          "Lipschitz and orbit-Jacobian error estimates.",
+          "Periodic-point residual estimates.",
+          "Numerical reservoir experiments and a reduced-constant negative control."
+        ],
+        "context": "Reservoir prediction of iterated dynamical maps and periodic orbits.",
+        "keywords": [
+          "echo state networks",
+          "periodic points",
+          "error bounds",
+          "prediction horizon"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35276",
+        "versioned_id": "2611.35276v1",
+        "title": "The converse of Kra's theorem",
+        "authors": [
+          "Paul Apisa",
+          "Juliet Aygun",
+          "Dmitry Novikov",
+          "Andrew Zimmer"
+        ],
+        "abstract": "A conjectured converse to a theorem of Kra states that a Teichmuller disk is a holomorphic retract of Teichmuller space if and only if it is generated by a quadratic differential whose zeros are even order when not at punctures. We prove this for all Teichmuller spaces of punctured spheres and tori with the only possible exceptions coming from the ornithorynque Teichmuller curve. In general, we show that the conjecture holds on a full measure set of all strata of quadratic differentials with five possible exceptions.",
+        "announce_type": "cross",
+        "categories": [
+          "math.GT",
+          "math.AG",
+          "math.CV",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35276",
+        "pdf_url": "https://arxiv.org/pdf/2611.35276"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Teichmuller-space retract rigidity provides a conceptual geometric-dynamical connection; no entropy or dimension conclusion is stated.",
+        "tldr": "The authors prove large parts of the conjectured converse to Kra's theorem, retaining the explicit possible exceptions in the abstract.",
+        "problem": "Characterize Teichmuller disks that are holomorphic retracts by even-order zeros of their generating quadratic differentials away from punctures.",
+        "main_result": "The characterization holds for all punctured-sphere and punctured-torus Teichmuller spaces, with only possible exceptions from the ornithorynque Teichmuller curve. In general it holds on a full-measure set of all quadratic-differential strata with five possible exceptions.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Teichmuller geometry, holomorphic retracts, and quadratic differentials.",
+        "keywords": [
+          "Teichmuller disks",
+          "holomorphic retracts",
+          "quadratic differentials"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35346",
+        "versioned_id": "2611.35346v1",
+        "title": "Okada Mochizuki buffering lattices and strain invasion in epidemic reaction networks",
+        "authors": [
+          "Florin Avram"
+        ],
+        "abstract": "An Okada Mochizuki buffering structure is a set of species whose own rates, when perturbed, leave every equilibrium concentration outside the set unchanged; these sets form a distributive lattice. We ask when such a lattice protects a quantity of epidemiological interest, namely the invasion threshold of a competing strain. Our main example is a fourteen species two-strain model with two host groups, in which three maturation modules sit inside the infection loop, so that no subsystem carrying the thresholds is autonomous. Its resident- face lattice has six elements and is not a chain, and its two incomparable maximal buffers separate the rate perturbations that cannot move the strain invasion number from those that can. The largest buffer disjoint from the invasion relevant coordinates certifies ten rates, varied independently and including nonlinear catalytic conversions; the one branch the lattice does not protect produces an explicit threshold crossing. Uniform permanence of both strains survives nine of those rates at once. For the same model we ask what unequal maturation release rates cost. The positive resident equilibrium stays unique for every catalytic coefficient and every pair of release rates, so the obstruction is dynamical, not algebraic. Global attraction on the resident face, hence permanence, is proved on two explicit regions, neither containing the other: one makes the resident system cooperative, the other rests on a small-gain estimate that needs no sign condition and allows arbitrarily large catalysis. For comparison, a twenty-compartment two-patch model with selective vaccination and staged immunity has a buffering lattice of 83 elements, of which 81 are proper and nonempty. Adding reinfection reactions one at a time shrinks it to 47, then 11, then 3.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.PE",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35346",
+        "pdf_url": "https://arxiv.org/pdf/2611.35346"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main results concern epidemic reaction-network buffering and invasion thresholds, without a central entropy, dimension, symbolic, or group-action theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35390",
+        "versioned_id": "2611.35390v1",
+        "title": "Periodicity of weak tilings of integers",
+        "authors": [
+          "Jialun Li",
+          "Ruxi Shi"
+        ],
+        "abstract": "We prove that every finite set of integers admitting a weak tiling $x$ with $x(0)=1$ also admits a periodic weak tiling with the same value at the origin. The periodic tiling is obtained by retaining only the root-of-unity frequencies of $x$. The proof combines Galois filtering with positive semidefinite matrix estimates; an alternative argument uses harmonic extension on a strip. We deduce periodicity of normalized positive-definite weak tilings and recover the rationality theorem for finite spectra. An example shows that normalized weak tilings can be nonperiodic, even though their sets of points attaining the value $1$ are always periodic.",
+        "announce_type": "cross",
+        "categories": [
+          "math.CA",
+          "math.DS",
+          "math.NT"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35390",
+        "pdf_url": "https://arxiv.org/pdf/2611.35390"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Followed author Ruxi Shi is a frozen watchlist match, requiring HIGH PRIORITY; periodic weak tilings also connect to the user's periodicity interests.",
+        "tldr": "Every finite integer set with a normalized weak tiling admits a periodic weak tiling normalized at the origin. This does not assert that every normalized weak tiling is itself periodic.",
+        "problem": "Given a finite subset of the integers and a weak tiling \\(x\\) with \\(x(0)=1\\), determine whether a periodic weak tiling preserving that normalization exists.",
+        "main_result": "Retaining only root-of-unity frequencies produces the desired periodic weak tiling. The authors deduce periodicity for normalized positive-definite weak tilings and recover rationality of finite spectra. They also exhibit nonperiodic normalized weak tilings, although the sets on which they equal one are always periodic.",
+        "methods": [
+          "Galois filtering and positive semidefinite matrix estimates.",
+          "An alternative harmonic-extension argument on a strip."
+        ],
+        "context": "Weak tilings of integers, periodicity, positive definiteness, and finite spectra.",
+        "keywords": [
+          "weak tilings",
+          "periodicity",
+          "root-of-unity frequencies",
+          "positive definiteness"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": [
+        "Ruxi Shi"
+      ]
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35428",
+        "versioned_id": "2611.35428v1",
+        "title": "From Jacobi and Lie to tensor invariants: two-term complete systems and Poisson geometry",
+        "authors": [
+          "A. V. Tsiganov"
+        ],
+        "abstract": "A smooth involutive distribution $D\\subset TM$ is integrable which allows us to construct global tensor invariants of the flows associated to a vector field $X\\in D$. The corresponding scalar conserved quantities may be multivalued functions on $M$. As an example we consider the case rank$ D= 2$ in detail.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35428",
+        "pdf_url": "https://arxiv.org/pdf/2611.35428"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Global flow invariants and involutive distributions offer a connection to geometric dynamics, although no entropy or symbolic result is stated.",
+        "tldr": "The paper constructs global tensor invariants of flows from smooth involutive distributions and treats rank two in detail.",
+        "problem": "Construct tensor invariants of the flow of \\(X\\in D\\) for a smooth involutive distribution \\(D\\subset TM\\).",
+        "main_result": "Integrability of the distribution allows construction of global tensor invariants. The corresponding scalar conserved quantities may be multivalued; the abstract develops the rank-two case.",
+        "methods": [
+          "Integrability of smooth involutive distributions."
+        ],
+        "context": "Geometric integrability and conserved tensors of flows.",
+        "keywords": [
+          "involutive distributions",
+          "tensor invariants",
+          "conserved quantities"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35528",
+        "versioned_id": "2611.35528v1",
+        "title": "Acceleration and Gap Collapse: Effective Dispersion in Quasiperiodic Schr\\\"odinger Operators",
+        "authors": [
+          "Xianzhe Li",
+          "Duxiao Wang",
+          "Zhenfu Wang",
+          "Qi Zhou"
+        ],
+        "abstract": "We answer Avila's acceleration problem \\cite{Avila15} for Diophantine frequencies. Consider analytic perturbations of $2\\lambda\\cos(2\\pi Nx)$, with $N\\geqslant2$ and $\\lambda>1$. For each direction outside a finite union of proper closed real linear hyperplanes, every sufficiently small positive amplitude realizes all accelerations $1,\\ldots,N$, each on a spectral set of positive Lebesgue measure. The coexistence of acceleration strata persists on open sets of potentials, disproving the two whole-spectrum Type~I density conjectures of Ge--Jitomirskaya--You \\cite{GJY26}. For the same directions, on a set of amplitudes of density one at $0^+$, the perturbed potential has fundamental period one and infinitely many collapsed gap labels in every residue class modulo $N$. In particular, this gives a negative answer to Goldstein's question \\cite{G16} on the finiteness of collapsed gaps. The infinite-range Aubry dual has quadratic leading dispersion near the split outer edge and linear dispersion with nonzero slopes at the collapsed energies we construct. Near the edge we obtain uniform joint asymptotics for the integrated density of states and the real and complexified Lyapunov exponents, including in spectral gaps. The proof reduces the slow dynamics of the infinite-range dual to a $2N$-dimensional analytic cocycle. We use its Hermitian symplectic structure, monotonicity in energy, and first variation with respect to the potential to derive the two dispersion laws.",
+        "announce_type": "cross",
+        "categories": [
+          "math.SP",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35528",
+        "pdf_url": "https://arxiv.org/pdf/2611.35528"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Analytic cocycles, Lyapunov exponents, and quasiperiodicity provide a substantial dynamical connection to spectral theory.",
+        "tldr": "For the stated analytic perturbations at Diophantine frequencies, the authors realize all specified acceleration strata and infinitely many collapsed gap labels, and derive edge and collapsed-energy dispersion laws.",
+        "problem": "Study small analytic perturbations of \\(2\\lambda\\cos(2\\pi Nx)\\), with \\(N\\ge2\\), \\(\\lambda>1\\), and Diophantine frequency.",
+        "main_result": "Outside a finite union of proper closed real linear hyperplanes of directions, every sufficiently small positive amplitude realizes each acceleration \\(1,\\ldots,N\\) on a positive-measure spectral set. For those directions, a density-one set of amplitudes at zero has period-one potentials and infinitely many collapsed labels in every residue class modulo \\(N\\). The abstract reports quadratic outer-edge and nonzero-slope linear collapsed-energy dispersion, plus joint density-of-states and Lyapunov asymptotics.",
+        "methods": [
+          "Reduction of slow infinite-range dual dynamics to a \\(2N\\)-dimensional analytic cocycle.",
+          "Hermitian symplectic structure, energy monotonicity, and first variation in the potential."
+        ],
+        "context": "Quasiperiodic Schrodinger operators, acceleration strata, and cocycle-based spectral analysis.",
+        "keywords": [
+          "quasiperiodic operators",
+          "analytic cocycles",
+          "Lyapunov exponents",
+          "gap collapse"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35538",
+        "versioned_id": "2611.35538v1",
+        "title": "Counting words of polynomially bounded complexity",
+        "authors": [
+          "Nick Stucky-Mack"
+        ],
+        "abstract": "Let $L_n(f)$ be the set of length-$n$ factors of infinite words whose complexity function is bounded by $f$. For $f(n)=n^\\alpha$ with $\\alpha>1$, Mauduit and Moreira showed that $\\log|L_n(f)|$ lies between $c\\,n^{1-1/\\alpha}/\\log n$ and $c'(n\\log n)^{(\\alpha+1)/(\\alpha+2)}$. We prove $\\log|L_n(Cn^\\alpha)|=\\Theta(n^{1-1/\\alpha}\\log n)$ for $C\\ge2$. The upper bound refines a Lempel-Ziv lemma of Raskhodnikova, Ron, Rubinfeld and Smith. For linear $f$, that lemma and a construction of Kociumaka, Navarro and Prezza give $\\log|L_n(f)|=\\Theta(\\log^2n)$ when $f(n)\\ge2n$, which answers both questions of Mauduit and Moreira on linear complexity. In both cases we determine the critical gauge for the generalized Hausdorff measure of the set of reals whose base-$q$ expansion has complexity bounded by $f$, up to a constant in the exponent; for $2n\\le f(n)\\le An$ this answers, for base-$q$ expansions, a further question of Mauduit and Moreira. We also note the consequence for correlations of random signs and of the M\\\"obius function with words of bounded complexity.",
+        "announce_type": "cross",
+        "categories": [
+          "math.CO",
+          "cs.DM",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35538",
+        "pdf_url": "https://arxiv.org/pdf/2611.35538"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Word complexity and generalized Hausdorff measures directly match symbolic dynamics and dimension theory.",
+        "tldr": "The paper sharpens factor-count growth for polynomially bounded word complexity and obtains critical generalized-Hausdorff gauges for corresponding digit expansions.",
+        "problem": "Count length-\\(n\\) factors \\(L_n(f)\\) of infinite words with complexity bounded by \\(f\\), and study the associated sets of base-\\(q\\) expansions.",
+        "main_result": "For \\(\\alpha>1\\) and \\(C\\ge2\\), the result is \\(\\log|L_n(Cn^\\alpha)|=\\Theta(n^{1-1/\\alpha}\\log n)\\). The abstract also gives \\(\\Theta(\\log^2 n)\\) growth in the stated linear-complexity case, and critical generalized-Hausdorff gauges up to a constant in the exponent, including the regime \\(2n\\le f(n)\\le An\\).",
+        "methods": [
+          "Refinement of a Lempel-Ziv lemma.",
+          "A word construction of Kociumaka, Navarro, and Prezza for linear complexity."
+        ],
+        "context": "Combinatorics of bounded-complexity words, digit expansions, and generalized Hausdorff measures.",
+        "keywords": [
+          "word complexity",
+          "factor counts",
+          "Hausdorff gauges",
+          "digit expansions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35742",
+        "versioned_id": "2611.35742v1",
+        "title": "Ternary expansions of $2^n$",
+        "authors": [
+          "Han Yu"
+        ],
+        "abstract": "Consider the set $T$ of integers $n>0$ so that $2^n$ has no digit $2$ in its ternary expansion. A conjecture of Erd\\H{o}s asserts that $T$ is finite. Narkiewicz's classical result gives $\\#(T\\cap[1,N])\\ll N^{\\log 2/\\log 3}$. We show that for some $\\delta>0$, \\[ \\#(T\\cap[1,N])\\ll N^{\\log 2/\\log 3-\\delta}. \\] This answers a question of Lagarias. The main step is a modification of a Fourier decay argument in Banaji-Yu \\cite{BY} for the discrete setting.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NT",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35742",
+        "pdf_url": "https://arxiv.org/pdf/2611.35742"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "medium",
+        "relevance_note": "Restricted digit expansions and quantitative counting are closely aligned with the symbolic and fractal side of the profile; the abstract itself states a number-theoretic counting result.",
+        "tldr": "The paper improves the classical exponent for counting powers of two whose ternary expansions avoid the digit two, without proving the finiteness conjecture.",
+        "problem": "For \\(T=\\{n>0:2^n\\text{ has no ternary digit }2\\}\\), improve the bound on \\(\\#(T\\cap[1,N])\\).",
+        "main_result": "For some \\(\\delta>0\\), the author proves \\(\\#(T\\cap[1,N])\\ll N^{\\log 2/\\log 3-\\delta}\\), improving the classical exponent and answering the question attributed to Lagarias. The conjecture that \\(T\\) is finite is stated as a conjecture.",
+        "methods": [
+          "Modification of a Fourier-decay argument of Banaji-Yu for the discrete setting."
+        ],
+        "context": "Restricted ternary digits, powers, and Fourier decay.",
+        "keywords": [
+          "ternary expansions",
+          "digit restrictions",
+          "Fourier decay",
+          "counting exponents"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35920",
+        "versioned_id": "2611.35920v1",
+        "title": "Brezis's Open Problem 5.2: An Estimate for the Topological Degree",
+        "authors": [
+          "Chao Ji",
+          "Kai Sheng"
+        ],
+        "abstract": "In this paper, we give a complete answer to Brezis's Open Problem~5.2 concerning the following inequality for the topological degree on the unit~circle~$S^1$: \\[ |\\deg f|\\leq C\\int_{S^1}\\!\\int_{S^1} \\frac{\\mathbf1_{\\{|f(x)-f(y)|\\geq\\sqrt3\\}}}{|x-y|^2}\\,dx\\,dy, \\qquad f\\in C(S^1;S^1), \\] where $C>0$ is independent of $f$, and $dx$ and $dy$ denote arclength measure on $S^1$. We first give a simpler, more geometric proof of this inequality and then prove that its best constant $C_\\star$ is not attained by any continuous map of nonzero degree. Finally, by a discretization argument based on finite maximization problems, we express $C_\\star$ as an explicit series of rational numbers and give a bound on the remainder after each partial sum, so that $C_\\star$ can be computed to any prescribed accuracy.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35920",
+        "pdf_url": "https://arxiv.org/pdf/2611.35920"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Topological degree of circle maps supplies a conceptual topological-dynamics connection, while the theorem concerns a functional inequality.",
+        "tldr": "The authors prove the stated degree inequality, show nonattainment of its best constant at nonzero degree, and give a computable rational-series representation of that constant.",
+        "problem": "Bound \\(|\\deg f|\\) for continuous circle maps by the double integral of \\(\\mathbf 1_{\\{|f(x)-f(y)|\\ge\\sqrt3\\}}/|x-y|^2\\) against arclength.",
+        "main_result": "The inequality holds with a constant independent of the map. Its best constant is not attained by any continuous map of nonzero degree. A series of rational numbers with remainder bounds computes the best constant to any prescribed accuracy.",
+        "methods": [
+          "Geometric proof of the inequality.",
+          "Discretization by finite maximization problems."
+        ],
+        "context": "Circle-map topology and sharp degree inequalities.",
+        "keywords": [
+          "topological degree",
+          "circle maps",
+          "sharp constants",
+          "nonattainment"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.35993",
+        "versioned_id": "2611.35993v1",
+        "title": "Infinitely divisible invariant measures for linear operators on Banach spaces",
+        "authors": [
+          "Valentin Gillet"
+        ],
+        "abstract": "We study the existence of stable and infinitely divisible invariant measures for operators on Banach spaces admitting a finite or countably infinite family of perfectly spanning unimodular eigenvector fields. These invariant measures are realized as the distributions of stochastic integrals with respect to stable and infinitely divisible complex random measures. We also study the existence of such invariant measures for semigroups of operators whose generators admit a finite or countably infinite family of perfectly spanning purely imaginary eigenvector fields.",
+        "announce_type": "cross",
+        "categories": [
+          "math.FA",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.35993",
+        "pdf_url": "https://arxiv.org/pdf/2611.35993"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Invariant probability measures for operators and semigroups provide a substantial invariant-measure connection.",
+        "tldr": "The paper studies stable and infinitely divisible invariant measures under specified spanning eigenvector-field assumptions and realizes them using stochastic integrals.",
+        "problem": "Establish existence of stable and infinitely divisible invariant measures for Banach-space operators and semigroups with the stated eigenvector fields.",
+        "main_result": "For operators admitting a finite or countably infinite family of perfectly spanning unimodular eigenvector fields, the invariant measures are realized as distributions of stochastic integrals against stable and infinitely divisible complex random measures. The abstract also studies semigroups whose generators have perfectly spanning purely imaginary eigenvector fields.",
+        "methods": [
+          "Stochastic integrals with respect to stable and infinitely divisible complex random measures."
+        ],
+        "context": "Invariant measures in linear Banach-space dynamics and operator semigroups.",
+        "keywords": [
+          "invariant measures",
+          "infinitely divisible measures",
+          "linear operators",
+          "semigroups"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36041",
+        "versioned_id": "2611.36041v1",
+        "title": "Totally invariant subsets of endomorphisms of projective space",
+        "authors": [
+          "Yohsuke Matsuzawa",
+          "Shou Yoshikawa"
+        ],
+        "abstract": "We prove that every totally invariant closed subset of a non-isomorphic surjective morphism $f \\colon \\mathbb{P}^n_{\\mathbb{C}} \\longrightarrow \\mathbb{P}^n_{\\mathbb{C}}$ is a union of intersections of coordinate hyperplanes with respect to a suitable choice of homogeneous coordinates.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AG",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36041",
+        "pdf_url": "https://arxiv.org/pdf/2611.36041"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Classification of totally invariant sets is a clear structural connection to complex and algebraic dynamics.",
+        "tldr": "Every totally invariant closed set of the specified non-isomorphic projective endomorphism is a union of coordinate-linear intersections in suitable coordinates.",
+        "problem": "Classify totally invariant closed subsets for a non-isomorphic surjective morphism of \\(\\mathbb P^n_{\\mathbb C}\\).",
+        "main_result": "There is a choice of homogeneous coordinates in which each such set is a union of intersections of coordinate hyperplanes.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Invariant algebraic subsets of projective-space endomorphisms.",
+        "keywords": [
+          "total invariance",
+          "projective endomorphisms",
+          "coordinate hyperplanes"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36121",
+        "versioned_id": "2611.36121v1",
+        "title": "Foliations by Lagrangian tori and Liouville-Arnold integrability in infinite dimension",
+        "authors": [
+          "Lorenzo Baroni",
+          "Jessica Elisa Massetti",
+          "Michela Procesi"
+        ],
+        "abstract": "We provide a first generalization of the Liouville-Arnold theorem to the infinite-dimensional setting, with particular emphasis on integrable Hamiltonian systems on infinite lattices and PDEs on the circle. We work on the phase space $\\ell^\\infty_w\\times \\mathbb{T}^\\infty$, where $w$ is a sequence of weights that need not decay, and consider families of Hamiltonians of the form $y_k+P_k(y,\\varphi)$ in involution. In this setting, under suitable regularity and smallness conditions, we prove that the common level sets form a foliation by Lagrangian tori and explicitly construct analytic action-angle variables. As a first application, we consider commuting families of Hamiltonians on infinite lattices near an elliptic fixed point. We then study the KdV equation near zero in weighted $\\ell^\\infty$ spaces. In the open region where all spectral gaps are open, we prove Liouville-Arnold integrability providing a foliation by invariant Lagrangian tori.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36121",
+        "pdf_url": "https://arxiv.org/pdf/2611.36121"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Foliations by invariant tori and action-angle structure connect to geometric and infinite-dimensional dynamics, despite the PDE applications.",
+        "tldr": "The authors extend Liouville-Arnold integrability to a stated infinite-dimensional setting, with invariant Lagrangian foliations and analytic action-angle variables.",
+        "problem": "For Hamiltonians \\(y_k+P_k(y,\\varphi)\\) in involution on \\(\\ell^\\infty_w\\times\\mathbb T^\\infty\\), construct invariant tori under suitable regularity and smallness conditions; the weight sequence need not decay.",
+        "main_result": "The common level sets form a foliation by Lagrangian tori, with explicit analytic action-angle coordinates. Applications include commuting infinite-lattice Hamiltonians near an elliptic fixed point and KdV near zero in weighted \\(\\ell^\\infty\\) spaces where every spectral gap is open. The precise regularity and smallness conditions are not detailed. Not specified in the abstract.",
+        "methods": [
+          "Explicit construction of analytic action-angle variables."
+        ],
+        "context": "Infinite-dimensional Hamiltonian integrability, lattice systems, and KdV.",
+        "keywords": [
+          "Liouville-Arnold integrability",
+          "Lagrangian tori",
+          "action-angle variables",
+          "KdV"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36224",
+        "versioned_id": "2611.36224v1",
+        "title": "Linearization of vector fields on the $n$-torus of class $C^n$ with Dini continuous highest derivatives",
+        "authors": [
+          "Joachim Paulusch"
+        ],
+        "abstract": "We consider small perturbations of a constant vector field $\\omega$ on the torus $\\mathbb{T}^n$, $n\\ge2$, where $\\omega$ satisfies a Diophantine condition with the smallest possible exponent $n-1$. The perturbation is assumed to be $n$ times continuously differentiable, and the moduli of continuity of its pure derivatives of order $n$ are assumed to satisfy a Dini condition; this is weaker than any H\\\"older condition. We show that, after a suitable constant vector is added, the perturbed field is $C^1$ conjugate to $\\omega$. The proof follows Moser's method of analytic smoothing. In each step it applies an analytic KAM theorem, for which we include a complete proof based on R\\\"ussmann's optimal estimate for the linear equation. This is a revised English version of a paper published in German in 2005.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NT",
+          "math.CA",
+          "math.DS",
+          "math.SG"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36224",
+        "pdf_url": "https://arxiv.org/pdf/2611.36224"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Low-regularity conjugacy of torus flows at Diophantine frequencies directly connects to smooth quasiperiodic dynamics.",
+        "tldr": "After adding a suitable constant vector, a small torus-field perturbation with the specified Dini regularity is continuously differentiably conjugate to the constant field.",
+        "problem": "Linearize small \\(C^n\\) perturbations of a constant vector field on \\(\\mathbb T^n\\), \\(n\\ge2\\), assuming Diophantine exponent \\(n-1\\) and Dini-continuous pure derivatives of order \\(n\\).",
+        "main_result": "A suitable constant-vector adjustment makes the perturbed field \\(C^1\\) conjugate to the original constant field. The abstract identifies this as a revised English version of a 2005 German paper.",
+        "methods": [
+          "Moser analytic smoothing.",
+          "Analytic KAM theorem using Russmann's optimal linear-equation estimate."
+        ],
+        "context": "Torus vector-field linearization with Dini regularity.",
+        "keywords": [
+          "torus flows",
+          "Dini continuity",
+          "KAM",
+          "linearization"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36593",
+        "versioned_id": "2611.36593v1",
+        "title": "Space-filling groups",
+        "authors": [
+          "Sebasti\\'an Barbieri",
+          "Nicol\\'as Bitar"
+        ],
+        "abstract": "We introduce the notion of a space-filling group. These are finitely generated groups which admit an action on a compact space that carries a continuous cocycle which covers arbitrarily large portions of the space in a uniform manner. This notion is inspired by J. Kari's construction of a $\\mathbb{Z}^2$-tileset that simulates Hilbert curves and its application to reversibility problems on cellular automata. We show that the property of being space-filling is always witnessed by a subshift, and consider computable, finitary and local variants. We show that the property of being space-filling is an invariant of quasi-isometry, and that the computable and finitary variants are also invariant under natural hypotheses. Furthermore, we provide interesting examples within the class of groups which are quasi-isometric to the hyperbolic space $\\mathbb{H}^d$ for some $d\\geq 1$ along with several stability properties of the class and applications to cellular automata and snake tiling problems on groups.",
+        "announce_type": "cross",
+        "categories": [
+          "math.GR",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36593",
+        "pdf_url": "https://arxiv.org/pdf/2611.36593"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Compact group actions, cocycles, subshifts, and cellular automata directly match the strongest group-action and symbolic interests.",
+        "tldr": "The paper introduces space-filling groups, proves that subshifts witness the property, and establishes quasi-isometry invariance of the main notion.",
+        "problem": "Study finitely generated groups admitting a compact-space action with a continuous cocycle that uniformly covers arbitrarily large portions of the space.",
+        "main_result": "Space filling is always witnessed by a subshift and is a quasi-isometry invariant. Computable and finitary variants are also invariant under additional natural hypotheses, which are not detailed. Not specified in the abstract. Examples include groups quasi-isometric to hyperbolic spaces, and applications concern cellular automata and snake tilings.",
+        "methods": [
+          "Subshift witnesses and continuous cocycles.",
+          "Quasi-isometry and stability analysis."
+        ],
+        "context": "Symbolic group actions, tilings, cellular automata, and geometric group theory.",
+        "keywords": [
+          "space-filling groups",
+          "subshifts",
+          "cocycles",
+          "quasi-isometry"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36673",
+        "versioned_id": "2611.36673v1",
+        "title": "When Matching Observables Conceal Different Nonlinear Dynamics",
+        "authors": [
+          "Tim De Coster"
+        ],
+        "abstract": "Computational models are increasingly central to biomedical research, yet verifying their implementation often relies on a limited set of observables. I demonstrate that such tests can fail to detect inconsistencies with substantial consequences for nonlinear spatiotemporal dynamics. Using the three-variable Fenton-Karma model of cardiac excitation, I identify a difference in parameter conventions between two mathematically equivalent formulations. Combining equations and parameter values from different formulations without the required transformation produces an unintended dynamical system. Across eight published parameter sets, I find that conventional single-cell stimulation protocols can fail to reveal the mismatch, with action-potential-duration and conduction-velocity restitution remaining nearly identical. Nevertheless, the mismatch substantially alters spiral-wave core size, meandering, transient-chaos lifetimes, and the tissue-size--diffusion regimes supporting prolonged activity. These findings demonstrate that agreement in conventional observables does not establish dynamical equivalence and highlight the need for verification protocols tailored to the nonlinear dynamics of interest.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.CD",
+          "math.DS",
+          "nlin.PS",
+          "physics.bio-ph"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36673",
+        "pdf_url": "https://arxiv.org/pdf/2611.36673"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract focuses on biomedical-model implementation discrepancies and their simulated consequences, without a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36789",
+        "versioned_id": "2611.36789v1",
+        "title": "Weakly reversible stochastic mass-action systems are positive recurrent",
+        "authors": [
+          "Sibo Peng (Huazhong University of Science",
+          "Technology",
+          "Wuhan",
+          "Hubei",
+          "China)",
+          "Chen Deng (Huazhong University of Science",
+          "Technology",
+          "Wuhan",
+          "Hubei",
+          "China)",
+          "Yuntao Zou (Huazhong University of Science",
+          "Technology",
+          "Wuhan",
+          "Hubei",
+          "China)"
+        ],
+        "abstract": "We prove that every finite weakly reversible reaction network, modelled as a continuous-time Markov chain with stochastic mass-action kinetics, is positive recurrent on each of its communicating classes for every choice of positive rate constants. The minimal chain is non-explosive, every state has a finite mean return time, and on each infinite class the stationary distribution $\\pi$ has factorial-type tails: for every $\\delta>0$ there is $C_\\delta<\\infty$ with $x!\\,\\pi(x)\\le C_\\delta\\exp\\big(\\delta\\, m(x)\\log(2+m(x))\\big)$, where $m(x)=\\max_i x_i$. This resolves a conjecture of Anderson and Kim. The proof constructs a Lyapunov function for the embedded jump chain from local potentials, one for each logarithmic direction in which the class is unbounded. Each local potential is defined through minimal-peak levels of the network projected onto its direction and is controlled by a layered Poisson sampling argument. The local potentials are glued by an affine approximation lemma with arbitrary tolerances, and the resulting shell drift, combined with a pointwise return estimate, gives a factorial bound on the occupation measure of an excursion. The factorial occupation bound and the finiteness of the mean return time have been formally verified in Lean 4.",
+        "announce_type": "cross",
+        "categories": [
+          "math.PR",
+          "math.DS",
+          "q-bio.MN"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36789",
+        "pdf_url": "https://arxiv.org/pdf/2611.36789"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Positive recurrence and stationary distributions give an invariant-measure connection, although stochastic reaction networks are the primary setting.",
+        "tldr": "Every finite weakly reversible stochastic mass-action network is positive recurrent on each communicating class for all positive rate constants, with the stated factorial-type stationary tails.",
+        "problem": "Establish positive recurrence, non-explosion, and stationary-tail control for finite weakly reversible reaction networks modeled by continuous-time Markov chains.",
+        "main_result": "The minimal chain is non-explosive and every state has finite mean return time. On each infinite class, for every \\(\\delta>0\\), a finite \\(C_\\delta\\) satisfies \\(x!\\,\\pi(x)\\le C_\\delta\\exp(\\delta m(x)\\log(2+m(x)))\\), where \\(m(x)=\\max_i x_i\\). The abstract reports Lean 4 verification of the factorial occupation bound and mean-return finiteness.",
+        "methods": [
+          "Directional local potentials and layered Poisson sampling.",
+          "Affine approximation to glue potentials.",
+          "Shell drift and pointwise return estimates."
+        ],
+        "context": "Stochastic reaction-network recurrence and stationary distributions.",
+        "keywords": [
+          "weak reversibility",
+          "positive recurrence",
+          "stationary tails",
+          "Lyapunov functions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36833",
+        "versioned_id": "2611.36833v1",
+        "title": "A sharp convergence criterion for a Yamabe-type flow",
+        "authors": [
+          "Hongyu Chen",
+          "Li Ma"
+        ],
+        "abstract": "Let $(M^n,g)$ be a closed connected Riemannian manifold and $\\Psi$ a smooth potential with positive generalized Yamabe constant. For $n\\ge4$, we prove that the normalized Yamabe-type flow converges smoothly from every positive smooth initial value if and only if $\\Psi\\le R_g$. In dimension three, either $\\Psi\\le R_g$ or positivity of the Green function's regular part at every pole ensures convergence at arbitrary initial energy. On the unit round $\\mathbb{RP}^3$, all trajectories converge for constant potentials $6<\\Psi<8$, which exceed the scalar curvature. In dimension four, at any prescribed point where $\\Psi>R_g$, we construct a concentrating trajectory with initial energy arbitrarily close to the spherical value from above.",
+        "announce_type": "cross",
+        "categories": [
+          "math.DG",
+          "math-ph",
+          "math.AP",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36833",
+        "pdf_url": "https://arxiv.org/pdf/2611.36833"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main topic is convergence and concentration in a geometric PDE flow, without a central entropy, symbolic, dimension, or group-action result.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.36940",
+        "versioned_id": "2611.36940v1",
+        "title": "Discrepancy of the words $\\lfloor(2n+k)r\\rfloor-\\lfloor(n+k)r\\rfloor-\\lfloor nr\\rfloor$ and twenty-two conjectures of Kimberling",
+        "authors": [
+          "Alex Ashburn"
+        ],
+        "abstract": "For an irrational $r>0$ and an integer $k\\ge1$, the word $s_k(n)=\\lfloor(2n+k)r\\rfloor-\\lfloor(n+k)r\\rfloor-\\lfloor nr\\rfloor$ takes only the values $0$ and $1$, each with density $1/2$. In 2019 Kimberling added to the OEIS eleven such words, for $r\\in\\{\\varphi,\\sqrt2,\\sqrt3,e\\}$ and $k\\le4$, together with the $22$ sequences $a(n)$ listing the positions of their $0$s and $1$s. For $21$ of these he conjectured that $2n-a(n)$ is unbounded below and above, and for the remaining one that $a(n)-2n$ is unbounded above. We settle all $22$ conjectures: $19$ are true and $3$ are false. The false ones all come from $r=\\sqrt2$ with $k\\in\\{2,4\\}$: the partial sums of $2s_k(n)-1$ never exceed $0$ (for $k=2$) or $1$ (for $k=4$). Hence $a(n)\\ge2n$ for A327207, $2n-a(n)\\ge1$ for A327206, and $2n-a(n)\\ge0$ for A327223. For even $k$ the qualitative statements follow, through a short reduction, from a theorem of Ying and Zheng on the one-sided boundedness of the local discrepancy $D_N(\\alpha,1/2)$, and also from earlier formulas of Rocadas and Schoissengeier, which Amoroso and Omarjee applied to $r=e$; for $r\\in\\{\\varphi,\\sqrt2,\\sqrt3\\}$ they also follow from results of Boshernitzan and Ralston and of Dolgopyat and Sarig. The cases with odd $k$, where that reduction leads to a sum of two local discrepancies with irrational cut points, are new, and so are the exact bounds. For quadratic $r$ we prove the results with Ostrowski-automatic sequences, verified in Walnut, and an exact block-sum analysis that also gives the growth rates of the extremes; for even $k$ these rates also follow from known results on $D_N(\\alpha,1/2)$. For $r=e$ we prove an exact formula for the discrepancy at $N=tq_i$, where $q_i$ are the convergent denominators of $e$, and obtain closed forms along $N=tq_{3j-2}$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NT",
+          "cs.FL",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.36940",
+        "pdf_url": "https://arxiv.org/pdf/2611.36940"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Binary words, discrepancy, and automatic sequence structure directly align with symbolic dynamics and word combinatorics.",
+        "tldr": "The paper settles all 22 stated Kimberling conjectures about positions of symbols in the specified irrational-floor words: 19 hold and three fail.",
+        "problem": "For irrational \\(r>0\\) and integer \\(k\\ge1\\), analyze discrepancy and symbol-position growth for \\(s_k(n)=\\lfloor(2n+k)r\\rfloor-\\lfloor(n+k)r\\rfloor-\\lfloor nr\\rfloor\\).",
+        "main_result": "The abstract identifies three false conjectures for \\(r=\\sqrt2\\), \\(k\\in\\{2,4\\}\\), and gives exact one-sided bounds. It also derives growth of discrepancy extremes for quadratic parameters and exact formulas at multiples of convergent denominators for \\(r=e\\). Odd-\\(k\\) cases require sums of two local discrepancies with irrational cut points.",
+        "methods": [
+          "Reduction to local discrepancy results for even parameters.",
+          "Ostrowski-automatic sequences verified in Walnut.",
+          "Exact block-sum analysis and convergent-denominator formulas."
+        ],
+        "context": "Symbolic words from irrational floor functions, discrepancy, and continued fractions.",
+        "keywords": [
+          "binary words",
+          "discrepancy",
+          "automatic sequences",
+          "Ostrowski numeration"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37137",
+        "versioned_id": "2611.37137v1",
+        "title": "Adjoint-based reduction approach for position and phase control of chimera states",
+        "authors": [
+          "Petar Mircheski",
+          "Hiroya Nakao"
+        ],
+        "abstract": "Chimera states, in which coherent and incoherent oscillator groups coexist within the same system of coupled oscillators, represent a hallmark of nonlinear collective dynamics. In this work, we develop a reduced-order description of the position and phase of a stationary chimera in a nonlocally coupled ring of Kuramoto-Sakaguchi oscillators. The chimera state corresponds to a stationary solution of a nonlocal field equation for the complex order parameter. This equation possesses a two-parameter family of neutrally stable solutions associated with continuous symmetries under spatial translation on the ring and global phase shifts of the oscillators. By introducing position and phase sensitivity functions, obtained as zero eigenfunctions of the adjoint linearized field equation, the spatiotemporal dynamics of the chimera state are reduced to a pair of ordinary differential equations for its position and phase. The reduced equations predict how a weak applied field drives the chimera state, providing a method to identify the optimal field profiles for control. Through numerical simulations, we validate the predicted response of the chimera to spatial perturbations and demonstrate position control of the chimera via frequency modulations of the oscillators.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.AO",
+          "math.DS",
+          "nlin.PS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37137",
+        "pdf_url": "https://arxiv.org/pdf/2611.37137"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "medium",
+        "relevance_note": "The focus is reduced-order position and phase control of chimera states; continuous symmetries support that control construction rather than a central group-action classification.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2611.37567",
+        "versioned_id": "2611.37567v1",
+        "title": "Kinetic modeling for evolutionary opinion games with replicator-driven strategies",
+        "authors": [
+          "Giacomo Albi",
+          "Matteo Piu",
+          "David N Reynolds"
+        ],
+        "abstract": "We propose a kinetic model for opinion dynamics in which agents carry a public opinion, a fixed private conviction and a mixed adaptive strategy that sets their propensity to compromise and evolves through a payoff-driven rule of replicator type. In the quasi-invariant regime we derive a Vlasov--Fokker--Planck equation for the joint distribution of opinions, convictions and strategies. For constant payoffs the strategy marginal has an exact projective representation, which allows for a complete analysis of the two-strategy case and of representative three-strategy scenarios, including oscillatory and heteroclinic dynamics. For quadratic state-dependent payoffs we characterize a hyperbolic segregation boundary for the preferred strategy. Formal asymptotics for fast opinions and fast strategies give reduced descriptions, and the latter closure is shown not to reproduce the stationary opinion variance. Numerical simulations support the results.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2611.37567",
+        "pdf_url": "https://arxiv.org/pdf/2611.37567"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract centers on kinetic opinion-game modeling and reduced asymptotics, without a central connection to the strongest interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2408.05232",
+        "versioned_id": "2408.05232v2",
+        "title": "The theory of maximal Hardy fields",
+        "authors": [
+          "Matthias Aschenbrenner",
+          "Lou van den Dries",
+          "Joris van der Hoeven"
+        ],
+        "abstract": "We show that all maximal Hardy fields are elementarily equivalent as differential fields to the differential field $\\mathbb T$ of transseries, and give various applications of this result and its proof.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.LO",
+          "math.CA",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2408.05232",
+        "pdf_url": "https://arxiv.org/pdf/2408.05232"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "medium",
+        "relevance_note": "The stated result is elementary equivalence of differential fields; the abstract gives no specific entropy, dimension, symbolic, or group-action application.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2602.16267",
+        "versioned_id": "2602.16267v3",
+        "title": "On the Lie noncommutative integrability",
+        "authors": [
+          "A. V. Tsiganov"
+        ],
+        "abstract": "The Lie theory of non-commutative integrability is used to reconstruct some integrable systems of ordinary differential equations in three dimensional Eucledian space. The Darboux-Brioschi-Halphen system is an example of the Lie integrable system associated with the simple Lie algebra sl(2). Other examples are related with solvable three dimensional real Lie algebras.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2602.16267",
+        "pdf_url": "https://arxiv.org/pdf/2602.16267"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Lie-algebraic reconstruction of integrable flows offers a conceptual connection to algebraic structures in dynamics.",
+        "tldr": "Lie noncommutative integrability is used to reconstruct examples of integrable three-dimensional ODE systems.",
+        "problem": "Reconstruct integrable ordinary differential systems in three-dimensional Euclidean space from Lie noncommutative integrability.",
+        "main_result": "The Darboux-Brioschi-Halphen system is presented as an example associated with the simple Lie algebra \\(\\mathfrak{sl}(2)\\). Other examples are related to solvable three-dimensional real Lie algebras.",
+        "methods": [
+          "Lie theory of noncommutative integrability."
+        ],
+        "context": "Lie-algebraic integrability and examples of finite-dimensional flows.",
+        "keywords": [
+          "noncommutative integrability",
+          "Lie algebras",
+          "integrable systems"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2606.14925",
+        "versioned_id": "2606.14925v2",
+        "title": "Asynchronous Boolean models coarsely sample continuous dynamics of regulatory networks",
+        "authors": [
+          "Breschine Cummins",
+          "Marcio Gameiro",
+          "Tom\\'a\\v{s} Gedeon",
+          "Konstantin Mischaikow",
+          "Bernardo Rivas"
+        ],
+        "abstract": "Asynchronous monotone Boolean models are widely used to characterize the dynamics of gene regulatory networks. However, their coarse state discretization limits their ability to capture complex continuous dynamics and continuous parameter dependencies. In this paper, we present a rigorous mathematical framework that embeds asynchronous monotone Boolean models into a broader class of multilevel combinatorial models, which in turn embed into the Dynamic Signatures Generated by Regulatory Networks (DSGRN) methodology. We define the DSGRN parameter graph, which encodes the notion of parameter adjacency and is used to map Boolean functions to specific nodes within the DSGRN parameter space. We prove that these multilevel discrete update functions act as a multilevel refinement of asynchronous monotone Boolean models. We demonstrate that this class of Boolean models systematically underestimates network dynamics by missing crucial intermediate behaviors such as higher-order multistability and stable periodic orbits. We show that the DSGRN framework captures a strictly richer set of dynamics consistent with ordinary differential equations (ODEs), providing a mathematically rigorous and computationally viable bridge between discrete and continuous network modeling.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "q-bio.MN",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2606.14925",
+        "pdf_url": "https://arxiv.org/pdf/2606.14925"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Combinatorial refinement of discrete dynamics and detection of periodic orbits give a substantive connection to symbolic descriptions of dynamics.",
+        "tldr": "The authors embed asynchronous monotone Boolean models into multilevel models and DSGRN, proving that the Boolean descriptions can miss multistability and stable periodic orbits.",
+        "problem": "Relate coarse Boolean regulatory-network descriptions to richer combinatorial and continuous dynamics with parameter dependence.",
+        "main_result": "Multilevel update functions refine asynchronous monotone Boolean models and embed into DSGRN. A parameter graph encodes adjacency and maps Boolean functions to parameter nodes. The abstract shows that this framework captures strictly richer ODE-consistent dynamics, including behaviors missed by Boolean models.",
+        "methods": [
+          "Embeddings into multilevel combinatorial models and DSGRN.",
+          "A parameter-adjacency graph."
+        ],
+        "context": "Discrete-continuous regulatory-network models and combinatorial dynamics.",
+        "keywords": [
+          "Boolean models",
+          "DSGRN",
+          "combinatorial dynamics",
+          "periodic orbits"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2606.28584",
+        "versioned_id": "2606.28584v2",
+        "title": "Robust Sparse Identification of Nonlinear Dynamics via Least Trimmed Squares",
+        "authors": [
+          "Fabio Amaral",
+          "Geovani N. Grapiglia",
+          "Cassio M. Oishi"
+        ],
+        "abstract": "In this work, we propose a robust Sparse Identification of Nonlinear Dynamics (SINDy) pipeline for handling datasets corrupted by noise and outliers. The method decouples outlier filtering from sparse regression by combining Iterative Least Trimmed Squares (ILTS) with Sequentially Thresholded Least Squares (STLS). Unlike standard approaches that treat all observations uniformly within a single regression stage, the proposed ILTS-SINDy framework first applies an ILTS procedure that iteratively minimizes the sum of the smallest squared residuals to identify the most reliable observations without prior knowledge of outliers, after which STLS is used to recover a parsimonious governing model. Extensive numerical experiments across six benchmarks show that ILTS-SINDy achieves superior model discovery (structure) accuracy, is capable of exact structural recovery, and attains up to two orders of magnitude lower coefficient errors under severe corruption. Furthermore, ILTS-SINDy delivers these gains with modest computational overhead, operating an order of magnitude faster than ensemble and weak form approaches.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.OC",
+          "math.DS",
+          "physics.bio-ph"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2606.28584",
+        "pdf_url": "https://arxiv.org/pdf/2606.28584"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main contribution is robust numerical identification of governing equations from corrupted data, without a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2607.03257",
+        "versioned_id": "2607.03257v2",
+        "title": "Lubin's conjecture for height-one $p$-adic dynamical systems",
+        "authors": [
+          "Martin Debaisieux"
+        ],
+        "abstract": "We prove Lubin's conjecture for height-one commuting pairs of formal power series defined over the ring of integers $\\mathcal{O}$ of an arbitrary finite extension of $\\mathbb{Q}_p$. Using $p$-adic Hodge theory, we show that such a pair is a pair of endomorphisms of a height-one formal group defined over $\\mathcal{O}$. Our constructions are functorial.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.NT",
+          "math.DS"
+        ],
+        "announced_at": "2026-11-30T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2607.03257",
+        "pdf_url": "https://arxiv.org/pdf/2607.03257"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Commuting formal dynamical systems and formal-group structure provide an arithmetic-dynamical connection to the group-oriented profile.",
+        "tldr": "The author proves Lubin's conjecture for the specified height-one commuting pairs over integers of arbitrary finite extensions of the p-adic rationals.",
+        "problem": "Identify the formal-group origin of height-one commuting pairs of formal series over \\(\\mathcal O\\), the integer ring of a finite extension of \\(\\mathbb Q_p\\).",
+        "main_result": "Such a pair consists of endomorphisms of a height-one formal group defined over the same integer ring. The constructions are functorial.",
+        "methods": [
+          "p-adic Hodge theory."
+        ],
+        "context": "p-adic formal dynamics, commuting power series, and formal groups.",
+        "keywords": [
+          "Lubin conjecture",
+          "formal groups",
+          "commuting power series",
+          "p-adic dynamics"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    }
+  ],
+  "counts": {
+    "HIGH PRIORITY": 15,
+    "RELATED / POSSIBLY INTERESTING": 20,
+    "LOW PRIORITY": 16
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2026-11-30T07:58:48.207803Z",
+      "feed_published_at": "2026-11-30T00:00:00-05:00",
+      "feed_build_at": "2026-11-30T07:43:24Z",
+      "feed_date": "2026-11-30",
+      "sha256": "2b7d097894a607cca7ec24408858eed08f1faffb2d55b9bd904d331cfba3b54f",
+      "byte_length": 116747,
+      "capture_run_url": null
+    }
+  ]
+}
