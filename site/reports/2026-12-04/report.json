@@ -1,0 +1,1102 @@
+{
+  "schema_version": 2,
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T08:02:08.173817Z",
+  "feed_build_at": "2026-12-04T05:22:26Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "This report covers 27 unseen announcements: 9 high priority, 7 related, and 11 low priority. Central themes include generic topological dynamics, entropy and mean dimension, equilibrium-state cohomology, Julia-set dimension, recurrence filters, and group-action quotients. Aperiodic tilings and Sturmian matching rules also feature prominently. Related work concerns invariant laws, random attractors, complex-map rigidity, index theory, and twisting or scaling phenomena; no followed-author matches occur in this input.",
+  "papers": [
+    {
+      "paper": {
+        "arxiv_id": "2612.04909",
+        "versioned_id": "2612.04909v1",
+        "title": "Entire functions of small order with escaping sets of measure zero",
+        "authors": [
+          "Walter Bergweiler",
+          "Weiwei Cui"
+        ],
+        "abstract": "It is shown that there exists an entire function of any preassigned positive order for which the escaping set has measure zero.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.04909",
+        "pdf_url": "https://arxiv.org/pdf/2612.04909"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "The measure of escaping sets gives a connection to complex dynamical geometry, although no dimension or thermodynamic invariant is stated.",
+        "tldr": "An entire function with escaping set of measure zero exists at every prescribed positive order.",
+        "problem": "Determine whether measure-zero escaping sets can occur for entire functions of arbitrarily prescribed positive order.",
+        "main_result": "For any preassigned positive order, the authors show the existence of an entire function of that order whose escaping set has measure zero.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Entire-function dynamics and escaping sets.",
+        "keywords": [
+          "entire functions",
+          "escaping sets",
+          "measure zero",
+          "positive order"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05116",
+        "versioned_id": "2612.05116v1",
+        "title": "Lifting generic points II",
+        "authors": [
+          "Tomasz Downarowicz"
+        ],
+        "abstract": "We generalize Theorem 1.3 of [DW] which asserts that, given a point $y\\in Y$, quasi-generic for an invariant measure $\\nu$ supported by a topological dynamical system $(Y,S)$, and a joining $\\xi$ of an ergodic measure $\\mu$ on $X$ with $\\nu$, where $(X,T)$ is a topological dynamical system with the weak specification property, there exists a point $x\\in X$ generic for $\\mu$ and such that the pair $(x,y)$ is quasi-generic for $\\xi$. The generalization replaces \"quasi-generic\" and \"generic\" by \"$\\mathcal F$-quasi-generic\" and \"$\\mathcal F$-generic\", respectively, where $\\mathcal F$ is an arbitrary F\\o lner sequence in $\\mathbb N_0$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05116",
+        "pdf_url": "https://arxiv.org/pdf/2612.05116"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Generic points, joinings, weak specification, and arbitrary Følner sequences directly match topological dynamics and specification-type properties.",
+        "tldr": "The generic-point lifting statement is extended to an arbitrary Følner sequence in the nonnegative integers.",
+        "problem": "Lift quasi-generic points through a joining while retaining genericity of the first coordinate along a prescribed Følner sequence.",
+        "main_result": "Let \\((X,T)\\) have weak specification, let \\(\\mu\\) be ergodic, let \\(\\nu\\) be invariant on \\((Y,S)\\), and let \\(\\xi\\) join \\(\\mu\\) and \\(\\nu\\). For an arbitrary Følner sequence \\(\\mathcal F\\) in \\(\\mathbb N_0\\) and an \\(\\mathcal F\\)-quasi-generic point \\(y\\) for \\(\\nu\\), there is an \\(\\mathcal F\\)-generic point \\(x\\) for \\(\\mu\\) such that \\((x,y)\\) is \\(\\mathcal F\\)-quasi-generic for \\(\\xi\\).",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Topological dynamics, ergodic joinings, and generic-point lifting.",
+        "keywords": [
+          "generic points",
+          "joinings",
+          "weak specification",
+          "Følner sequences"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05141",
+        "versioned_id": "2612.05141v1",
+        "title": "Topological exactness is generic among chain transitive maps",
+        "authors": [
+          "Kl\\'ara Karasov\\'a",
+          "Micha{\\l} Kowalewski",
+          "Piotr Oprocha"
+        ],
+        "abstract": "We prove that, for every almost manifold $X$, topologically exact maps form a residual subset of the space of chain transitive continuous self-maps of $X$ endowed with the topology of uniform convergence. Moreover, a typical map in this space has infinite topological entropy, and its upper metric mean dimension is at least the dimension of $X$, with equality for compact Riemannian manifolds. Almost manifolds form a class of Peano continua that includes all compact connected manifolds of positive dimension, with or without boundary, and all finite, nondegenerate, topological graphs. We show that this class is closed under finite products and that a nondegenerate dendrite is an almost manifold if and only if its set of endpoints is closed.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05141",
+        "pdf_url": "https://arxiv.org/pdf/2612.05141"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Generic exactness, infinite topological entropy, and upper metric mean dimension directly match the strongest interests.",
+        "tldr": "Topological exactness is residual among chain-transitive maps on every almost manifold. Typical maps also have infinite entropy and the stated metric mean dimension bound.",
+        "problem": "Describe typical chain-transitive continuous self-maps under uniform convergence.",
+        "main_result": "For every almost manifold, topologically exact maps form a residual subset of its chain-transitive continuous self-maps in the uniform topology. A typical map in this space has infinite topological entropy and upper metric mean dimension at least the dimension of the space, with equality for compact Riemannian manifolds. The almost-manifold class includes compact connected positive-dimensional manifolds with or without boundary and finite nondegenerate topological graphs, and is closed under finite products. A nondegenerate dendrite belongs to this class exactly when its endpoint set is closed.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Generic topological dynamics and dimension invariants on Peano continua.",
+        "keywords": [
+          "topological exactness",
+          "chain transitivity",
+          "topological entropy",
+          "metric mean dimension",
+          "almost manifolds"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05274",
+        "versioned_id": "2612.05274v1",
+        "title": "Finite thickening of Ornstein--Weiss limits and relative mean dimension",
+        "authors": [
+          "Yaohui Qu",
+          "Bingbing Liang",
+          "Guohua Zhang"
+        ],
+        "abstract": "Let $G$ be a countable discrete amenable group and let $f$ be a right-invariant and subadditive function on finite subsets of $G$. We prove that the Ornstein--Weiss limit of $f$ equals \\[ \\sup_{K\\ni e}\\inf_{\\varnothing\\ne F\\Subset G} \\frac{f(KF)}{|F|}, \\] where $K$ ranges over finite subsets of $G$. The proof uses the quasi-tiling machinery and a monotone lower envelope function $f_{\\downarrow}(A)=\\inf_{B\\supseteq A}f(B)$. Consequently, many dynamical invariants such as entropy and mean dimension coincide with their naive versions. As a further application, we prove that relative mean dimension equals the supremum of the lower mean dimensions of the fibers along every fixed tempered \\Fol\\ sequence. A counterexample is constructed to show that the tempered condition is indispensable even for $\\mathbb{Z}$-actions.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05274",
+        "pdf_url": "https://arxiv.org/pdf/2612.05274"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Amenable actions, entropy, relative mean dimension, and fiber dimension formulas are central profile themes.",
+        "tldr": "A finite-thickening formula computes Ornstein-Weiss limits. Relative mean dimension is also expressed through lower mean dimensions of fibers along each fixed tempered Følner sequence.",
+        "problem": "Relate Ornstein-Weiss limits to finite thickenings and derive consequences for dynamical invariants.",
+        "main_result": "For a right-invariant subadditive function \\(f\\) on finite subsets of a countable discrete amenable group \\(G\\), its Ornstein-Weiss limit is \\(\\sup_{K\\ni e}\\inf_{\\varnothing\\ne F\\Subset G} f(KF)/|F|\\), with finite \\(K\\). The authors obtain coincidences of many invariants, including entropy and mean dimension, with their naive versions. Relative mean dimension equals the supremum of lower mean dimensions of the fibers along every fixed tempered Følner sequence. A counterexample shows that temperedness cannot be dropped even for integer actions.",
+        "methods": [
+          "Quasi-tiling machinery.",
+          "A monotone lower envelope defined by taking the infimum over supersets."
+        ],
+        "context": "Amenable group actions, Ornstein-Weiss limits, and relative dimension theory.",
+        "keywords": [
+          "Ornstein-Weiss limit",
+          "mean dimension",
+          "relative mean dimension",
+          "amenable groups",
+          "tempered Følner sequences"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05601",
+        "versioned_id": "2612.05601v1",
+        "title": "Finite-Population Markov Chains Generated by Quadratic Stochastic Heredity Operators",
+        "authors": [
+          "Luigi Accardi",
+          "Farrukh Mukhamedov"
+        ],
+        "abstract": "Quadratic stochastic operators (QSOs) describe the deterministic evolution of type frequencies when offspring or transmitted types are produced by pairs of parental or interacting types. We associate with every such heredity tensor a finite-population Markov chain: if the present population has empirical composition $x$, the next generation is sampled from the multinomial distribution with parameter $V(x)$. This construction gives a Wright--Fisher-type stochastic companion of an arbitrary quadratic stochastic operator and makes finite-size genetic drift, fixation, loss of types, and stationary variability accessible within the QSO framework. We characterize the transition structure in terms of the zero pattern of the heredity tensor, including closed faces, support reachability, communication classes, absorbing monomorphic states, and the special Volterra case. We compute exact conditional moments and prove finite-time concentration, a law of large numbers, and Gaussian fluctuation limits. Under strict positivity, uniform global attraction, and linear stability of a fixed point, the invariant laws concentrate near the deterministic equilibrium and the stationary fluctuations converge to the Gaussian law determined by a discrete Lyapunov equation. The results provide a quantitative finite-population extension of deterministic QSO dynamics with direct interpretations in population genetics, phenotype inheritance, and evolutionary interaction models.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.PR",
+          "nlin.AO"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05601",
+        "pdf_url": "https://arxiv.org/pdf/2612.05601"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Concentration of invariant laws and stationary fluctuations near an attracting equilibrium provide a direct invariant-measure connection despite the population-model setting.",
+        "tldr": "Every quadratic stochastic heredity operator is given a finite-population Markov companion. Under stated positivity and stability assumptions, its invariant laws concentrate near the deterministic fixed point with Gaussian stationary fluctuations.",
+        "problem": "Connect deterministic quadratic stochastic operators to finite-size stochastic heredity dynamics.",
+        "main_result": "The next empirical population is sampled from the multinomial law with parameter given by the quadratic stochastic operator at the current composition. The authors characterize transition structure through the tensor’s zero pattern and prove exact conditional moments, finite-time concentration, a law of large numbers, and Gaussian fluctuation limits. Under strict positivity, uniform global attraction, and linear stability of a fixed point, invariant laws concentrate near that equilibrium and stationary fluctuations converge to a Gaussian law determined by a discrete Lyapunov equation.",
+        "methods": [
+          "Multinomial finite-population sampling.",
+          "Analysis of heredity-tensor zero patterns.",
+          "Conditional moments and a discrete Lyapunov equation for stationary fluctuations."
+        ],
+        "context": "Quadratic stochastic operators, finite-population Markov chains, and invariant laws.",
+        "keywords": [
+          "quadratic stochastic operators",
+          "invariant laws",
+          "Gaussian fluctuations",
+          "finite populations"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05621",
+        "versioned_id": "2612.05621v1",
+        "title": "Dimension dichotomy of connected Julia sets",
+        "authors": [
+          "Yan Gao",
+          "Lele Xu"
+        ],
+        "abstract": "We prove that if the Julia set $J(f)$ of a rational map $f$ is connected, then either $dim_H J(f)>1$, or a M\\\"obius transformation sends $J(f)$ onto a circle or a closed line segment. This resolves the dimension-dichotomy conjecture of Przytycki and Zdunik, as well as a related question raised by Bishop.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05621",
+        "pdf_url": "https://arxiv.org/pdf/2612.05621"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The Hausdorff dimension dichotomy for connected Julia sets directly matches fractal dimension in complex dynamics.",
+        "tldr": "A connected rational Julia set either has Hausdorff dimension greater than one or is Möbius equivalent to a circle or a closed segment.",
+        "problem": "Resolve the stated dimension-dichotomy conjecture for connected Julia sets of rational maps.",
+        "main_result": "If the Julia set \\(J(f)\\) of a rational map is connected, then either \\(\\dim_H J(f)>1\\), or a Möbius transformation sends it onto a circle or a closed line segment. The authors state that this resolves the Przytycki-Zdunik conjecture and the related question of Bishop.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Complex dynamics and Hausdorff geometry of Julia sets.",
+        "keywords": [
+          "Julia sets",
+          "Hausdorff dimension",
+          "dimension dichotomy",
+          "rational maps"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05700",
+        "versioned_id": "2612.05700v1",
+        "title": "Modeling Higher Nonlinear Modes From Data Using Spectral Submanifolds",
+        "authors": [
+          "Ahmed Amr Morsy",
+          "Larissa Richter",
+          "Kerstin Avila",
+          "George Haller"
+        ],
+        "abstract": "Spectral Submanifolds (SSMs) are invariant manifolds tangent to spectral subspaces at attracting fixed points of autonomous nonlinear mechanical systems. The dominant dynamics near such a fixed point are captured by the slowest SSM, whose internal dynamics act as a reduced-order model with which decaying trajectories synchronize exponentially fast. These internal dynamics can be inferred from decaying trajectories and used to predict the forced response near a 1:1 resonance between periodic forcing and the lowest natural frequency of the system. The same approach, however, does not extend to higher modes of the system. Here we close this gap by introducing a data-driven SSM identification method that enables two advances: identification of nonlinear modal characteristics of higher modes and prediction of their resonant periodic and quasi-periodic responses. We demonstrate our method by applying it to examples including nonlinear beam vibrations and experimental nonlinear tank sloshing.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05700",
+        "pdf_url": "https://arxiv.org/pdf/2612.05700"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Data-driven mechanical model reduction and resonant-response prediction are central, without a substantive connection to the strongest profile themes.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05759",
+        "versioned_id": "2612.05759v1",
+        "title": "Random pullback attractors and spatial approximation for nonautonomous FitzHugh--Nagumo lattice systems driven by multiplicative rough noise",
+        "authors": [
+          "Lijuan Zhang",
+          "Jianhua Huang",
+          "Xinjie Fang"
+        ],
+        "abstract": "We study a nonautonomous FitzHugh--Nagumo system on an infinite lattice with the classical cubic reaction and nonlinear multiplicative forcing by a finite-dimensional geometric $p$-rough path, $2<p<3$. Using a Lyapunov functional with an activation--recovery cross term and a quartic potential, we obtain sixth-order dissipation estimates in local Doss--Sussmann coordinates, uniformly in the truncation size, and prove global pathwise well-posedness. An ergodic bound on the rate of time subdivision yields an exponential product estimate, which is then used to construct a common tempered pullback absorbing ball. Applying this estimate to the spatially localized energy inequality, we obtain tail estimates uniform in the truncation size and deduce pullback asymptotic compactness. Consequently, the infinite lattice and its zero-boundary finite truncations admit unique compact random pullback attractors in the class of tempered families. We also establish convergence of the finite-lattice attractors to the infinite-lattice attractor in the one-sided Hausdorff semidistance.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05759",
+        "pdf_url": "https://arxiv.org/pdf/2612.05759"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Compact random attractors, asymptotic compactness, and their spatial approximation give a topological-dynamical connection.",
+        "tldr": "The stated rough-noise lattice system and its finite truncations have unique compact tempered random pullback attractors. Finite-lattice attractors converge in one-sided Hausdorff semidistance.",
+        "problem": "Establish pathwise well-posedness, random attractors, and spatial approximation for the nonautonomous FitzHugh-Nagumo lattice system.",
+        "main_result": "For classical cubic reaction and nonlinear multiplicative forcing by a finite-dimensional geometric \\(p\\)-rough path, \\(2<p<3\\), the authors obtain global pathwise well-posedness. Uniform tail estimates yield pullback asymptotic compactness and unique compact random pullback attractors within tempered families, both on the infinite lattice and for zero-boundary finite truncations. The finite attractors converge to the infinite-lattice attractor in the stated one-sided Hausdorff semidistance.",
+        "methods": [
+          "A Lyapunov functional with activation-recovery cross term and quartic potential.",
+          "Sixth-order dissipation estimates in local Doss-Sussmann coordinates.",
+          "An ergodic time-subdivision bound and localized energy tail estimates."
+        ],
+        "context": "Rough random lattice dynamics and pullback attractors.",
+        "keywords": [
+          "random pullback attractors",
+          "rough paths",
+          "lattice systems",
+          "asymptotic compactness"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05777",
+        "versioned_id": "2612.05777v1",
+        "title": "Understanding the Logic Behind Observed Processes",
+        "authors": [
+          "Marcus Weber",
+          "Melih Yilmaz",
+          "Tayfun Guller",
+          "Fazil Safarov",
+          "Konstantin Fackeldey",
+          "Francesca Felici",
+          "Surahit Chewle"
+        ],
+        "abstract": "Understanding complex processes requires more than tracing individual state transitions. It depends on recognizing how system states are coordinated and how qualitative changes emerge from systemic interactions. Many established analytical approaches rely on predefined state descriptions or continuous geometric representations. These choices are not independent of the analyst's intention because selecting and constructing features already involves deciding which aspects of the process should be distinguished. For this reason, we treat the creation of features as an essential part of the analysis and view it as a step that must be guided by knowledge about the system under study. To capture this idea, we construct a mathematical framework that models how logical rules can be formed from descriptions of the process and how these descriptions determine the subsets used to characterize state transitions. This framework focuses on the organization of state properties and enables a principled description of transitions based on finite observations without presupposing determinism or predefined parametrizations. To illustrate its applicability, we apply it to a biochemical case study involving molecular dynamics simulations of the protein PTP1B. The framework sharpens the identification and interpretation of conformational transitions by expressing state changes through logical relations that highlight structural dependencies within the system. Overall, this set based perspective provides a compact and interpretable way to analyze complex dynamical systems and offers a promising route for extracting qualitative insight from high dimensional biomolecular simulations.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.LO"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05777",
+        "pdf_url": "https://arxiv.org/pdf/2612.05777"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The central contribution is an interpretable feature-and-logic framework for observed biomolecular transitions, without a stated profile invariant.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05942",
+        "versioned_id": "2612.05942v1",
+        "title": "Wasserstein Distance Between Equilibrium States and Dynamical Cohomology",
+        "authors": [
+          "Thomas Aloysius O'Hare"
+        ],
+        "abstract": "For subshifts of finite type and Anosov diffeomorphisms, we prove that equilibrium states which are close in the Wasserstein sense must correspond to potentials which are close to cohomologous modulo constants. Together with the EKP inequality, this shows that potentials whose equilibrium states have nearly maximal metric entropy are quantitatively close to being cohomologous to constants.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05942",
+        "pdf_url": "https://arxiv.org/pdf/2612.05942"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Equilibrium states, cohomology of potentials, and nearly maximal metric entropy directly match thermodynamic formalism and entropy theory.",
+        "tldr": "Wasserstein closeness of equilibrium states forces potentials to be close to cohomologous modulo constants in the stated systems.",
+        "problem": "Relate metric proximity of equilibrium states to dynamical cohomology of their potentials.",
+        "main_result": "For subshifts of finite type and Anosov diffeomorphisms, the authors prove that Wasserstein-close equilibrium states correspond to potentials close to cohomologous modulo constants. Together with the EKP inequality, this implies that potentials whose equilibrium states have nearly maximal metric entropy are quantitatively close to being cohomologous to constants. Regularity assumptions, the precise distance on potentials, and explicit bounds are not specified in the abstract.",
+        "methods": [
+          "The EKP inequality is used for the nearly maximal entropy consequence."
+        ],
+        "context": "Thermodynamic formalism for symbolic and Anosov dynamics.",
+        "keywords": [
+          "equilibrium states",
+          "Wasserstein distance",
+          "dynamical cohomology",
+          "metric entropy"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05960",
+        "versioned_id": "2612.05960v1",
+        "title": "Strict convexity of spectrally stable circular relative equilibria and regimes of elliptic instability in the planar four-body problem",
+        "authors": [
+          "Xijun Hu",
+          "Li Wu"
+        ],
+        "abstract": "We prove that every spectrally stable (and in particular every linearly stable) planar Newtonian four-body circular relative equilibrium of positive masses is generated by a strictly convex central configuration, by showing that no strictly concave planar four-body central configuration can generate a spectrally stable circular relative equilibrium, without any symmetry or mass restriction. Combined with the uniform convex Hessian bound of Tomar (2026), this implies that every spectrally stable planar four-body circular relative equilibrium is generated by a central configuration that is a nondegenerate local minimum of the normalized potential on the shape sphere, resolving Problem 16 of Albouy, Cabral, and Santos (Moeckel's local-minimum conjecture) for $N=4$. For elliptic motions ($0\\le e<1$), we prove purely analytically, without assuming reflection symmetry, that spectral instability holds across the entire eccentricity range $0\\le e<1$ whenever the interior mass fraction is at least a uniform threshold $m_0^*<1$. On the reflection locus of strictly concave axisymmetric kites, spectral instability holds uniformly across all positive masses and branches on $[0,7/8]\\cup(e_H,1)$ for a common $e_H<1$, and throughout a common shape neighborhood of the centered equilateral axis it holds for every positive central mass and every $0\\le e<1$. Purely analytic arguments excise all noncompact and singular boundaries, prove the heavy-interior-mass theorem, and provide an independent computer-free circular proof on the reflection locus, whereas outward-rounded interval bounds and exact coefficient checks cover the remaining compact interior domains.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math-ph",
+          "math.MP"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05960",
+        "pdf_url": "https://arxiv.org/pdf/2612.05960"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main questions are celestial-mechanical spectral stability and convexity of four-body configurations, without a central selected dynamical invariant.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06047",
+        "versioned_id": "2612.06047v1",
+        "title": "Filters on semigroups related to semigroup actions",
+        "authors": [
+          "Salvador Garcia-Ferreira",
+          "Yackelin Z. Rodriguez-Lopez"
+        ],
+        "abstract": "Let $\\mu: S \\times X \\to X$ be a semigroup action, where $S$ is a semigroup and $X$ is a compact metric space. In the book \\cite{rs}, the authors study the following properties for a $\\emptyset \\neq \\mathcal{F} \\subseteq \\mathcal{P}(S)$: \\begin{enumerate} \\item[$H_1$:] For every $F \\in \\mathcal{F}$ and $s\\in S$, there exists $E\\in \\mathcal{F}$ such that $sE\\subseteq F$. \\item[$H_2$:] For every $F \\in \\mathcal{F}$ and $s\\in S$, there exists $E\\in \\mathcal{F}$ such that $Es\\subseteq F$. \\item[$H_3$:] For every $F\\in \\mathcal{F}$ and $s\\in S$, there exists $E\\in \\mathcal{F}$ such that $E\\subseteq Fs$. \\item[$H_4$:] For every $A\\in \\mathcal{F}$, For every $s\\in S$, there exists $E\\in \\mathcal{F}$ such that $E\\subseteq sF$. \\end{enumerate} The purpose of this paper is to define several filters on $\\N$ satisfying some (few or none) of the $H$'s properties with respect to the semigroup $(\\N,+)$. Also we give several examples of filter properties like syndeticity and thickness. It is worthy to mention that one advantage of using filters on semigroup actions is that the corresponding $\\omega$-limit sets are nonempty. It is known that some recurrence like properties of semigroup actions use special families of subsets of the semigroup. In this direction, we use special filters to study some particular recurrence like properties and give some specific semigroup actions as examples and counterexamples. At the end of the paper, we introduce the notion of $s$-periodic point where the letter ``$s$'' is referred to syndeticity.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06047",
+        "pdf_url": "https://arxiv.org/pdf/2612.06047"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Semigroup actions, filter-based recurrence, syndeticity, and limit sets directly match topological action dynamics.",
+        "tldr": "The paper constructs filters with differing translation properties and uses them to study recurrence for compact metric semigroup actions.",
+        "problem": "Provide filters on the natural numbers with selected translation properties and study their recurrence consequences for semigroup actions.",
+        "main_result": "The authors define filters for the additive natural-number semigroup satisfying some, few, or none of the listed translation conditions. They give syndeticity and thickness examples and use special filters to study recurrence-like properties through examples and counterexamples of actions. They note nonemptiness of the corresponding omega-limit sets and introduce a periodicity notion associated with syndeticity. Exact constructions and recurrence criteria are not specified in the abstract.",
+        "methods": [
+          "Special filters and explicit semigroup-action examples and counterexamples."
+        ],
+        "context": "Topological semigroup actions and filter-based recurrence.",
+        "keywords": [
+          "semigroup actions",
+          "filters",
+          "recurrence",
+          "syndeticity",
+          "limit sets"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06084",
+        "versioned_id": "2612.06084v1",
+        "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+        "authors": [
+          "Malik Amir",
+          "Andreas Hatziiliou",
+          "Georges Matar",
+          "Alexander G. Weil"
+        ],
+        "abstract": "An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the sensitivity of network dynamics to perturbations and the distribution of incoming and outgoing influences, respectively. We develop a mathematical framework for EEG networks described by vector autoregressive processes of order $p$. Their companion representation on a channel-delay space allows us to study neural fragility, source-sink organization, spectral localization and propagation within a common setting. We distinguish the regions in which dynamical modes are expressed, those through which they can be preferentially excited, and those whose interactions contribute to network stability. We examine the dependence of these quantities on temporal delays and the effects of removing or restoring selected interactions. The algebra generated by the lag operators describes the dependence of propagation on the order and composition of delayed interactions. Exterior powers of response operators distinguish the magnitude of a response from the number of independent directions along which it is transmitted. Clifford algebra provides a geometric representation of directed interactions and spectral subspaces, while strongly connected components of the companion graph separate recurrent dynamics from intercomponent transmission. The framework recovers first-order constructions when $p=1$ and extends them to networks with arbitrary finite memory. It suggests new directions for the study of seizure initiation, maintenance and propagation, and introduces quantities of potential interest for seizure prediction, localization of the seizure onset zone and prediction of surgical outcomes.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.OC",
+          "math.RA",
+          "math.SP",
+          "q-bio.NC"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06084",
+        "pdf_url": "https://arxiv.org/pdf/2612.06084"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is a framework for EEG-network sensitivity and seizure propagation, without a central entropy, symbolic, dimension, or group-action component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06103",
+        "versioned_id": "2612.06103v1",
+        "title": "Commuting Skew Products and Twisted Rational Maps",
+        "authors": [
+          "Hongming Nie",
+          "Shengyuan Zhao"
+        ],
+        "abstract": "We classify pairs of commuting dominant rational skew products on $\\mathbb C^2$. We prove that, up to suitable iterates and simultaneous fiberwise change of coordinates, every such pair belongs to one of four classes: monomial, Dickson-Tchebyshev, isotrivial Latt\\`es, or non-isotrivial Latt\\`es. Both our result and our method are reminiscent of Ritt's classical work. Our proof proceeds by treating skew products in the formalism of twisted rational maps, which are compositions of rational functions with Galois actions. We first classify commuting twisted rational maps by studying maps between orbifolds, and then carry out a descent analysis over the function field of the base.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.AG"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06103",
+        "pdf_url": "https://arxiv.org/pdf/2612.06103"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Commuting rational dynamics and coordinate classification offer a rigidity-related connection within complex dynamics.",
+        "tldr": "Pairs of commuting dominant rational skew products reduce to four stated classes after suitable iterates and simultaneous fiberwise coordinate changes.",
+        "problem": "Classify commuting dominant rational skew products on the complex plane squared.",
+        "main_result": "Up to suitable iterates and simultaneous fiberwise changes of coordinates, every such pair is monomial, Dickson-Tchebyshev, isotrivial Lattès, or non-isotrivial Lattès. The authors also classify commuting twisted rational maps before descending to skew products.",
+        "methods": [
+          "Twisted rational maps formed from rational functions and Galois actions.",
+          "Maps between orbifolds.",
+          "Descent over the function field of the base."
+        ],
+        "context": "Complex skew-product dynamics, commuting maps, and algebraic descent.",
+        "keywords": [
+          "commuting skew products",
+          "twisted rational maps",
+          "Lattès maps",
+          "orbifolds"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.04876",
+        "versioned_id": "2612.04876v1",
+        "title": "Limit sets and quotient manifolds of quaternionic Schottky groups",
+        "authors": [
+          "Jonathan Ramdikpuia",
+          "Sandipan Dutta",
+          "Vanlalruatkimi"
+        ],
+        "abstract": "We construct Schottky groups $\\Gamma$ of rank $r$ in $\\operatorname{PGL}(2n+2,\\mathbb H)$, acting on quaternionic projective space $\\mathbb HP^{2n+1}$, generated by conjugates of a diagonal quaternionic loxodromic transformation. We prove that $\\Gamma$ is free and that its limit set is a Cantor family of pairwise disjoint quaternionic projective $n$-planes, homeomorphic to $\\mathbb HP^n\\times\\partial F_r$, which coincides with the Kulkarni limit set. The group acts freely, properly discontinuously and cocompactly on the complement $\\Omega(\\Gamma)$ of the limit set. We show that $\\Omega(\\Gamma)$ is simply connected and fibres smoothly over $\\mathbb HP^n$, with fibre the complement of a Cantor set in $S^{4n+4}$. The quotient $\\Omega(\\Gamma)/\\Gamma$ is a closed $(8n+4)$-manifold with fundamental group $F_r$; we compute its rational Betti numbers and show that its Euler characteristic is $2(n+1)(1-r)$. For $r=1$ the quotient fibres over $\\mathbb HP^n$ with fibre $S^{4n+3}\\times S^1$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.GR",
+          "math.DS",
+          "math.GT"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.04876",
+        "pdf_url": "https://arxiv.org/pdf/2612.04876"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Free-group actions on projective spaces, Cantor-family limit sets, and quotient topology directly match group actions and topological dynamics.",
+        "tldr": "The constructed quaternionic Schottky groups have explicitly described Cantor-family limit sets and compact quotient manifolds.",
+        "problem": "Construct quaternionic Schottky actions and determine their limit sets and quotient topology.",
+        "main_result": "The constructed rank-\\(r\\) group in \\(\\operatorname{PGL}(2n+2,\\mathbb H)\\) is free and has limit set homeomorphic to \\(\\mathbb HP^n\\times\\partial F_r\\), a Cantor family of disjoint projective planes, equal to its Kulkarni limit set. Its complement admits a free, properly discontinuous, cocompact action and is simply connected. The quotient is a closed \\((8n+4)\\)-manifold with fundamental group \\(F_r\\) and Euler characteristic \\(2(n+1)(1-r)\\); rational Betti numbers are computed. The abstract also specifies smooth fibrations of the complement and, in rank one, the quotient.",
+        "methods": [
+          "Conjugates of a diagonal quaternionic loxodromic transformation generate the construction."
+        ],
+        "context": "Quaternionic projective actions, Schottky limit sets, and quotient manifolds.",
+        "keywords": [
+          "Schottky groups",
+          "group actions",
+          "Cantor limit sets",
+          "quaternionic projective space"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.04892",
+        "versioned_id": "2612.04892v1",
+        "title": "Morse Index Theorems for Sturm-Liouville Operators on the Real Line and Half-Lines",
+        "authors": [
+          "Yuwei Ou",
+          "Chang Zhang"
+        ],
+        "abstract": "In this paper, we establish Morse index theorems for Sturm-Liouville operators on the real line and half-lines, relating the Morse index, the asymptotic Morse index and the asymptotic Maslov index. The main results are obtained by a perturbation argument and the properties of the Maslov index.",
+        "announce_type": "cross",
+        "categories": [
+          "math.SP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.04892",
+        "pdf_url": "https://arxiv.org/pdf/2612.04892"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Relations involving the Maslov index offer a topological-index connection, although the central setting is spectral operator theory.",
+        "tldr": "Morse index theorems relate three stated index invariants for Sturm-Liouville operators on real lines and half-lines.",
+        "problem": "Relate the Morse index, asymptotic Morse index, and asymptotic Maslov index in the stated domains.",
+        "main_result": "The authors establish index theorems for Sturm-Liouville operators on the real line and half-lines, relating these three indices. Coefficient hypotheses, boundary conditions, and exact formulas are not specified in the abstract.",
+        "methods": [
+          "A perturbation argument.",
+          "Properties of the Maslov index."
+        ],
+        "context": "Sturm-Liouville spectral theory and topological index relations.",
+        "keywords": [
+          "Morse index",
+          "asymptotic Morse index",
+          "Maslov index",
+          "Sturm-Liouville operators"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05335",
+        "versioned_id": "2612.05335v1",
+        "title": "Localization for Anderson Models with Power-Law Hopping at Non-Subcritical Decay Exponents",
+        "authors": [
+          "Huajian Jiang",
+          "Yunfeng Shi"
+        ],
+        "abstract": "We consider the random operator $(H_{\\lambda,\\omega}u)(x)=\\lambda\\sum_{y\\in\\mathbb{Z}^d}T(x,y)u(y)+V_x(\\omega)u(x)$, $x\\in\\mathbb{Z}^d$, $\\lambda>0$, where the random variables $V_x$ are independent and identically distributed with a $\\rho$-H\\\"older continuous law $\\mu$, $0<\\rho\\le1$, and $T$ is a deterministic self-adjoint operator satisfying $|T(x,y)|\\lesssim(1+|x-y|)^{-r}$ (with $|\\cdot|$ denoting the maximum norm). The hopping matrix $T$ need not be translation invariant. For $r>d/\\rho$ and each fixed $0\\le\\sigma<r-d/\\rho$, we prove that, for sufficiently small $\\lambda>0$, $H_{\\lambda,\\omega}$ almost surely has pure point spectrum, all its eigenvalues are simple, and every eigenfunction satisfies $\\sum_{x\\in\\mathbb{Z}^d}|\\psi(x)|(1+|x|)^\\sigma<\\infty$. At the critical exponent $r=d/\\rho$, assume $0<\\rho<1$ and fix $\\sigma\\ge0$. Suppose that, for some $\\beta>3d+2+(2+\\sigma)\\rho$, $\\sup_{a\\in\\mathbb{R}}\\mu([a,a+h])\\lesssim h^\\rho[\\log(1/h)]^{-\\beta}$ for sufficiently small $h>0$. Then, for sufficiently small $\\lambda>0$, the same spectral conclusion holds and every eigenfunction satisfies $\\sum_{x\\in\\mathbb{Z}^d}|\\psi(x)|[1+\\log(1+|x|)]^\\sigma<\\infty$.",
+        "announce_type": "cross",
+        "categories": [
+          "math-ph",
+          "math.DS",
+          "math.MP",
+          "math.PR",
+          "math.SP"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05335",
+        "pdf_url": "https://arxiv.org/pdf/2612.05335"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is spectral localization and eigenfunction decay of random operators, without a stated substantial connection to the selected dynamical themes.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05944",
+        "versioned_id": "2612.05944v1",
+        "title": "Limit-Cycle Statistics on GFF/GMC-Driven Random Surfaces",
+        "authors": [
+          "Chunhao Cai"
+        ],
+        "abstract": "For an overdamped particle on annular graphs with Gaussian or Liouville slopes, we obtain local-time limits for cycle-counting measures in the Gaussian and weak-amplitude subcritical Liouville regimes. For $\\sqrt2\\le\\gamma<2$, fixed-radius one-turn limits are deterministic, while weak-amplitude attracting and repelling cycle counts diverge. At natural amplitude and nonzero bias, the occupied-cell exponent is $1-\\frac12(\\gamma/2-1/\\gamma)^2$ for $\\sqrt2\\le\\gamma<2$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.PR",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05944",
+        "pdf_url": "https://arxiv.org/pdf/2612.05944"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Cycle-measure limits and occupied-cell scaling on Gaussian and Liouville random surfaces provide a plausible connection to stochastic dynamical geometry.",
+        "tldr": "Cycle-counting measures have local-time limits in the stated Gaussian and weak-amplitude Liouville regimes. A separate natural-amplitude regime has an explicit occupied-cell exponent.",
+        "problem": "Describe cycle statistics of an overdamped particle on annular graphs with Gaussian or Liouville slopes.",
+        "main_result": "Local-time limits hold in the Gaussian and weak-amplitude subcritical Liouville regimes. For \\(\\sqrt2\\le\\gamma<2\\), fixed-radius one-turn limits are deterministic while weak-amplitude attracting and repelling cycle counts diverge. At natural amplitude with nonzero bias, the occupied-cell exponent is \\(1-\\tfrac12(\\gamma/2-1/\\gamma)^2\\) in that same parameter range. Further regime definitions are not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Random-surface dynamics, cycle statistics, and scaling exponents.",
+        "keywords": [
+          "cycle-counting measures",
+          "local-time limits",
+          "Gaussian surfaces",
+          "Liouville slopes",
+          "scaling exponent"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05966",
+        "versioned_id": "2612.05966v1",
+        "title": "Nonscattering relative solitary waves below $4\\pi$ for two-dimensional Schr\\\"odinger maps",
+        "authors": [
+          "Pang-hung Chung",
+          "Dan Han"
+        ],
+        "abstract": "Let $Q\\in H^1(R^2)$ be the unique positive radial solution of $$-\\Delta Q+Q-Q^3=0,$$ and set $E_Q:=\\int_{R^2}Q(x)^2\\,dx$. A family of smooth global degree-zero Schr\\\"odinger maps into $ S^2$ is constructed whose energies lie in $(E_Q,4\\pi)$ and which fail to scatter freely in both time directions. The resulting relative solitary waves realize a full right neighborhood of $E_Q$ in energy, with all energies strictly below $(2+\\sqrt3)\\pi<4\\pi$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.05966",
+        "pdf_url": "https://arxiv.org/pdf/2612.05966"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The contribution constructs nonscattering solitary-wave solutions of a geometric PDE, without a central selected entropy, symbolic, or dimensional component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06148",
+        "versioned_id": "2612.06148v1",
+        "title": "Revisiting Machine Learning for Koopman Operator Methods",
+        "authors": [
+          "Jo\\~ao B\\\"oger",
+          "Oskar Bohn Lassen",
+          "Niccol\\`o Zagli",
+          "Simon Driscoll",
+          "Francisco Camara Pereira"
+        ],
+        "abstract": "Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix. Accurate reprojected predictions can therefore arise without an approximately invariant observable space, while the spectrum of the learned matrix may not characterize the predictor actually used. We formalize this distinction by deriving how the two protocols diverge and separating the roles of state-map regression and observable-space closure in the standard training objective. We compare fixed polynomial and radial-basis dictionaries with learned multilayer-perceptron and mixed-function dictionaries at matched dimensions, with a common validation-based selection on seven dynamical systems. Under matrix-power prediction, the best learned dictionaries (trained with the one-step closure loss) and the best fixed ones perform similarly, with errors differing by less than a factor of two and no family consistently dominant. Under reprojection, rankings vary across systems: learned dictionaries lead in several cases, while a tensor-product polynomial dictionary (up to coordinate degree two) matches the best learned models for the Lorenz and R\\\"ossler systems. Where Koopman eigenvalues are known independently, no dictionary family reproduces them consistently better, emphasizing that prediction errors should be reported alongside the prediction protocol, closure residuals and spectral tests in a stated function space.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.CD",
+          "cs.LG",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06148",
+        "pdf_url": "https://arxiv.org/pdf/2612.06148"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is learned finite-dimensional Koopman prediction and numerical validation protocols, without a central strongest-interest theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06200",
+        "versioned_id": "2612.06200v1",
+        "title": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
+        "authors": [
+          "Pierrick Leroy",
+          "Marco Nurisso",
+          "Francesco Vaccarino"
+        ],
+        "abstract": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set where training starts. In this paper, we characterize, for a general class of networks (DAGs), the relationships and trade-offs between different invariant sets, and thus different initializations, from three complementary points of view: functional, topological, and dynamical. Among all invariant sets, the balanced $\\mathcal{H}(0)$ is singled out as the most identifiable one and as the categorical quotient of the parameter space by the rescaling action.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.LG",
+          "math.AG",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06200",
+        "pdf_url": "https://arxiv.org/pdf/2612.06200"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Rescaling actions, orbit quotients, and topology of invariant sets are central despite the neural-network application.",
+        "tldr": "Rescaling symmetry organizes equivalent network parameters into orbits, while gradient flow remains in initialization-dependent invariant sets. The balanced invariant set is characterized as the categorical quotient.",
+        "problem": "Relate functional, topological, and dynamical properties of invariant sets for networks with homogeneous activations.",
+        "main_result": "For the stated general class of directed-acyclic-graph networks, rescaling partitions parameter space into observational-equivalence orbits and gradient-flow trajectories stay in quadratic algebraic affine sets \\(\\mathcal H(c)\\), indexed by the initialization’s balance vector. The authors characterize relationships and trade-offs among these sets from functional, topological, and dynamical viewpoints. The balanced set \\(\\mathcal H(0)\\) is singled out as most identifiable and as the categorical quotient by the rescaling action.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Symmetry actions, invariant-set topology, and gradient-flow learning dynamics.",
+        "keywords": [
+          "rescaling action",
+          "categorical quotient",
+          "invariant sets",
+          "gradient flow",
+          "homogeneous networks"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06281",
+        "versioned_id": "2612.06281v1",
+        "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+        "authors": [
+          "Dimitra Maoutsa"
+        ],
+        "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.NC",
+          "cond-mat.dis-nn",
+          "cond-mat.stat-mech",
+          "cs.LG",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06281",
+        "pdf_url": "https://arxiv.org/pdf/2612.06281"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The work studies sparse-reward learning in recurrent networks, with transfer operators serving an applied learning analysis rather than a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2305.09582",
+        "versioned_id": "2305.09582v3",
+        "title": "Twisting in Hamiltonian Flows and Perfect Fluids",
+        "authors": [
+          "Theodore D. Drivas",
+          "Tarek M. Elgindi",
+          "In-Jee Jeong"
+        ],
+        "abstract": "We introduce a notion of stability for non-autonomous Hamiltonian flows on two-dimensional annular surfaces. This notion of stability is designed to capture the sustained twisting of particle trajectories. The main Theorem is applied to establish a number of results that reveal a form of irreversibility in the Euler equations governing the motion of an incompressible and inviscid fluid. In particular, we show that nearby general stable steady states (i) all fluid flows exhibit indefinite twisting (ii) vorticity generically exhibits gradient growth and wandering. We also give examples of infinite time gradient growth for smooth solutions to the SQG equation and of smooth vortex patches that entangle and develop unbounded perimeter in infinite time.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.AP",
+          "math.DS",
+          "physics.flu-dyn"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2305.09582",
+        "pdf_url": "https://arxiv.org/pdf/2305.09582"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Sustained twisting, wandering, and trajectory geometry give a topological-dynamical connection in Hamiltonian and fluid flows.",
+        "tldr": "A stability notion for annular Hamiltonian flows captures sustained twisting and yields irreversibility results for incompressible Euler dynamics.",
+        "problem": "Formulate stability that preserves trajectory twisting and apply it to fluid evolution near stable steady states.",
+        "main_result": "For nonautonomous Hamiltonian flows on two-dimensional annular surfaces, the introduced stability notion captures sustained twisting. Applied near general stable Euler steady states, the main theorem gives indefinite twisting for all fluid flows and generic vorticity gradient growth and wandering. Further examples exhibit infinite-time gradient growth for smooth SQG solutions and smooth vortex patches with entanglement and unbounded perimeter in infinite time. Detailed stability hypotheses are not specified in the abstract.",
+        "methods": [
+          "A stability notion for nonautonomous Hamiltonian flows designed to capture sustained twisting."
+        ],
+        "context": "Hamiltonian trajectory geometry and irreversibility in perfect-fluid dynamics.",
+        "keywords": [
+          "twisting",
+          "Hamiltonian flows",
+          "Euler equations",
+          "wandering",
+          "gradient growth"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2509.11946",
+        "versioned_id": "2509.11946v2",
+        "title": "An Independent Reduced-Order Chebyshev--Ritz Analysis of Nonlinear Vibration in Functionally Graded CNT-Reinforced Composite Beams",
+        "authors": [
+          "Maryam Jalili",
+          "Samad Noeiaghdam"
+        ],
+        "abstract": "This study presents an independent reduced-order Chebyshev--Ritz analysis of nonlinear free vibration in functionally graded carbon-nanotube-reinforced composite beams. The model is reconstructed from the governing equation, material law, and CNT-profile definitions specified for the beam problem; it does not purport to reproduce separate ANM/HBM or finite-element workflows for which source code and run records are unavailable. The analysis uses an admissible simply-supported basis containing $T_0$, derives the nonlinear generalized force with the coordinate-transformation factors, and applies Gauss--Legendre quadrature to the unweighted Ritz integrals. At $V^*_{\\rm CNT}=0.10$ and $\\eta_E=0.80$, the recomputed bending rigidities are $0.551333333$, $0.285666667$, and $0.817000000$ N m$^2$ for UD, FG-O, and FG-X profiles. For a controlled C--C comparison at $w_0/h=0.30$, the independent $N=15$ harmonic-balance frequencies are 433.279516201, 318.474416709, and 523.471527606 Hz, respectively. Direct $N=12/N=15$ checks and profile-specific harmonic-truncation tests show small frequency changes for the configurations examined. No experimental, FEM/COMSOL, Sobol, or Monte Carlo validation is claimed. The conclusions are restricted to the explicitly tested configurations.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2509.11946",
+        "pdf_url": "https://arxiv.org/pdf/2509.11946"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Reduced-order numerical vibration analysis of composite beams is central, without a substantive connection to the research profile.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2603.15927",
+        "versioned_id": "2603.15927v2",
+        "title": "Discovery of interaction and diffusion kernels in particle-to-mean-field multi-agent systems",
+        "authors": [
+          "Giacomo Albi",
+          "Alessandro Alla",
+          "Elisa Calzola"
+        ],
+        "abstract": "We propose a data-driven framework to learn interaction kernels in stochastic multi-agent systems. Our approach aims at identifying the functional form of nonlocal interaction and diffusion terms directly from trajectory data, without any a priori knowledge of the underlying interaction structure. Starting from a discrete stochastic binary-interaction model, we formulate the inverse problem as a sequence of sparse regression tasks in structured finite-dimensional spaces spanned by compactly supported basis functions, such as piecewise linear polynomials. In particular, we assume that pairwise interactions between agents are not directly observed and that only limited trajectory data are available. To address these challenges, we propose two complementary identification strategies. The first based on random-batch sampling, which compensates for latent interactions while preserving the statistical structure of the full dynamics in expectation. The second based on a mean-field approximation, where the empirical particle density reconstructed from the data defines a continuous nonlocal regression problem. Numerical experiments demonstrate the effectiveness and robustness of the proposed framework, showing accurate reconstruction of both interaction and diffusion kernels even from partially observed. The method is validated on benchmark models, including bounded-confidence and attraction-repulsion dynamics, where the two proposed strategies achieve comparable levels of accuracy.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "cs.LG",
+          "cs.NA",
+          "math.DS",
+          "math.NA"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2603.15927",
+        "pdf_url": "https://arxiv.org/pdf/2603.15927"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The contribution is data-driven recovery of interaction and diffusion kernels, without a central selected dynamical invariant.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2606.18116",
+        "versioned_id": "2606.18116v2",
+        "title": "Flocking and Mean-Field Analysis of Delayed Leader-Follower Cucker-Smale System",
+        "authors": [
+          "Chiara Cicolani"
+        ],
+        "abstract": "Inspired by \\cite{CCP}, we investigate a delayed leader-follower Cucker-Smale model describing the collective dynamics of interacting agents subject to communication lags. We first study the particle dynamics and establish sufficient conditions ensuring the emergence of asymptotic flocking. Our analysis shows that velocity alignment and bounded spatial dispersion persist despite the presence of delays and heterogeneous interactions between leaders and followers. We then derive and analyze two continuum descriptions of the system. In the first regime, the number of leaders is kept fixed while the number of followers tends to infinity, leading to a hybrid particle-kinetic model. In the second regime, both populations become infinitely large, yielding a fully kinetic delayed leader-follower model. For both mean-field formulations, we prove global existence, uniqueness, and Wasserstein stability of measure-valued solutions. These results provide a rigorous mathematical framework for the study of collective dynamics with leadership and memory effects and establish a bridge between delayed flocking models and their continuum counterparts.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.AP",
+          "math.DS",
+          "math.OC"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2606.18116",
+        "pdf_url": "https://arxiv.org/pdf/2606.18116"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Delayed flocking and continuum well-posedness of interacting-agent models are central, without a substantive selected profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2607.14693",
+        "versioned_id": "2607.14693v2",
+        "title": "Revisiting Ammann bars: new aperiodic tile sets",
+        "authors": [
+          "Shigeki Akiyama",
+          "Tadahisa Hamada",
+          "Katsuki Ito"
+        ],
+        "abstract": "This note announces new aperiodic tile sets and places them in the history, which goes back to the lines that Ammann drew on his tiles as matching rules. We start from such a pattern of lines, the Ammann bars, visible in any tiling by the recently discovered aperiodic monotile known as the Smith Turtle, and we isolate its combinatorial content in an object we call a Sturmian lattice: three families of parallel lines in which the gap between consecutive lines takes two values only, distributed according to a single parameter $\\alpha$. We then reverse the construction and build, for every real quadratic irrational $\\alpha$, a finite set of tiles with matching rules that tiles the plane and forces every one of its tilings to carry a Sturmian lattice of slope $\\alpha$, up to Galois conjugacy. These tile sets are aperiodic, and their expansion constants realize a unit of every real quadratic field. The construction does not rely on substitution or hierarchical structure, and the resulting tile sets need not enforce a self-similar substitution structure. A classification of Sturmian lattices and complete proofs are given in the full version.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.CO",
+          "math.DS",
+          "math.NT"
+        ],
+        "announced_at": "2026-12-04T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2607.14693",
+        "pdf_url": "https://arxiv.org/pdf/2607.14693"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Aperiodic tilings, Sturmian combinatorics, and matching rules directly match symbolic and topological dynamics.",
+        "tldr": "The note announces finite aperiodic tile sets forcing Sturmian lattices at every real quadratic irrational slope, up to Galois conjugacy.",
+        "problem": "Extract the combinatorics of Ammann bars and reverse it into new finite aperiodic tile sets.",
+        "main_result": "A Sturmian lattice comprises three families of parallel lines with two gap values distributed according to one parameter. For every real quadratic irrational \\(\\alpha\\), the announced construction gives a finite tile set that tiles the plane and forces a Sturmian lattice of slope \\(\\alpha\\), up to Galois conjugacy. The sets are aperiodic and their expansion constants realize a unit of every real quadratic field. The construction does not rely on substitution or hierarchy, and need not enforce a self-similar substitution structure. The note states that classification and complete proofs appear in the full version.",
+        "methods": [
+          "Extracting Sturmian lattices from Ammann-bar patterns and reversing the construction through matching rules."
+        ],
+        "context": "Aperiodic tilings, Sturmian lattices, and real quadratic fields.",
+        "keywords": [
+          "aperiodic tiles",
+          "Ammann bars",
+          "Sturmian lattices",
+          "matching rules"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    }
+  ],
+  "counts": {
+    "HIGH PRIORITY": 9,
+    "RELATED / POSSIBLY INTERESTING": 7,
+    "LOW PRIORITY": 11
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2026-12-04T07:59:09.978557Z",
+      "feed_published_at": "2026-12-04T00:00:00-05:00",
+      "feed_build_at": "2026-12-04T05:22:26Z",
+      "feed_date": "2026-12-04",
+      "sha256": "ef252e02d59a7b0b1266caa507713049a3c4cb37844a0f1641afd9a7854cffbd",
+      "byte_length": 72981,
+      "capture_run_url": null
+    }
+  ]
+}
