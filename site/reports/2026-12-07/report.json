@@ -1,0 +1,1063 @@
+{
+  "schema_version": 2,
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T08:01:12.283919Z",
+  "feed_build_at": "2026-12-07T05:00:46Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "This report covers 26 unseen announcements: 5 high priority, 12 related, and 9 low priority. High-priority themes include pseudo-circle orbits, topological conjugacies and centralizers, higher-dimensional Julia-set geometry, semigroup orbit growth, and surface stretch factors. Related work concerns stationary or invariant measures, random attractors and synchronization, Lyapunov statistics, and geometric Hamiltonian or invariant-manifold dynamics. No followed-author matches occur in this input.",
+  "papers": [
+    {
+      "paper": {
+        "arxiv_id": "2612.06793",
+        "versioned_id": "2612.06793v1",
+        "title": "Stationary densities of random maps with additive BV noise: existence, regularity and certified Ulam approximation",
+        "authors": [
+          "Maria Jos\\'e Pacifico",
+          "Ricardo Bioni Liberalquino",
+          "Isaia Nisoli"
+        ],
+        "abstract": "We consider maps of the torus perturbed by additive noise of a fixed size whose density is of bounded variation, such as uniform noise on a box. With no expansion or hyperbolicity assumption on the map, the noise sends every integrable density to a density of bounded variation. This gives the existence of stationary densities and, in every dimension, explicit bounds in $L^1$ on the error of the Ulam discretization of the annealed transfer operator. Combined with a coarse-fine recursion, these bounds reduce the proof that the operator is mixing to a finite computation, after which the stationary density is computed with a certified error in $L^1$. We apply the method in dimension two, with uniform noise, to the H\\'enon map and to two models of Poincar\\'e maps of Lorenz flows: a Lorenz-like map and a contracting Lorenz map.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06793",
+        "pdf_url": "https://arxiv.org/pdf/2612.06793"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Stationary densities, mixing, and transfer operators provide a direct invariant-measure connection in random dynamics.",
+        "tldr": "Fixed-size additive noise with a bounded-variation density yields stationary densities and certified Ulam error bounds without expansion or hyperbolicity assumptions.",
+        "problem": "Establish regularity and existence of stationary densities and rigorous discretization errors for randomly perturbed torus maps.",
+        "main_result": "The noise sends every integrable density to one of bounded variation. This gives stationary densities and explicit \\(L^1\\) Ulam-discretization bounds for the annealed transfer operator in every dimension. Combined with a coarse-fine recursion, the bounds reduce a proof of mixing to a finite computation; after that certification the stationary density is computed with certified \\(L^1\\) error. Two-dimensional uniform-noise applications treat the Hénon map and two Lorenz Poincaré-map models.",
+        "methods": [
+          "Bounded-variation noise regularization.",
+          "Ulam discretization and a coarse-fine recursion."
+        ],
+        "context": "Random maps, annealed transfer operators, and stationary densities.",
+        "keywords": [
+          "stationary densities",
+          "additive noise",
+          "Ulam approximation",
+          "mixing"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06992",
+        "versioned_id": "2612.06992v1",
+        "title": "Self-similar Orbits in the Kepler-Heisenberg Problem",
+        "authors": [
+          "Holger R. Dullin",
+          "Jonathan H. Skelton"
+        ],
+        "abstract": "We consider the Kepler problem posed on the Heisenberg geometry. This Hamiltonian system exhibits novel self-similar orbits and is completely integrable on the zero-energy level set. We prove the existence of self-similar orbits and determine their geometric properties, up to collision, via rotation numbers and dilation numbers on the cylinder $S^1\\times S^1\\times \\mathbb{R}$. We prove that (quasi-)periodic orbits are uniquely classified by a rotation number $R \\in (-1,1)$. Finally, we show that every orbit is either (quasi-)periodic or has finite time blow-up.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math-ph",
+          "math.MP",
+          "nlin.SI"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06992",
+        "pdf_url": "https://arxiv.org/pdf/2612.06992"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Rotation-number classification and the geometry of self-similar Hamiltonian trajectories give a topological-dynamical connection.",
+        "tldr": "The Kepler-Heisenberg problem admits self-similar orbits with geometric descriptions through rotation and dilation numbers.",
+        "problem": "Prove existence and classify the geometry of self-similar and periodic or quasiperiodic Kepler-Heisenberg trajectories.",
+        "main_result": "The system is completely integrable on its zero-energy level. The authors prove existence of self-similar orbits and describe their geometry up to collision through rotation and dilation numbers on \\(S^1\\times S^1\\times\\mathbb R\\). Periodic and quasiperiodic orbits are uniquely classified by a rotation number \\(R\\in(-1,1)\\). The abstract states the dichotomy that every orbit is periodic or quasiperiodic, or has finite-time blow-up.",
+        "methods": [
+          "Rotation numbers and dilation numbers on the stated cylinder."
+        ],
+        "context": "Hamiltonian dynamics in Heisenberg geometry and orbit classification.",
+        "keywords": [
+          "Kepler-Heisenberg problem",
+          "self-similar orbits",
+          "rotation number",
+          "finite-time blow-up"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07077",
+        "versioned_id": "2612.07077v1",
+        "title": "Limiting Behavior of Invariant Measures for Stochastic Fractional Reaction-Diffusion Equations with Infinite Delay and Nonlinear Multiplicative Noise on Unbounded Domains",
+        "authors": [
+          "Tianhao Zeng",
+          "Ruiyan Hu Yusen Lin"
+        ],
+        "abstract": "This paper investigates the existence and upper semicontinuity of invariant measures for stochastic fractional reaction-diffusion equations with infinite delay driven by nonlinear multiplicative noise on $\\mathbb R^n$. By establishing uniform estimates, equicontinuity in probability, and spatial and temporal tail estimates, we derive a tightness criterion for probability measures on the infinite-delay phase space $\\mathcal C_r$. The existence of invariant measures is then proved using the Krylov-Bogolyubov theorem. Furthermore, we establish the upper semicontinuity of the set of invariant measures as the noise intensity tends to zero.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.PR"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07077",
+        "pdf_url": "https://arxiv.org/pdf/2612.07077"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Existence and zero-noise limits of invariant measures directly match the invariant-measure part of the related profile.",
+        "tldr": "Invariant measures exist for the stated fractional reaction-diffusion equations with infinite delay, and their sets are upper semicontinuous as noise vanishes.",
+        "problem": "Establish tightness, invariant measures, and their limiting behavior on an infinite-delay phase space.",
+        "main_result": "For the stated stochastic fractional reaction-diffusion equations on unbounded Euclidean space with infinite delay and nonlinear multiplicative noise, the authors obtain a tightness criterion on the infinite-delay phase space. They prove existence of invariant measures and upper semicontinuity of the set of invariant measures as noise intensity tends to zero. Detailed coefficient assumptions are not specified in the abstract.",
+        "methods": [
+          "Uniform estimates and equicontinuity in probability.",
+          "Spatial and temporal tail estimates.",
+          "The Krylov-Bogolyubov theorem."
+        ],
+        "context": "Stochastic delay equations and invariant-measure limits.",
+        "keywords": [
+          "invariant measures",
+          "infinite delay",
+          "zero-noise limit",
+          "fractional reaction-diffusion"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07159",
+        "versioned_id": "2612.07159v1",
+        "title": "Collision-free action minimizers for prograde double-double orbits in the equal-mass four-body problem",
+        "authors": [
+          "Zijian Meng"
+        ],
+        "abstract": "In the planar equal-mass four-body problem, we consider the collinear to rectangle boundary problem introduced by Kuang and Yan~\\cite{KY} for prograde double-double orbits. We prove that for every rotation angle $0<\\alpha\\leq\\pi/4$, the action minimum is attained and every minimizer is collision-free, extending Kuang and Yan's range $0<\\alpha\\leq\\pi/7$. The proof uses an explicit family of comparison paths to obtain an upper bound for the action. By constructing a new path through reflection across the rectangle axis, a lower bound for the action of paths with collisions is established using the Kepler action estimates. Symmetric extension then yields periodic or quasiperiodic double-double orbits according as $\\alpha/\\pi$ is rational or irrational.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07159",
+        "pdf_url": "https://arxiv.org/pdf/2612.07159"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Variational construction and symmetric extension of periodic or quasiperiodic Hamiltonian trajectories give a geometric-dynamical connection.",
+        "tldr": "The stated equal-mass four-body boundary problem has attained, collision-free action minima over an extended rotation-angle range.",
+        "problem": "Exclude collisions in action minimizers for the collinear-to-rectangle boundary problem for prograde double-double orbits.",
+        "main_result": "In the planar equal-mass four-body problem, for every \\(0<\\alpha\\le\\pi/4\\), the action minimum is attained and every minimizer is collision-free, extending the cited range ending at \\(\\pi/7\\). Symmetric extension yields periodic or quasiperiodic double-double orbits according as \\(\\alpha/\\pi\\) is rational or irrational.",
+        "methods": [
+          "Explicit comparison paths giving an action upper bound.",
+          "Reflection across the rectangle axis and Kepler action lower estimates for collision paths.",
+          "Symmetric extension."
+        ],
+        "context": "Variational Hamiltonian dynamics and collision-free four-body orbits.",
+        "keywords": [
+          "action minimizers",
+          "four-body problem",
+          "collision exclusion",
+          "periodic orbits"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07199",
+        "versioned_id": "2612.07199v1",
+        "title": "Construction of the delay Lyapunov function for a scalar periodic equation with delay",
+        "authors": [
+          "Irina V. Aleksandrova",
+          "Juan J. L. Vel\\'azquez"
+        ],
+        "abstract": "The delay Lyapunov matrix naturally extends the solution to the classical Lyapunov matrix equation to linear time delay systems. This work is devoted to the explicit construction of this matrix, called in the sequel the delay Lyapunov function, for a scalar periodic equation with delay. For this class of equations, the delay Lyapunov function is defined as a solution to a hyperbolic PDE with delay and nonstandard boundary conditions, making its construction highly nontrivial. Our construction is based on the fundamental solution of a wave equation and its initial profile, for which a Fredholm integral equation of the second kind is derived. The construction becomes particularly explicit in the special case where the coefficient of the delayed term does not change sign. In this case, a Fourier series expansion of the delay Lyapunov function is obtained, whose coefficients are determined by delay Lyapunov functions associated with a family of auxiliary equations with constant complex-valued coefficients. This series expansion makes it possible to express the exponential stability of the periodic equation entirely in terms of its delay Lyapunov function, thereby extending analogous results for equations with constant coefficients. The presented construction is consistent with known results for equations with constant coefficients and is validated numerically. It is potentially useful in a broad range of control problems which typically involve Lyapunov equations.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07199",
+        "pdf_url": "https://arxiv.org/pdf/2612.07199"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is construction of delay Lyapunov functions and stability tests for scalar delay equations, without a central selected profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07226",
+        "versioned_id": "2612.07226v1",
+        "title": "Delay Lyapunov Matrix and the Exponential Test Functions Framework",
+        "authors": [
+          "Irina V. Aleksandrova"
+        ],
+        "abstract": "In this work, we propose a new exponential test functions framework in the context of the delay Lyapunov matrix-based stability tests for linear time-invariant retarded-type systems with multiple delays. First, we derive new stability criteria in terms of the delay Lyapunov matrix that require verifying the positive definiteness of a finite set of matrices whose dimension matches the system dimension. Second, our framework reveals an interesting connection between the values of the functionals with prescribed derivatives and the Laplace transform of the delay Lyapunov matrix. Some Laplace-domain properties of the delay Lyapunov matrix are discussed as well.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07226",
+        "pdf_url": "https://arxiv.org/pdf/2612.07226"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The work concerns finite-matrix stability criteria for linear delay systems, without a substantive connection to the strongest research interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07279",
+        "versioned_id": "2612.07279v1",
+        "title": "Logistic Linearization of Gene Regulatory Networks:Affine Approximations, Error Bounds, and Bifurcation Analysis",
+        "authors": [
+          "Ismail Belgacem"
+        ],
+        "abstract": "Models of gene regulatory networks describe how each gene is switched on or off by proteins that other genes produce. These switches are S-shaped regulation functions, so the models are nonlinear, and their analysis and the design of synthetic circuits rely largely on simulation. We show how such a model can be replaced, near the switching thresholds, by a linear model whose error is known exactly. Each switch is written as a logistic function with the same threshold, and the same slope there, as the usual Hill function. The error of the straight-line approximation of a logistic switch then has an exact closed form; it is of third order near the threshold and gives rigorous bounds for switches combined by AND and OR logic. For any network whose regulation is given by Boolean rules, the linear model is written directly from the wiring diagram, and an exact identity gives the error of its steady state. For rings of repressing genes, such as the repressilator, the linear model gives the oscillation threshold and frequency in closed form; both are exact for the nonlinear ring when its steady state lies at the thresholds. Benchmark circuits show where the approximation is accurate and where it fails. Finally, the linear model supports pole placement, linear--quadratic and robust feedback design. For inducer inputs, which act multiplicatively, we certify a region of initial states from which the controlled nonlinear network returns to its target, and feedback suppresses the oscillations of the repressilator.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07279",
+        "pdf_url": "https://arxiv.org/pdf/2612.07279"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Gene-network linearization, bifurcation prediction, and feedback design are central, without a selected dynamical invariant as a central theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07300",
+        "versioned_id": "2612.07300v1",
+        "title": "Orbits of the pseudo-circle revisited",
+        "authors": [
+          "Jan P. Boronski"
+        ],
+        "abstract": "Let $P$ be the pseudo-circle. We show that for every $x\\in P$ the set $\\{f(x): f\\colon P\\to P \\text{ a continuous surjection}\\}$ is of the first category in $P$. As a consequence, $P$ contains a Cantor set of points, neither of which can be mapped to each other by a continuous surjection of $P$; in particular, the homeomorphism group of $P$ has $2^{\\aleph_0}$ orbits, each of the first category. This strengthens results of Kennedy and Rogers and of Sturm, and addresses a question of Kuperberg and Gammon.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.GN"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07300",
+        "pdf_url": "https://arxiv.org/pdf/2612.07300"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Orbit structure under surjections and the homeomorphism group directly matches topological dynamics and group actions.",
+        "tldr": "Every continuous-surjection orbit in the pseudo-circle is meagre, and its homeomorphism group has continuum many meagre orbits.",
+        "problem": "Determine the size and category of point orbits under continuous surjections and homeomorphisms of the pseudo-circle.",
+        "main_result": "For each point of the pseudo-circle \\(P\\), its images under all continuous surjections from \\(P\\) onto itself form a first-category subset of \\(P\\). There is a Cantor set of points no two of which can be mapped to one another by such a surjection. In particular, the homeomorphism group has \\(2^{\\aleph_0}\\) orbits, each of first category.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Pseudo-circle topology and orbit structure of transformation groups.",
+        "keywords": [
+          "pseudo-circle",
+          "homeomorphism group",
+          "meagre orbits",
+          "continuous surjections"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07361",
+        "versioned_id": "2612.07361v1",
+        "title": "On the number of topological conjugacies between Devaney chaotic maps",
+        "authors": [
+          "Jauda P P",
+          "Vinod Kumar P B"
+        ],
+        "abstract": "For continuous maps $f$ and $g$ of a metric space $(X,d)$ let $[f,g]$ be the set of all homeomorphisms $h$ of $X$ with $h\\circ f=g\\circ h$. We ask which cardinalities $|[f,g]|$ occur when $f$ and $g$ are Devaney chaotic maps of $X$. On the interval and on the real line the number of conjugacies between two chaotic maps is $0$ or $1$ or $2$ or infinite. On the circle every natural number occurs. For every degree $d$ and every divisor $k$ of $d-1$ we construct chaotic circle maps of degree $d$ with cyclic centraliser of order $k$ and with dihedral centraliser of order $2k$ and we show that for $d\\neq1$ no other finite centralisers occur among piecewise monotone maps of degree $d$. We also study the sets of pairs of chaotic maps with a prescribed number of conjugacies as subsets of the square of the space of chaotic maps. We describe them completely for unimodal maps and for circle coverings.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.GN"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07361",
+        "pdf_url": "https://arxiv.org/pdf/2612.07361"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Topological conjugacies, Devaney chaos, and centralizer groups directly match topological dynamics and dynamical symmetry groups.",
+        "tldr": "The paper determines possible numbers of conjugacies in several one-dimensional settings and constructs finite centralizers for chaotic circle maps.",
+        "problem": "Determine which cardinalities of the set of topological conjugacies occur between two Devaney-chaotic maps.",
+        "main_result": "On the interval and real line, the number is zero, one, two, or infinite; on the circle every natural number occurs. For the stated degree \\(d\\) and divisors \\(k\\) of \\(d-1\\), chaotic circle maps are constructed with cyclic centralizer of order \\(k\\) or dihedral centralizer of order \\(2k\\). When \\(d\\ne1\\), no other finite centralizers occur among piecewise monotone maps of that degree. The sets of pairs having prescribed conjugacy counts are completely described for unimodal maps and circle coverings.",
+        "methods": [
+          "Constructions of chaotic circle maps with prescribed cyclic or dihedral centralizers."
+        ],
+        "context": "One-dimensional topological dynamics and centralizers.",
+        "keywords": [
+          "topological conjugacy",
+          "Devaney chaos",
+          "centralizers",
+          "circle maps"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07576",
+        "versioned_id": "2612.07576v1",
+        "title": "From Excitability to Multistability: A Detailed Bifurcation Analysis of the Barreto-Cressman-type Neural Models",
+        "authors": [
+          "Niteen Kumar",
+          "Stefano Pagani",
+          "Suneet Singh",
+          "Paola F. Antonietti"
+        ],
+        "abstract": "Neuronal dynamics operate on multiple time scales, with membrane potential evolving on a fast scale coupled with ionic concentrations varying on a slower scale. Changes in ionic concentrations play a key role in regulating neuronal excitability and spiking activity, leading to bursting behavior under specific conditions. This study provides a bifurcation analysis of the Barreto Cressman and reduced Barreto Cressman models, as well as the unified Barreto Cressman model, to identify the parameter range for the occurrence of bursting activity. With one parameter bifurcation analysis, we identified critical transition points such as limit points, Hopf points, and limit points of cycles, and the parameter range for stable, oscillatory, and multistable behavior. With two parameter bifurcation analysis, we identified high order bifurcation points, including cusp, Bogdanov Takens, and generalized Hopf points, and delineated regions of different behaviors and transitions between bursting and non bursting states. The numerical comparison shows that, for low values of bath potassium concentration and pump strength, there is good agreement between the reduced Barreto Cressman and the Barreto Cressman models. For higher values of bath potassium concentration, a significant shift in the bifurcation points is observed, resulting in discrepancies in the dynamical behavior of neurons. By adding the chloride dynamics to the full model, a unified model is developed. The bifurcation analysis of the unified model contributes to a more comprehensive understanding of bursting behavior in neuronal systems and may have potential implications for seizure modeling, prediction, and control strategies.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07576",
+        "pdf_url": "https://arxiv.org/pdf/2612.07576"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Numerical bifurcation analysis of neural bursting models is central, without a substantive selected entropy, symbolic, dimension, or group-action component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07743",
+        "versioned_id": "2612.07743v1",
+        "title": "Coincidences of absolutely continuous invariant probability measures for generalised $\\beta$-transformations",
+        "authors": [
+          "Yiming Ding",
+          "Shoucong Peng",
+          "Yun Sun"
+        ],
+        "abstract": "We classify coincidences of absolutely continuous invariant probability measures for the generalised $\\beta$-transformations $T_{\\beta,\\alpha}(x)=\\{\\beta x+\\alpha\\}$ on $[0,1)$, where $\\beta>1$ is non-integer, $\\alpha\\in[0,1)$, and $\\{\\cdot\\}$ denotes the fractional part. In every non-trivial coincidence the common density has exactly two non-zero jumps on the circle, positive at $\\alpha$ and negative at $\\{\\beta+\\alpha\\}$ for each map. The measure thus determines the translation parameter $\\alpha$. Each map interchanges the two endpoint images, sends them to the same point, or fixes them both. We parametrise each such coincidence class by its unique matching member. The slopes of any two distinct members differ by $1$ or $2$. All slopes in a non-trivial coincidence class are quadratic irrationals. A class has at most three members, and this bound is attained.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07743",
+        "pdf_url": "https://arxiv.org/pdf/2612.07743"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Classification of shared absolutely continuous invariant measures in interval dynamics gives a direct invariant-measure connection.",
+        "tldr": "A non-trivial coincidence class of invariant measures for the stated generalized beta-transformations has at most three maps, and the bound is attained.",
+        "problem": "Classify distinct generalized beta-transformations having the same absolutely continuous invariant probability measure.",
+        "main_result": "For \\(T_{\\beta,\\alpha}(x)=\\{\\beta x+\\alpha\\}\\) on \\([0,1)\\), with noninteger \\(\\beta>1\\) and \\(\\alpha\\in[0,1)\\), every non-trivial common density has exactly two nonzero circle jumps with the stated opposite signs at the endpoint images. The measure determines \\(\\alpha\\). Each class is parametrized by its unique matching member; distinct slopes differ by one or two, all slopes are quadratic irrationals, and each class has at most three members, with equality possible.",
+        "methods": [
+          "Parametrization through the unique matching member of a coincidence class."
+        ],
+        "context": "Generalized beta-transformations and absolutely continuous invariant measures.",
+        "keywords": [
+          "beta-transformations",
+          "invariant densities",
+          "coincidence classes",
+          "matching"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07764",
+        "versioned_id": "2612.07764v1",
+        "title": "Existence and approximation of heteroclinic connections in a delayed enzyme-mediated replication model exhibiting {\\tau}-tipping",
+        "authors": [
+          "A. G\\'omez",
+          "N. Morales",
+          "J. Sardany\\'es",
+          "E. A. Turner",
+          "M. Zamora"
+        ],
+        "abstract": "Viral RNA replication depends on polymerases whose production and functional activation introduce delays into genome amplification. Recent models show that these delays can induce extinction by reorganizing the basins of attraction of extinction and persistence, a phenomenon termed $\\tau$-tipping. Here, we characterize the heteroclinic connections in a minimal model exhibiting this phenomenon, in which a replicator produces the polymerase that mediates its amplification. For a degradation rate $0<\\varepsilon<1/3$, the system has three equilibria: extinction, $P_0$, an intermediate threshold state, $P_-$, and persistence, $P_+$. We prove that $P_0$ and $P_+$ remain locally asymptotically stable for every $\\tau\\geq0$. At $P_-$, a simple, strictly dominant positive characteristic root determines a one-dimensional strong unstable manifold. Its branches form monotone heteroclinic connections to $P_+$ and $P_0$ for every delay. Below an explicit spectral threshold $\\tau_0(\\varepsilon)$, these connections are unique up to time translation and exhaust all nonconstant complete trajectories emerging from $P_-$. This threshold governs uniqueness, not extinction tipping. We also derive two-term backward asymptotic expansions and construct explicit upper solutions yielding rigorous descending enclosures through monotone iteration, with a finite-interval implementation for numerical approximation. These results complement previous numerical observations of $\\tau$-tipping by establishing the persistence of two ordered routes away from the threshold state, while both terminal equilibria remain stable. They characterize the outgoing heteroclinic structure without determining the delay-dependent boundary separating the basins.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07764",
+        "pdf_url": "https://arxiv.org/pdf/2612.07764"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "A strong unstable manifold and its global heteroclinic branches provide a substantial connection to invariant-manifold dynamics despite the replication-model application.",
+        "tldr": "Two monotone heteroclinic routes from the threshold equilibrium persist for every delay. A spectral threshold controls uniqueness rather than extinction tipping.",
+        "problem": "Establish the outgoing heteroclinic structure of the delayed enzyme-mediated replication model.",
+        "main_result": "For \\(0<\\varepsilon<1/3\\), extinction \\(P_0\\) and persistence \\(P_+\\) remain locally asymptotically stable for every \\(\\tau\\ge0\\). At \\(P_-\\), a simple strictly dominant positive characteristic root gives a one-dimensional strong unstable manifold whose branches connect monotonically to the two stable equilibria for every delay. Below the stated spectral threshold, the connections are unique up to time translation and exhaust nonconstant complete trajectories emerging from \\(P_-\\). The result does not determine the delay-dependent basin boundary.",
+        "methods": [
+          "Two-term backward asymptotic expansions.",
+          "Explicit upper solutions and monotone iteration giving descending enclosures.",
+          "A finite-interval numerical approximation implementation."
+        ],
+        "context": "Delay dynamics, unstable manifolds, heteroclinic connections, and tipping.",
+        "keywords": [
+          "heteroclinic connections",
+          "strong unstable manifold",
+          "delay equations",
+          "monotone iteration"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07897",
+        "versioned_id": "2612.07897v1",
+        "title": "Quasicircles are not Julia sets in higher dimensions, but line segments are",
+        "authors": [
+          "Alastair N. Fletcher",
+          "Gaven J. Martin"
+        ],
+        "abstract": "We show that if the Julia set of a uniformly quasiregular map of $\\mathbb{S}^n$, $n\\ge3$, is a topological circle $C$, then no subarc of $C$ is of bounded turning, that is, $C$ contains no quasi-arc. Consequently no quasicircle, and in particular no round circle, is the Julia set of a uniformly quasiregular map in dimension at least three, in contrast with the plane. Arcs behave differently. For every $n\\ge2$ we construct a uniformly quasiregular map of $\\mathbb{S}^n$ whose Julia set is a line segment. The difference is topological. The complement of a circle carries a linking class which the map must preserve, and this forces it to be a parabolic basin, while the complement of an arc has trivial reduced homology and can be an attracting basin. We describe the dynamics that a map with circle Julia set $C$ would have. It is a local homeomorphism near $C$, its restriction to $C$ is topologically conjugate to $z\\mapsto z^{\\pm d}$, where $d$ is the degree, and orbits in the complement approach a parabolic fixed point $q\\in C$ tangentially to $C$. They are locked by quasisymmetry to nearby points of $C$, which move away from $q$, and this forces $C$ to fold back on itself. We also show that $C$ is locally flat at every point or at none.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CV"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07897",
+        "pdf_url": "https://arxiv.org/pdf/2612.07897"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Julia-set geometry, topological conjugacy, and circle-versus-arc obstructions directly match topological and fractal aspects of dynamics.",
+        "tldr": "Higher-dimensional uniformly quasiregular Julia circles contain no quasi-arcs, while Julia line segments can be constructed in every dimension at least two.",
+        "problem": "Determine whether circles and arcs can occur as Julia sets of uniformly quasiregular sphere maps.",
+        "main_result": "If such a map on \\(\\mathbb S^n\\), \\(n\\ge3\\), has a topological-circle Julia set \\(C\\), no subarc of \\(C\\) has bounded turning. Thus no quasicircle is a Julia set in these dimensions. In contrast, a line-segment Julia set is constructed for every \\(n\\ge2\\). A map with circle Julia set would be a local homeomorphism near it, restrict to a map conjugate to \\(z\\mapsto z^{\\pm d}\\), and have complementary orbits approaching a parabolic fixed point tangentially. The circle is locally flat everywhere or nowhere.",
+        "methods": [
+          "A preserved linking class in the circle complement.",
+          "Comparison with the trivial reduced homology of an arc complement.",
+          "Quasisymmetric locking of nearby complementary and circle orbits."
+        ],
+        "context": "Uniformly quasiregular dynamics, Julia sets, and topology of complements.",
+        "keywords": [
+          "Julia sets",
+          "quasicircles",
+          "uniformly quasiregular maps",
+          "bounded turning",
+          "topological conjugacy"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06467",
+        "versioned_id": "2612.06467v1",
+        "title": "Semigroups of homotheties, monomials, and polynomials under composition",
+        "authors": [
+          "Wade Hindes"
+        ],
+        "abstract": "We develop tools for studying the structure of semigroups generated by homotheties of a vector space, including simple criteria for such semigroups to be free and for them to decompose as free products. We then use these tools, via the leading term map and a natural action of monomials by homotheties, to study semigroups of polynomials under composition; for example, we show that polynomials whose leading coefficients are multiplicatively independent relative to their degrees generate a free semigroup. Finally, we apply these results to obtain asymptotics for the number of points of bounded height in semigroup orbits over number fields, and to show that for every $\\kappa>0$ the orbit of a suitable point modulo a prime $\\mathfrak{p}$ has more than $(\\log \\mathrm{N}\\mathfrak{p})^{\\kappa}$ elements for a set of primes of density one.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NT",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06467",
+        "pdf_url": "https://arxiv.org/pdf/2612.06467"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Semigroup actions, free composition structure, and arithmetic orbit growth directly match action dynamics and orbit-complexity interests.",
+        "tldr": "Criteria for free homothety semigroups transfer to polynomial composition and yield arithmetic orbit-counting consequences.",
+        "problem": "Describe semigroups generated by homotheties and use their structure to study polynomial-composition orbits.",
+        "main_result": "The authors give freeness and free-product criteria for homothety semigroups. Polynomials whose leading coefficients are multiplicatively independent relative to their degrees generate a free semigroup. Applications give bounded-height orbit asymptotics over number fields and, for every \\(\\kappa>0\\), a suitable point whose orbit modulo a prime \\(\\mathfrak p\\) has more than \\((\\log\\mathrm N\\mathfrak p)^\\kappa\\) elements for a density-one set of primes. Exact bounded-height asymptotics are not specified in the abstract.",
+        "methods": [
+          "The leading-term map.",
+          "A natural monomial action by homotheties."
+        ],
+        "context": "Arithmetic dynamics, homothety actions, and polynomial semigroups.",
+        "keywords": [
+          "semigroup actions",
+          "polynomial composition",
+          "free semigroups",
+          "arithmetic orbits"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06821",
+        "versioned_id": "2612.06821v1",
+        "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+        "authors": [
+          "Abdelrahman Sayed Sayed"
+        ],
+        "abstract": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.LG",
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.06821",
+        "pdf_url": "https://arxiv.org/pdf/2612.06821"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The thesis addresses safety verification of neural ODE vision models, without a central selected dynamical invariant.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07038",
+        "versioned_id": "2612.07038v1",
+        "title": "A doubly fractional Cahn-Hilliard equation with singular potential: regularity and the global attractor",
+        "authors": [
+          "Ahmed Bonfoh",
+          "Maurizio Grasselli",
+          "Giulio Schimperna"
+        ],
+        "abstract": "We consider a Cahn-Hilliard equation with constant mobility where the usual Laplace operators are replaced by spectral Laplace operators $(-\\Delta)^\\alpha$ and $(-\\Delta)^\\beta$ with homogeneous Neumann boundary conditions, for given $\\alpha,\\beta\\in(0,1)$. The potential density is a generalization of the Flory-Huggins (or logarithmic) potential. We prove well-posedness and instantaneous regularization in two cases $\\alpha + \\beta \\geq 1$ and $\\alpha+\\beta \\leq 1$. Then, we define a dissipative dynamical system and we establish the existence of the global attractor, provided that $\\alpha + \\beta>\\frac{1}{2}$ whenever $\\alpha+\\beta \\leq 1$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07038",
+        "pdf_url": "https://arxiv.org/pdf/2612.07038"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "A dissipative dynamical system and its global attractor provide a topological-dynamical connection in a fractional PDE setting.",
+        "tldr": "The stated fractional Cahn-Hilliard equation is well posed and instantaneously regularizing in both parameter regimes, with a global attractor under the stated restriction.",
+        "problem": "Establish regularity and long-time attracting dynamics for a doubly fractional Cahn-Hilliard equation with singular potential.",
+        "main_result": "The equation has constant mobility, spectral fractional Laplace operators with homogeneous Neumann boundary conditions, exponents \\(\\alpha,\\beta\\in(0,1)\\), and a generalized Flory-Huggins potential. Well-posedness and instantaneous regularization are proved in the regimes \\(\\alpha+\\beta\\ge1\\) and \\(\\alpha+\\beta\\le1\\). A dissipative dynamical system with global attractor is obtained, requiring \\(\\alpha+\\beta>1/2\\) in the latter regime.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Fractional dissipative PDEs and global attractors.",
+        "keywords": [
+          "Cahn-Hilliard equation",
+          "global attractor",
+          "fractional operators",
+          "singular potential"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07260",
+        "versioned_id": "2612.07260v1",
+        "title": "Many-Particle Limit of a Second-Order Nonlocal Car-Following Model",
+        "authors": [
+          "Fei Cao",
+          "Xiaoqian Gong",
+          "Michael Herty",
+          "Jeffrey Sheng"
+        ],
+        "abstract": "In this paper, we propose a second order non-local car-following model in Eulerian position-velocity variables and derive an equivalent Lagrangian formulation in terms of specific volumes and conserved markers. Under the equal-marker assumption, we establish global well-posedness of the discrete Lagrangian system for bounded admissible initial data. Reconstruction of vehicle positions and velocities yields global Eulerian solutions, with uniqueness among solutions whose spacings remain uniformly bounded from above and away from zero on finite time intervals. We formally derive the corresponding non-local macroscopic systems in both Lagrangian and Eulerian coordinates and rigorously justify the many-particle limit as the common vehicle length tends to zero. We show that uniform bounds, spatial total variation estimates, and temporal regularity yield subsequential convergence to weak solutions in Lagrangian coordinates. Convergence of the coordinate maps and their inverses then transfers these results to Eulerian densities, velocities, and mass fluxes. The Eulerian limit is a weak solution on a moving traffic region whose boundary is transported by the flow. We also provide numerical experiments in support of our analytical bounds and the micro-to-macro convergence.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07260",
+        "pdf_url": "https://arxiv.org/pdf/2612.07260"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main contribution is a traffic-model many-particle limit and weak-solution theory, without a substantive selected dynamical theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07482",
+        "versioned_id": "2612.07482v1",
+        "title": "Random Attractors and Synchronization for Singular SPDEs",
+        "authors": [
+          "Alexandra Blessing Neam\\c{t}u",
+          "Mazyar Ghani Varzaneh"
+        ],
+        "abstract": "We study random attractors and synchronization for singular stochastic partial differential equations with nonlinear multiplicative noise. Our main applications are the generalised parabolic Anderson model driven by temporally fractional Gaussian noise and the massive dynamical sine--Gordon equation, formulated through its transformed remainder. For bounded, sufficiently regular multiplicative coefficients, we construct random dynamical systems using regularity structures and stationary enhanced models with ergodic time-one noise shifts. Pathwise a priori estimates and spatial regularisation yield tempered absorbing sets and unique compact random pullback attractors whenever the linear drift parameter satisfies $\\mu<0$. We further derive estimates for the reconstructed derivative of the solution map that quantify its dependence on $\\mu$ and control the time-one Lipschitz constants on absorbing sets. For sufficiently negative $\\mu$, ergodic averaging yields singleton random attractors and almost-sure exponential synchronization along pullback iterates. In the white-in-time case $H=\\frac12$, we identify gPAM with its It\\^o formulation and establish synchronization for every $\\mu<0$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.PR",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07482",
+        "pdf_url": "https://arxiv.org/pdf/2612.07482"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Random attractors, ergodic averaging, and exponential synchronization give a substantial connection to random and topological dynamics.",
+        "tldr": "The stated singular SPDEs admit compact random pullback attractors for negative linear drift. Sufficiently negative drift gives singleton attractors and almost-sure exponential pullback synchronization.",
+        "problem": "Construct random dynamical systems and quantify drift conditions for attractors and synchronization with nonlinear multiplicative noise.",
+        "main_result": "For bounded sufficiently regular multiplicative coefficients, the authors construct random dynamical systems for the stated generalized parabolic Anderson and transformed massive sine-Gordon applications. For \\(\\mu<0\\), tempered absorbing sets yield unique compact random pullback attractors. Derivative estimates control time-one Lipschitz constants and, for sufficiently negative \\(\\mu\\), give singleton attractors and almost-sure exponential synchronization along pullback iterates. For white-in-time gPAM, the Itô identification gives synchronization for every \\(\\mu<0\\).",
+        "methods": [
+          "Regularity structures and stationary enhanced models with ergodic time-one shifts.",
+          "Pathwise a priori estimates and spatial regularization.",
+          "Derivative bounds and ergodic averaging."
+        ],
+        "context": "Singular stochastic PDEs, random dynamical systems, and synchronization.",
+        "keywords": [
+          "random attractors",
+          "synchronization",
+          "regularity structures",
+          "multiplicative noise"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07717",
+        "versioned_id": "2612.07717v1",
+        "title": "Convergence of the laws of finite-time Lyapunov exponents for stochastic partial differential equations in truncated Wasserstein distances",
+        "authors": [
+          "Alexandra Blessing",
+          "Dirk Bl\\\"omker"
+        ],
+        "abstract": "We study the approximation of the Wasserstein distance of the laws of finite-time Lyapunov exponents for stochastic partial differential equations with dissipative cubic and quadratic nonlinearities near phase transitions. Based on coming down from infinity estimates, we establish moment bounds for the approximation of the dynamics close to a transition by a stochastic differential equation called amplitude equation. We also show that every invariant measure of the rescaled SPDE has uniformly bounded moments and concentrates near the critical subspace. Under a Wasserstein contractivity assumption for the Markov semigroup of the amplitude equation, we can approximate the invariant measure of the SPDE with the one of the amplitude equation. Combining this approximation with estimates for the linearized dynamics, we prove that the laws of the finite-time Lyapunov exponents converge in a truncated Wasserstein distance. We illustrate the results for a Hopf bifurcation in the stochastic Swift-Hohenberg equation.",
+        "announce_type": "cross",
+        "categories": [
+          "math.PR",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07717",
+        "pdf_url": "https://arxiv.org/pdf/2612.07717"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Invariant measures and laws of finite-time Lyapunov exponents directly connect stochastic PDE approximation to ergodic and stability questions.",
+        "tldr": "Under the stated contractivity assumption, amplitude equations approximate invariant measures and finite-time Lyapunov-exponent laws of SPDEs near transitions.",
+        "problem": "Control distributional approximation of finite-time Lyapunov exponents for SPDEs with dissipative cubic and quadratic nonlinearities.",
+        "main_result": "Invariant measures of the rescaled SPDE have uniformly bounded moments and concentrate near the critical subspace. Assuming Wasserstein contractivity of the amplitude-equation Markov semigroup, the authors approximate SPDE invariant measures by those of the amplitude equation. Together with linearized-dynamics estimates, this gives convergence of finite-time Lyapunov-exponent laws in a truncated Wasserstein distance. A stochastic Swift-Hohenberg Hopf bifurcation illustrates the result.",
+        "methods": [
+          "Coming-down-from-infinity estimates.",
+          "Amplitude-equation approximation.",
+          "Invariant-measure and linearized-dynamics estimates."
+        ],
+        "context": "Stochastic bifurcations, invariant measures, and finite-time Lyapunov exponents.",
+        "keywords": [
+          "finite-time Lyapunov exponents",
+          "Wasserstein distance",
+          "amplitude equations",
+          "invariant measures"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07727",
+        "versioned_id": "2612.07727v1",
+        "title": "A Network Theoretic Quantification of the Orbital Carrying Capacity",
+        "authors": [
+          "Yirui Wang",
+          "Pietro De Marchi",
+          "Massimiliano Vasile"
+        ],
+        "abstract": "The growing population of anthropogenic space objects (ASOs) in Low Earth Orbit (LEO) has raised concerns about the long-term capacity of the orbital environment to host more objects. Hence the question of quantifying the orbital carrying capacity. In this paper we model the space environment as a complex network and we derive a system of equations tracking its average dynamical evolution. We will show that when the evolution of object size and mass is accounted for, in the absence of new launches, the population asymptotically converges towards zero, regardless of the initial value. Below a local instability threshold, the population decreases monotonically, whereas above this threshold, the population grows for a limited period of time, reaches a maximum and then asymptotically converges towards zero. Although the maximum can be very high and the increase can be quite fast, there is no divergence to infinity and runaway effect. Then, we will show that the interaction between regions of space plays a key role in driving the growth of the number of debris and the occurrence of collisions. Finally, from these two results we derive a definition of space carrying capacity and we show how different policies and regulations can affect the number of objects that can be hosted in a given region of space.",
+        "announce_type": "cross",
+        "categories": [
+          "math-ph",
+          "cs.CE",
+          "math.DS",
+          "math.MP",
+          "physics.space-ph"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07727",
+        "pdf_url": "https://arxiv.org/pdf/2612.07727"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Orbital-debris population modeling and carrying-capacity policies are central, without a selected entropy, symbolic, dimension, or action-dynamics theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07829",
+        "versioned_id": "2612.07829v1",
+        "title": "A two-point test for inertial manifolds in chaotic reaction-diffusion chains",
+        "authors": [
+          "Pavel V. Kuptsov"
+        ],
+        "abstract": "We propose a numerical two-point test for estimating the dimension of inertial manifolds in chaotic dynamical systems. While the previously developed angle test examines the hyperbolic separation of subspaces spanned by covariant Lyapunov vectors, the proposed method examines their consistency with the local nonlinear geometry of the attractor. Using the tangent subspaces at two nearby trajectory states, we account for the leading quadratic contribution to the deviation from the tangent space. For a sufficiently smooth inertial manifold, the resulting residual is expected to scale at least cubically with the distance between the states. The method requires no explicit computation of covariant Lyapunov vectors and can be implemented using orthogonal Lyapunov vectors. We apply the test to three chaotic reaction-diffusion chains consisting of Stuart-Landau oscillators, van der Pol oscillators, and Brusselators. In all three cases, the dimension estimates are in good agreement with those obtained using the angle test. The proposed test also reproduces finer features of the dependence of the diagnostic quantities on the trial dimension. A comparison of the three systems reveals that neither a low attractor dimension nor a nonsingular diffusion operator necessarily implies a low-dimensional inertial manifold. The two-point test provides additional numerical evidence for the existence of inertial manifolds based on their local geometry and serves as a complementary tool to the angle test.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.CD",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07829",
+        "pdf_url": "https://arxiv.org/pdf/2612.07829"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Attractor geometry, dimension diagnostics, and hyperbolic separation give a connection to geometric dynamics, although the contribution is numerical.",
+        "tldr": "A two-point numerical test provides additional geometric evidence for inertial manifolds in three chaotic reaction-diffusion chains.",
+        "problem": "Estimate inertial-manifold dimension by testing the consistency of tangent subspaces with nearby nonlinear trajectories.",
+        "main_result": "After accounting for the leading quadratic deviation from tangent spaces, a sufficiently smooth inertial manifold is expected to leave a residual of at least cubic order in point separation. The test uses orthogonal Lyapunov vectors without explicitly computing covariant ones. In Stuart-Landau, van der Pol, and Brusselator chains, dimension estimates agree well with the angle test. The results are numerical evidence; neither low attractor dimension nor nonsingular diffusion necessarily yields a low-dimensional inertial manifold in the comparisons.",
+        "methods": [
+          "Tangent subspaces at two nearby trajectory states and a quadratic correction.",
+          "Orthogonal Lyapunov vectors.",
+          "Comparison with the angle test on three reaction-diffusion chains."
+        ],
+        "context": "Chaotic attractor geometry and numerical inertial-manifold diagnostics.",
+        "keywords": [
+          "inertial manifolds",
+          "two-point test",
+          "Lyapunov vectors",
+          "attractor geometry"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07849",
+        "versioned_id": "2612.07849v1",
+        "title": "The Discriminant Surface of the Integrable Kovalevskaya-Goryachev-Chaplygin-Yehia Case in Rigid Body Dynamics",
+        "authors": [
+          "Pavel E. Ryabov",
+          "Stanislav S. Nikolaenko"
+        ],
+        "abstract": "We study the integrable Kovalevskaya-Goryachev-Chaplygin-Yehia case of rigid body dynamics at the zero value of the area integral. This system is a six-parameter family of Hamiltonian systems with two degrees of freedom which are completely integrable in the Liouville sense and possess an additional first integral of degree four. For the first time, an explicit parametrization of the discriminant surface of the algebraic curve defined by the L-A pair found by A. V. Tsiganov is constructed. On the basis of this parametrization, all known particular cases of the family are treated in a unified way, and invariant critical subsystems are singled out, i.e., integrable systems with one degree of freedom obtained by restricting the original Hamiltonian system to invariant subsets of the critical set of the momentum map. In the Kovalevskaya-Chaplygin-Yehia case with the center of mass on an axis of the quadratic potential, critical subsystems are found over all four components of the discriminant set and are integrated in elliptic quadratures; one of them generalizes the solution of E. I. Kharlamova and P. V. Kharlamov to the case of a quadratic potential. In the general Kovalevskaya-Chaplygin-Goryachev-Yehia case, an invariant critical manifold corresponding to one of the components of the discriminant set is found, and the motion on it is reduced to elliptic quadratures.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.07849",
+        "pdf_url": "https://arxiv.org/pdf/2612.07849"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Momentum-map critical sets and invariant-subsystem geometry offer a plausible connection to geometric Hamiltonian dynamics.",
+        "tldr": "An explicit discriminant-surface parametrization organizes critical subsystems of the stated integrable rigid-body family.",
+        "problem": "Describe the discriminant surface and associated invariant critical dynamics of the six-parameter integrable family at zero area integral.",
+        "main_result": "The authors parametrize the discriminant surface of the curve defined by Tsiganov’s L-A pair and use it to treat known particular cases and isolate one-degree-of-freedom critical subsystems. In the stated Kovalevskaya-Chaplygin-Yehia case, subsystems over all four discriminant components are integrated in elliptic quadratures. For the general family, an invariant critical manifold for one component is found and its motion reduced to elliptic quadratures.",
+        "methods": [
+          "Parametrization of the algebraic discriminant surface.",
+          "Restriction to invariant subsets of the momentum map’s critical set.",
+          "Elliptic quadratures."
+        ],
+        "context": "Integrable rigid-body systems and momentum-map critical geometry.",
+        "keywords": [
+          "integrable Hamiltonian systems",
+          "discriminant surface",
+          "critical subsystems",
+          "elliptic quadratures"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2402.05751",
+        "versioned_id": "2402.05751v5",
+        "title": "Limit theorems for a strongly irreducible product of independent random matrices under optimal moment assumptions",
+        "authors": [
+          "Axel P\\'eneau"
+        ],
+        "abstract": "Let $\\nu$ be a probability distribution over the semi-group of square matrices of size $d \\ge 2$ over a locally compact field $\\mathbb{K}$ (\\textit{e.g}, $\\mathbb{R}$). We consider the random walk $\\gamma_{0,n} = \\gamma_0 \\cdots \\gamma_{n-1}$ for $(\\gamma_k)_{k \\ge 0}$ independent and of law $\\nu$. Let $s_1 \\ge s_2 \\ge \\dots \\ge s_d$ be the singular values given by the Cartan projection. Under a contraction assumption on $\\nu$, but without moment assumption we show that $(\\log\\frac{s_1}{s_2}(\\gamma_{0,n}))_{n \\in\\mathbb{N}}$, escapes to infinity linearly and satisfies exponential large deviations inequalities below its escape rate. This extends the notion of simplicity of the top Lyapunov exponent. We also show that the image of a generic line by $\\gamma_{0,n}$ as well as its eigenspace of maximal eigenvalue both converge to the same random line $\\ell^\\infty$ at an exponential speed. If we moreover assume that $\\nu$ is supported on the group of invertible matrices and that the push-forward distribution $N_*\\nu$ is $\\mathrm{L}^p$ for $N: g \\mapsto\\log\\|g\\|\\|g^{-1}\\|$ and for some $p > 0$, then we show that $- \\log\\mathrm{d}(\\ell^\\infty, H)$ is uniformly $\\mathrm{L}^p$ for all proper subspace $H \\subset \\mathbb{R}^d$. For $p = 1$, we moreover show that the rescaled logarithm of each coefficient of $\\gamma_{0,n}$ almost surely converges to the top Lyapunov exponent. To prove these results, we do not rely on the existence of the stationary measure nor on the existence of the Lyapunov exponents. Instead we describe an effective way to group the i.i.d. factors into i.i.d. random words that are somehow aligned in the Cartan decomposition. We moreover have an explicit control over the moments.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.PR",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2402.05751",
+        "pdf_url": "https://arxiv.org/pdf/2402.05751"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Lyapunov growth, projective random dynamics, and large deviations give a direct connection to random products and ergodic theory.",
+        "tldr": "The stated irreducible random-matrix setting admits singular-gap growth and projective convergence without moment assumptions, with further consequences under moment bounds.",
+        "problem": "Obtain quantitative limit theorems under weak or optimal moment assumptions for products of independent random matrices.",
+        "main_result": "Under the stated contraction assumption in the strongly irreducible setting, the logarithmic gap of the top two Cartan singular values escapes linearly with exponential lower large-deviation bounds, without moment assumptions. Images of generic lines and maximal-eigenvalue eigenspaces converge exponentially to the same random line. With invertible support and the stated positive-order integrability of the logarithmic condition number, the logarithmic distance to each stated proper subspace has a uniform corresponding moment bound. Under its first-moment version, rescaled logarithms of matrix coefficients converge almost surely to the top Lyapunov exponent.",
+        "methods": [
+          "Grouping independent factors into independent random words aligned in Cartan decomposition, with explicit moment control."
+        ],
+        "context": "Random matrix products, projective convergence, and Lyapunov asymptotics.",
+        "keywords": [
+          "random matrix products",
+          "Lyapunov exponent",
+          "large deviations",
+          "Cartan decomposition"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2602.08122",
+        "versioned_id": "2602.08122v2",
+        "title": "Efficient $k$-Sign Consistency Verification of Hankel Matrices via Schur Polynomials",
+        "authors": [
+          "Christian Grussler",
+          "Tobias Damm"
+        ],
+        "abstract": "We consider the problem of certifying (strict) $k$-sign consistency of a matrix, that is, whether all its $k$-th order minors share the same (strict) sign. Although this problem is generally of combinatorial complexity, we show that for Hankel matrices it can be significantly simplified: our sufficient condition requires checking only the $k$-th order minors of a reshaped Hankel matrix with $k$ rows. Remarkably, when applied to the Hankel operator, this sufficient condition is also necessary. Comparable results were known only in the setting of (strictly) $k$-positive Hankel matrices and operators, in which all minors of order up to $k$ have the same (strict) sign. More concretely, we derive a formula expressing the $k$-th order minors of Hankel matrices as nonnegative integer linear combinations of $k$-th order minors with consecutive row indices. Our derivation uses Schur polynomial theory to show that the $k$-th order minors of any matrix are nonnegative integer linear combinations of row-consecutive $k$-th order minors, meaning minors formed from distinct columns whose consecutive row indices need not coincide across columns. For Hankel matrices, these minors coincide --- up to sign changes arising from column swaps --- with the usual $k$-th order minors with consecutive row indices. Our main result then follows by showing that the sum of certain signed nonnegative integer coefficients equals the corresponding Littlewood--Richardson coefficients. In our problem, the nonnegativity of these coefficients ensures that negatively signed column permutations are cancelled by positively signed ones. Our results also extend naturally to Toeplitz matrices and operators, and we present a partial analogue for circulant matrices.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.CO",
+          "math.DS",
+          "math.OC",
+          "math.RT"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2602.08122",
+        "pdf_url": "https://arxiv.org/pdf/2602.08122"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The work concerns algebraic sign certification for structured matrices, without a stated substantive connection to the selected dynamical themes.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2603.20491",
+        "versioned_id": "2603.20491v2",
+        "title": "Every Weak Perron Number is an End-Periodic Stretch Factor",
+        "authors": [
+          "Paige Hillen",
+          "Marissa Loving",
+          "Chenxi Wu"
+        ],
+        "abstract": "Given any weak Perron number $\\lambda$, we construct an end-periodic homeomorphism $f:\\Sigma\\rightarrow \\Sigma$ with Handel-Miller stretch factor equal to $\\lambda$ where $\\Sigma$ is a connected infinite-type surface with finitely many ends all accumulated by genus.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.GT",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2603.20491",
+        "pdf_url": "https://arxiv.org/pdf/2603.20491"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "End-periodic surface homeomorphisms and realization of stretch factors directly match topological dynamics.",
+        "tldr": "Every weak Perron number is realized as a Handel-Miller stretch factor on a surface of the stated infinite type.",
+        "problem": "Realize a prescribed weak Perron number as an end-periodic stretch factor.",
+        "main_result": "For any weak Perron number, the authors construct an end-periodic homeomorphism with that Handel-Miller stretch factor on a connected infinite-type surface with finitely many ends, all accumulated by genus.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Infinite-type surface dynamics and stretch-factor realization.",
+        "keywords": [
+          "end-periodic homeomorphisms",
+          "weak Perron numbers",
+          "Handel-Miller stretch factor",
+          "infinite-type surfaces"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2607.06980",
+        "versioned_id": "2607.06980v2",
+        "title": "On difference-differential Lax pairs and integrals of Painlev\\'e equations in finite characteristic",
+        "authors": [
+          "Nalini Joshi",
+          "Tomas Lasic Latimer",
+          "Pieter Roffelsen"
+        ],
+        "abstract": "We collect rank two difference-differential Lax pairs for classical Painlev\\'e equations in the literature and put each in $2\\times 2$ matrix form with the coefficient matrix of the spectral equation a degree two matrix polynomial. We describe and apply a general method to obtain integrals of motion in characteristic $p$ from these Lax pairs. For every relevant Painlev\\'e equation, this leads to a countable list of integrals of motion, with one entry for each prime $p$.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-12-07T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2607.06980",
+        "pdf_url": "https://arxiv.org/pdf/2607.06980"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The focus is algebraic Lax-pair constructions and integrals in finite characteristic, without a central selected profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    }
+  ],
+  "counts": {
+    "HIGH PRIORITY": 5,
+    "RELATED / POSSIBLY INTERESTING": 12,
+    "LOW PRIORITY": 9
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2026-12-07T07:58:10.594689Z",
+      "feed_published_at": "2026-12-07T00:00:00-05:00",
+      "feed_build_at": "2026-12-07T05:00:46Z",
+      "feed_date": "2026-12-07",
+      "sha256": "5a6d98cf1fa00612d38e19579be57b51fd41e1d3b64fd9aff1bfb9ec32e73bc1",
+      "byte_length": 68430,
+      "capture_run_url": null
+    }
+  ]
+}

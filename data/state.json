@@ -11214,10 +11214,166 @@
       "versioned_id": "2607.14693v2",
       "announce_type": "replace-cross",
       "analysis_status": "ok"
+    },
+    "2612.06793": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.06793v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.06992": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.06992v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07077": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07077v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07159": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07159v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07199": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07199v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07226": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07226v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07279": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07279v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07300": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07300v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07361": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07361v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07576": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07576v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07743": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07743v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07764": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07764v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.07897": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07897v1",
+      "announce_type": "new",
+      "analysis_status": "ok"
+    },
+    "2612.06467": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.06467v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.06821": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.06821v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07038": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07038v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07260": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07260v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07482": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07482v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07717": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07717v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07727": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07727v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07829": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07829v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2612.07849": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2612.07849v1",
+      "announce_type": "cross",
+      "analysis_status": "ok"
+    },
+    "2402.05751": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2402.05751v5",
+      "announce_type": "replace-cross",
+      "analysis_status": "ok"
+    },
+    "2602.08122": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2602.08122v2",
+      "announce_type": "replace-cross",
+      "analysis_status": "ok"
+    },
+    "2603.20491": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2603.20491v2",
+      "announce_type": "replace-cross",
+      "analysis_status": "ok"
+    },
+    "2607.06980": {
+      "first_seen_report": "2026-12-07",
+      "versioned_id": "2607.06980v2",
+      "announce_type": "replace-cross",
+      "analysis_status": "ok"
     }
   },
-  "last_feed_build": "2026-12-04T05:22:26+00:00",
-  "updated_at": "2026-12-04T08:02:13.347463+00:00",
+  "last_feed_build": "2026-12-07T05:00:46+00:00",
+  "updated_at": "2026-12-07T08:01:17.150850+00:00",
   "processed_inputs": {
     "2026-09-15/c2ead384a44e73215e6b26a60449e1dc3fbca5cfc22a4cfeea11a9ac47ae2441": {
       "report_date": "2026-09-15",
@@ -11454,6 +11610,10 @@
     "2026-12-04/ef252e02d59a7b0b1266caa507713049a3c4cb37844a0f1641afd9a7854cffbd": {
       "report_date": "2026-12-04",
       "sha256": "ef252e02d59a7b0b1266caa507713049a3c4cb37844a0f1641afd9a7854cffbd"
+    },
+    "2026-12-07/5a6d98cf1fa00612d38e19579be57b51fd41e1d3b64fd9aff1bfb9ec32e73bc1": {
+      "report_date": "2026-12-07",
+      "sha256": "5a6d98cf1fa00612d38e19579be57b51fd41e1d3b64fd9aff1bfb9ec32e73bc1"
     }
   }
 }
