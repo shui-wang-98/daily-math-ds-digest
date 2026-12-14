@@ -1,0 +1,549 @@
+{
+  "schema_version": 2,
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T08:01:39.151878Z",
+  "feed_build_at": "2026-12-14T05:03:13Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "This report covers 13 unseen announcements: 5 high priority, 4 related, and 4 low priority. High-priority themes include rotational horseshoes and chaotic seas in the annulus, sharp bounds for hyperspace chain components, local obstructions to billiard shadowing, entropy classification of Bernoulli shifts, and difference-set recurrence along Hardy-field sequences. Related work concerns meromorphic parameter-space geometry, invariant curves in quasiperiodically forced maps, para-magnetic flows, and Zariski-dense grand orbits. No followed-author matches occur in this input.",
+  "papers": [
+    {
+      "paper": {
+        "arxiv_id": "2612.17809",
+        "versioned_id": "2612.17809v1",
+        "title": "Chaotic Seas and Instability Regions in the Annulus",
+        "authors": [
+          "Favio Pir\\'an"
+        ],
+        "abstract": "For non-wandering homeomorphisms of the annulus isotopic to the identity, we prove that the existence of a Birkhoff instability region is equivalent to the existence of a geometric rotational horseshoe, with a generating rectangle embedded in the annulus itself or a finite annular cover after taking an iterate. The passage from instability to horseshoes uses forcing theory and does not require the non-wandering hypothesis. Conversely, under the non-wandering hypothesis, the global stable and unstable structures of a geometric rotational horseshoe generate two chaotic seas that coincide and determine a regular Birkhoff instability region. Their dense global continua provide geometric counterparts of stable and unstable manifolds. The resulting sea is externally topologically mixing, and its complementary periodic islands have geometry constrained by rotation. These structures lead to three applications. First, every bounded Birkhoff instability region contains a Mather instability subregion, without differentiability or a non-wandering assumption. Second, in the non-wandering setting, when the associated instability region is bounded, the chaotic sea itself contains Aubry--Mather sets realizing all its rotation numbers, as well as periodic orbits realizing every rational one. Finally, for Aubry--Mather sets contained in the intersection of the sea and the Mather region, we construct orbits connecting their invariant extensions with prescribed backward and forward rotation numbers, together with homoclinic orbits to these extensions.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.17809",
+        "pdf_url": "https://arxiv.org/pdf/2612.17809"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Rotational horseshoes, topological mixing, and connecting orbits place this work centrally in topological dynamics.",
+        "tldr": "For non-wandering annulus homeomorphisms isotopic to the identity, Birkhoff instability regions are equivalent to geometric rotational horseshoes, allowing an iterate and a finite annular cover. The horseshoe’s global stable and unstable structures generate a common chaotic sea with external topological mixing.",
+        "problem": "Relate Birkhoff instability regions, geometric rotational horseshoes, and global orbit structure for annulus homeomorphisms isotopic to the identity.",
+        "main_result": "The generating rectangle lies in the annulus itself or, after taking an iterate, in a finite annular cover. Instability implies horseshoes without a non-wandering assumption; conversely, non-wandering is assumed when the stable and unstable structures generate coincident chaotic seas determining a regular Birkhoff instability region. The sea is externally topologically mixing, with complementary periodic-island geometry constrained by rotation. Every bounded Birkhoff instability region contains a Mather instability subregion without differentiability or non-wandering assumptions. In the non-wandering setting with bounded associated instability region, the sea contains Aubry-Mather sets for all its rotation numbers and periodic orbits for every rational one. For Aubry-Mather sets in the intersection of the sea and Mather region, the authors construct connections between invariant extensions with prescribed backward and forward rotation numbers, and homoclinic orbits to those extensions.",
+        "methods": [
+          "Forcing theory for the passage from instability to horseshoes",
+          "Global stable and unstable continua"
+        ],
+        "context": "Topological annulus dynamics, rotational horseshoes, and Aubry-Mather orbit structure.",
+        "keywords": [
+          "annulus homeomorphisms",
+          "Birkhoff instability",
+          "rotational horseshoes",
+          "topological mixing",
+          "connecting orbits"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18057",
+        "versioned_id": "2612.18057v1",
+        "title": "The Tandelbrot set: Jordan boundaries, cusps and real dynamics",
+        "authors": [
+          "Molla Basir Ahamed",
+          "Sayantan Chakraborty",
+          "Subarna Ghosh"
+        ],
+        "abstract": "The Tandelbrot set, introduced by Astorg, Benini and Fagella, provides a parameter-space model for the bifurcations of asymptotic values of transcendental meromorphic maps. We investigate the geometry of its main shell component and the dynamics of its real slice by allowing the multiplier $\\rho$ of the distinguished attracting fixed point to vary in the punctured unit disc. We construct an explicit uniformisation of the nonzero fixed-point locus, in which the multiplier takes the form \\[ \\frac{1}{\\rho} \\left(\\frac{\\xi}{\\sinh \\xi}\\right)^2. \\] This representation yields a conformal parametrisation of the main shell component and a description of its boundary. We prove that the boundary is a Jordan curve with infinitely many cusps accumulating at the virtual centre. A key ingredient is a rigidity theorem asserting that each map in the family has at most one non-repelling fixed point distinct from the distinguished attracting fixed point. For real multipliers, we obtain a complete classification of the real parameter slice. Positive multipliers give rise to a single fixed-point component terminating at a parabolic cusp, whereas negative multipliers produce exactly one period-doubling bifurcation followed by a period-two component terminating at a virtual centre. We also determine the period-two virtual cycle parameters explicitly in terms of the Lambert $W$-function.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CV"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18057",
+        "pdf_url": "https://arxiv.org/pdf/2612.18057"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Parameter-space geometry, rigidity, and the real dynamics of meromorphic maps connect this paper to complex dynamics.",
+        "tldr": "The authors prove that the main shell component of the Tandelbrot set has a Jordan boundary with infinitely many cusps accumulating at the virtual centre. They classify the real parameter slice for real multipliers and identify its period-two virtual cycle parameters explicitly.",
+        "problem": "Describe the main shell component and real slice of the Tandelbrot parameter-space model as the distinguished attracting fixed-point multiplier varies in the punctured unit disc.",
+        "main_result": "An explicit uniformisation of the nonzero fixed-point locus yields a conformal parametrisation of the main shell component and its Jordan boundary, with infinitely many cusps accumulating at the virtual centre. A rigidity theorem bounds the number of non-repelling fixed points distinct from the distinguished attracting fixed point by one. For real multipliers, positive values give a single fixed-point component ending at a parabolic cusp, while negative values give exactly one period-doubling bifurcation followed by a period-two component ending at a virtual centre. The period-two virtual cycle parameters are expressed using the Lambert W-function.",
+        "methods": [
+          "Explicit uniformisation of the nonzero fixed-point locus",
+          "Rigidity of non-repelling fixed points",
+          "Lambert W-function expressions for virtual cycle parameters"
+        ],
+        "context": "Parameter-space geometry and bifurcations of transcendental meromorphic maps.",
+        "keywords": [
+          "Tandelbrot set",
+          "Jordan boundary",
+          "cusps",
+          "meromorphic dynamics",
+          "period doubling"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18302",
+        "versioned_id": "2612.18302v1",
+        "title": "Reducible Zero Lyapunov Invariant Curves in Strongly Dissipative Quasiperiodically Forced 2D Maps",
+        "authors": [
+          "Rafael Martinez-Vergara",
+          "Joan Carles Tatjer"
+        ],
+        "abstract": "In this work we introduce a family of strongly dissipative quasiperiodically forced nonlinear two-dimensional discrete dynamical systems given by $F(x,y,\\theta)=(h(x)+b_0g(\\theta)+y,b_1x,\\theta+\\omega)$ where $(x,y,\\theta)\\in\\mathbb{R}^2\\times\\mathbb{T}$, $\\omega\\not\\in2\\pi\\mathbb{Q}$, $(b_0,b_1)\\in\\mathbb{R}^2$, $h\\colon\\mathbb{R}\\to\\mathbb{R}$ and $g\\colon\\mathbb{T}\\to\\mathbb{R}$ are smooth functions. This family is a natural extension of the quasiperiodically forced one-dimensional family of nonlinear discrete dynamical systems given by $(x,\\theta)\\to(h(x)+b_0g(\\theta),\\theta+\\omega)$. Assuming $|b_0|$ and $|b_1|$ are sufficiently small, we establish the following results. If the map $h$ is constrained in suitable sense by a linear map, then there exists a compact and connected invariant set that attracts every orbit. Under weaker assumptions on $h$, any $\\pi$-antisymmetric analytic reducible invariant curve of the one-dimensional system persists in the two-dimensional system. If $h$ depends on a parameter $a\\in\\mathbb{R}$, we prove that there is a smooth surface $a=a(b_0,b_1)$ in the parameter space on which there exists a $\\pi$-antisymmetric analytic reducible invariant curve with a zero normal Lyapunov exponent. Finally, if two smooth invariant curves are sufficiently close, then there exists a normally attracting invariant surface connecting them.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18302",
+        "pdf_url": "https://arxiv.org/pdf/2612.18302"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Invariant curves, normal Lyapunov exponents, and attraction give a clear connection to smooth quasiperiodically forced dynamics.",
+        "tldr": "For sufficiently small forcing and coupling parameters, the authors establish invariant-set and invariant-curve results for a strongly dissipative quasiperiodically forced two-dimensional family. They also obtain a parameter surface carrying a reducible invariant curve with zero normal Lyapunov exponent.",
+        "problem": "Study \\(F(x,y,\\theta)=(h(x)+b_0g(\\theta)+y,b_1x,\\theta+\\omega)\\) on \\(\\mathbb R^2\\times\\mathbb T\\), with smooth \\(h,g\\), irrational \\(\\omega/(2\\pi)\\), and sufficiently small \\(|b_0|,|b_1|\\).",
+        "main_result": "If \\(h\\) is suitably constrained by a linear map, there is a compact connected invariant set attracting every orbit. Under weaker assumptions on \\(h\\), a \\(\\pi\\)-antisymmetric analytic reducible invariant curve of the associated one-dimensional forced system persists in the two-dimensional system. For parameter-dependent \\(h\\), the authors obtain a smooth surface \\(a=a(b_0,b_1)\\) with a \\(\\pi\\)-antisymmetric analytic reducible invariant curve of zero normal Lyapunov exponent. Sufficiently close smooth invariant curves are connected by a normally attracting invariant surface. The explicit suitable constraints and weaker assumptions on \\(h\\): Not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Strongly dissipative quasiperiodic maps, reducibility, and invariant geometry.",
+        "keywords": [
+          "quasiperiodic forcing",
+          "invariant curves",
+          "reducibility",
+          "zero Lyapunov exponent"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18463",
+        "versioned_id": "2612.18463v1",
+        "title": "Chain components of the hyperspace",
+        "authors": [
+          "Petar Stoj\\v{c}i\\'c"
+        ],
+        "abstract": "We study the relationship between the number $m$ of chain components of a dynamical system and the number of chain components of the induced dynamical system on the hyperspace of nonempty compact subsets. We prove that $m+\\binom{m}{2}$ is a lower bound for the latter number, and that there is no upper bound. Moreover, we establish that, in general, $m+\\binom{m}{2}$ is the sharpest lower bound by constructing an example in which the induced dynamical system has exactly $m+\\binom{m}{2}$ chain components.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18463",
+        "pdf_url": "https://arxiv.org/pdf/2612.18463"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Chain components of induced hyperspace dynamics are directly within topological dynamics.",
+        "tldr": "The induced system on nonempty compact subsets has at least \\(m+\\binom{m}{2}\\) chain components when the original system has \\(m\\). The lower bound is attained by an example, and there is no upper bound in terms of \\(m\\).",
+        "problem": "Relate the number of chain components of a dynamical system to that of its induced system on the hyperspace of nonempty compact subsets.",
+        "main_result": "The authors prove the lower bound \\(m+\\binom{m}{2}\\) for the number of hyperspace chain components and establish that no upper bound exists. They construct an example with exactly \\(m+\\binom{m}{2}\\) induced chain components, showing that the stated lower bound is sharp in general.",
+        "methods": [
+          "Construction of an example attaining the lower bound"
+        ],
+        "context": "Chain recurrence and induced topological dynamics on hyperspaces.",
+        "keywords": [
+          "chain components",
+          "hyperspace dynamics",
+          "sharp lower bound"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18489",
+        "versioned_id": "2612.18489v1",
+        "title": "A Local Obstruction to Shadowing in Planar Billiards with Flat Boundary Segments",
+        "authors": [
+          "Eduardo Canale"
+        ],
+        "abstract": "We show that a planar billiard map fails the shadowing property whenever it admits a regular periodic orbit whose collisions all occur on locally straight boundary segments. Unfolding two traversals of the periodic orbit gives an exact local shear in oriented-line coordinates. An elementary abstract obstruction applies: arbitrarily small changes of direction generate periodic pseudo-orbits whose transverse displacement oscillates, whereas exact orbits following the same itinerary have monotone transverse displacement at return times. The obstruction already appears over one pseudo-period. For every sufficiently small error $\\delta>0$, an open set of initial conditions of collision measure at least $c\\sqrt\\delta$ admits such pseudo-orbits. We prove a matching upper bound for infinite pseudo-orbits confined to the local itinerary, together with a finite-time version and sharp asymptotics for maximal confinement times. On a subset of comparable measure the obstruction is visible in $O(\\delta^{-1/2})$ collisions. Applications include Bunimovich and elliptical stadiums, mushroom billiards and polygonal billiards admitting a regular periodic orbit. The obstruction extends to billiards in any dimension, where the return map near such an orbit is a shear twisted by a rotation.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18489",
+        "pdf_url": "https://arxiv.org/pdf/2612.18489"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Shadowing and pseudo-orbit obstructions are central topological-dynamics questions, here with quantitative billiard geometry.",
+        "tldr": "A planar billiard map fails shadowing if it has a regular periodic orbit whose collisions all lie on locally straight boundary segments. The authors quantify the size and time scale of a local pseudo-orbit obstruction and extend it to higher-dimensional billiards.",
+        "problem": "Identify a local obstruction to shadowing near regular periodic billiard orbits with collisions on flat boundary segments.",
+        "main_result": "Unfolding two traversals yields a local shear in oriented-line coordinates: constructed periodic pseudo-orbits have oscillating transverse displacement, whereas exact orbits following the same itinerary have monotone transverse displacement at returns. For every sufficiently small \\(\\delta>0\\), an open set of initial conditions of collision measure at least \\(c\\sqrt{\\delta}\\) admits such pseudo-orbits. The authors give a matching upper bound for infinite pseudo-orbits confined to the local itinerary, a finite-time version, and sharp maximal-confinement-time asymptotics. On a subset of comparable measure the obstruction appears within \\(O(\\delta^{-1/2})\\) collisions. Applications include the stated stadium, mushroom, and polygonal billiards; in any dimension, the local return map becomes a shear twisted by a rotation.",
+        "methods": [
+          "Unfolding two traversals of a periodic orbit",
+          "Oriented-line coordinates and an exact local shear",
+          "Comparison of oscillating pseudo-orbits with monotone exact-orbit displacement"
+        ],
+        "context": "Shadowing in billiards and local geometry of periodic itineraries.",
+        "keywords": [
+          "shadowing",
+          "planar billiards",
+          "pseudo-orbits",
+          "flat boundary",
+          "local shear"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.17299",
+        "versioned_id": "2612.17299v1",
+        "title": "Connes-Stormer Bernoulli shifts of same entropy are isomorphic",
+        "authors": [
+          "Remus Nicoara",
+          "Sorin Popa"
+        ],
+        "abstract": "We prove that the Connes--St{\\o}rmer Bernoulli shifts of the hyperfinite II$_1$ factor are classified up to conjugacy by their entropy. The conjugacy can be chosen to carry the canonical Cartan subalgebra of one shift onto that of the other. Equivalently, two classical Bernoulli shifts with finite bases of equal entropy admit a measurable conjugacy that also identifies their equal-product equivalence relations on finite changes of coordinates. The proof first removes finitely many integer constraints from substitutions of equal weight. It then constructs an isomorphism over a dyadic odometer by successive extraction of fair bits, with simultaneous control of generation and finite changes. A Bernoulli clock and a synchronized variable-length coding remove the auxiliary factors.",
+        "announce_type": "cross",
+        "categories": [
+          "math.OA",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.17299",
+        "pdf_url": "https://arxiv.org/pdf/2612.17299"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Entropy classification of Bernoulli shifts and conjugacy directly match entropy theory and symbolic dynamics.",
+        "tldr": "Connes-Stormer Bernoulli shifts of the hyperfinite type II-one factor are classified up to conjugacy by entropy, with conjugacy preserving the canonical Cartan subalgebras. Equivalently, finite-base classical Bernoulli shifts of equal entropy admit a measurable conjugacy identifying the stated equal-product finite-change equivalence relations.",
+        "problem": "Determine whether entropy classifies Connes-Stormer Bernoulli shifts while retaining the canonical Cartan and finite-coordinate-change structures.",
+        "main_result": "The conjugacy between equal-entropy shifts can be chosen to map one canonical Cartan subalgebra onto the other. The equivalent classical statement concerns Bernoulli shifts with finite bases of equal entropy and additionally identifies their equal-product equivalence relations on finite changes of coordinates. The proof removes finitely many integer constraints from equal-weight substitutions, builds an isomorphism over a dyadic odometer with simultaneous generation and finite-change control, and then removes auxiliary factors.",
+        "methods": [
+          "Removing integer constraints from equal-weight substitutions",
+          "Successive extraction of fair bits over a dyadic odometer",
+          "A Bernoulli clock and synchronized variable-length coding"
+        ],
+        "context": "Entropy, measurable conjugacy of Bernoulli shifts, and operator-algebraic dynamics.",
+        "keywords": [
+          "Bernoulli shifts",
+          "entropy classification",
+          "Cartan subalgebras",
+          "measurable conjugacy",
+          "variable-length coding"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.17768",
+        "versioned_id": "2612.17768v1",
+        "title": "Para-Hermitian geometry on the Lie group of the real hyperbolic space",
+        "authors": [
+          "Yamile Godoy",
+          "Silvio Reggiani"
+        ],
+        "abstract": "Let $G$ be the simply connected solvable Lie group acting simply transitively on the real hyperbolic space of dimension $2n$. In this article, we give the classification of left-invariant para-Hermitian structures on $G$ up to para-holomorphic equivalence. We prove that all these structures belong to Gadea-Masqu\\'e class $\\mathcal W_4 \\oplus \\mathcal W_8$ and are conformally equivalent to the flat para-K\\\"ahler metric on an open set of $\\mathbb R^{n,n}$. As an application, we explicitly integrate the associated para-magnetic flows and study their global dynamics.",
+        "announce_type": "cross",
+        "categories": [
+          "math.DG",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.17768",
+        "pdf_url": "https://arxiv.org/pdf/2612.17768"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Explicit para-magnetic flows and their global dynamics provide a plausible geometric-dynamics connection, although the main results classify geometric structures.",
+        "tldr": "The authors classify left-invariant para-Hermitian structures on the specified solvable Lie group up to para-holomorphic equivalence. They identify their geometric class and conformal flat para-Kahler models, then explicitly integrate the associated para-magnetic flows.",
+        "problem": "Classify left-invariant para-Hermitian structures on the simply connected solvable Lie group acting simply transitively on real hyperbolic space of dimension \\(2n\\), and study the associated flows.",
+        "main_result": "All the classified structures lie in the Gadea-Masque class \\(\\mathcal W_4\\oplus\\mathcal W_8\\) and are conformally equivalent to a flat para-Kahler metric on an open subset of \\(\\mathbb R^{n,n}\\). As an application, the authors explicitly integrate the associated para-magnetic flows and study their global dynamics. Specific global orbit classifications: Not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Left-invariant geometry on a solvable Lie group and para-magnetic flow dynamics.",
+        "keywords": [
+          "para-Hermitian geometry",
+          "solvable Lie group",
+          "hyperbolic space",
+          "para-magnetic flows"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18090",
+        "versioned_id": "2612.18090v1",
+        "title": "Dual-Ascent Dynamics for Optimal Transport: Continuum Limits and Convergence Rates",
+        "authors": [
+          "Likhit Ganedi",
+          "Hicham Kouhkouh"
+        ],
+        "abstract": "We study a regularized dual-ascent evolution driven by the measure-valued first variation of the Kantorovich dual energy. The regularization alters only the dynamics leaving the Kantorovich problem unchanged. We prove a discrete-to-continuum limit and characterize the limiting dynamics, including a restoration defect generated by the double $c$-transform. For every fixed mollification scale, we show that the transport maps generated by the dynamics converge in the long-time limit to the optimal transport maps. Our convergence results hold without a priori Hessian bounds and even when the optimal map is discontinuous. Assuming only upper bounds on the densities, we also prove a stability estimate that controls transport-map errors by the dual energy gap for general costs. This yields a logarithmic convergence rate independent of the mollification scale. For power costs, an annealing schedule for the scale improves this to an algebraic rate. Our analysis is motivated by dual-ascent methods for computational optimal transport, which perform remarkably well in practice, but lack a complete convergence theory. The general discrete-to-continuum framework provides an analytical foundation for understanding such methods and designing new dual-ascent schemes.",
+        "announce_type": "cross",
+        "categories": [
+          "math.OC",
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18090",
+        "pdf_url": "https://arxiv.org/pdf/2612.18090"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Convergence analysis for computational optimal transport is central, without a substantive entropy, invariant-measure, dimension, or topological-dynamics result stated in the abstract.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18279",
+        "versioned_id": "2612.18279v1",
+        "title": "Localization phenomena and multi-stability in a bistable diffusive discrete medium",
+        "authors": [
+          "Michael Herrmann",
+          "Karsten Matthies",
+          "Jan-Patrick Meyer",
+          "Matthias Wolfrum"
+        ],
+        "abstract": "We study a model for phase separation in a discrete medium with nonlocal diffusive coupling. Our main focus is on stable steady states with a single interface. Starting from existence and uniqueness results for these profiles, we describe the transition from sharp to diffusive interfaces and the emergence of multiple coexisting spatially irregular steady states with a stable mixed phase around the interface.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18279",
+        "pdf_url": "https://arxiv.org/pdf/2612.18279"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Phase-separation interfaces and multistability in a diffusive discrete medium are central, without a substantive connection to the strongest profile themes.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18652",
+        "versioned_id": "2612.18652v1",
+        "title": "Unraveling the fractional SIS epidemic process",
+        "authors": [
+          "Brian L. Chang",
+          "Matteo D'Alessandro",
+          "Piet Van Mieghem"
+        ],
+        "abstract": "Fractional calculus allows us to extend any continuous-time Markov process to a broader class in the fractional order $\\alpha$, with a highly attractive exact solution, where the exponential eigenfunctions are replaced by Mittag-Leffler eigenfunctions. The mathematical elegance raises the question of the physical meaning of the $\\alpha$-fractional extension. While confining to simple SIS epidemics on small graphs, we unravel here some of its underlying mechanisms. Although a complete and precise understanding is not yet achieved, our results on time-varying epidemic rates (that occur in real epidemics over its entire course) seem to point towards a physically correct interpretation of the $\\alpha$-fractional extension of Markov processes.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.PE",
+          "math.DS",
+          "math.PR"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18652",
+        "pdf_url": "https://arxiv.org/pdf/2612.18652"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The fractional SIS epidemic process is an applied modeling study without a substantive central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.18910",
+        "versioned_id": "2612.18910v1",
+        "title": "Grand orbits of endomorphisms of $(\\mathbb P^1)^d$",
+        "authors": [
+          "Fedor Pakovich"
+        ],
+        "abstract": "Let $X$ be a smooth projective variety over a number field $K$, and let $f:X\\to X$ be an endomorphism defined over $K$. Pasten and Silverman conjectured that if $X(K)$ contains a point with Zariski dense forward $f$-orbit, then there are many such orbits in the following sense: there exists a finite extension $L/K$ such that every set of $L$-rational representatives for the grand orbits of points in $X(L)$ with Zariski dense forward $f$-orbit is itself Zariski dense in $X$. We show that for $X=(\\mathbb P^1_K)^d$ this conjecture already holds for $L=K$. Specifically, we prove that if $f$ has a $K$-rational point with Zariski dense forward orbit, then for every proper closed subset $Y\\subsetneq X_{\\bar{\\mathbb Q}}$ there is a $K$-rational point $P$ with Zariski dense forward orbit such that no $K$-rational point in the grand orbit of $P$ lies in $Y$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AG",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.18910",
+        "pdf_url": "https://arxiv.org/pdf/2612.18910"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Zariski-dense orbits and grand-orbit separation give a connection to algebraic dynamics and orbit structure.",
+        "tldr": "For endomorphisms of a product of projective lines over a number field \\(K\\), the stated Pasten-Silverman grand-orbit conjecture holds without extending \\(K\\). The hypothesis is the existence of a \\(K\\)-rational point with Zariski-dense forward orbit.",
+        "problem": "Determine whether rational representatives of grand orbits with Zariski-dense forward orbits must themselves be Zariski dense for products of projective lines.",
+        "main_result": "Let \\(X=(\\mathbb P^1_K)^d\\), and let \\(f:X\\to X\\) be an endomorphism defined over the number field \\(K\\). If a \\(K\\)-rational point has Zariski-dense forward orbit, then for every proper closed subset \\(Y\\subsetneq X_{\\bar{\\mathbb Q}}\\) there is a \\(K\\)-rational point \\(P\\) with Zariski-dense forward orbit such that no \\(K\\)-rational point of its grand orbit belongs to \\(Y\\). Thus the conjectural density of every set of rational grand-orbit representatives already holds with \\(L=K\\).",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Arithmetic dynamics of endomorphisms and Zariski-dense grand orbits.",
+        "keywords": [
+          "grand orbits",
+          "Zariski density",
+          "endomorphisms",
+          "products of projective lines"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2605.17529",
+        "versioned_id": "2605.17529v3",
+        "title": "Difference-Set Recurrence Along Hardy-Field Sequences",
+        "authors": [
+          "Kangbo Ouyang",
+          "Sa\\'ul Rodr\\'iguez-Mart\\'in",
+          "Leiye Xu",
+          "Shuhao Zhang"
+        ],
+        "abstract": "We study simultaneous difference-set recurrence along a tuple $F=(f_1,\\ldots,f_k)$ of functions of polynomial growth in a Hardy field. We ask when, for every $E\\subseteq\\mathbb{N}$ of positive upper density and every $\\varepsilon>0$, the set of $n\\in\\mathbb{N}$ for which all the values $f_i(n)$ lie within $\\varepsilon$ of $E-E$ has positive upper density. Equivalently, writing $\\lfloor x+1/2\\rfloor$ for the nearest integer to $x$, we require the return set $$ \\mathcal{R}_{MF}(E) =\\{n\\in\\mathbb{N}:\\lfloor Mf_i(n)+1/2\\rfloor\\in E-E \\text{ for }1\\le i\\le k\\} $$ to have positive upper density for every $M>0$ and every such $E$. This holds if and only if the integer polynomials that differ by $o(1)$ from real linear combinations of the $f_i$ are jointly intersective and no real linear combination of the $f_i$ differs by $o(1)$ from a polynomial with rational nonconstant coefficients and an irrational constant term. We also prove that $\\mathcal R_{MF}(E)$ is thick for all such $M$ and $E$ if and only if every real linear combination of the $f_i$ and their derivatives tends in absolute value to $0$ or $\\infty$. These results also give negative answers to two questions of Bergelson, Moreira, and Richter.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.NT",
+          "math.CO",
+          "math.DS"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2605.17529",
+        "pdf_url": "https://arxiv.org/pdf/2605.17529"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Simultaneous recurrence and the structure of return sets directly connect to recurrence in dynamical and additive-combinatorial settings.",
+        "tldr": "The authors characterize simultaneous difference-set recurrence for polynomial-growth Hardy-field tuples by polynomial approximation and intersectivity conditions. They also characterize when all the corresponding scaled return sets are thick.",
+        "problem": "For a tuple \\(F=(f_1,\\ldots,f_k)\\) of polynomial-growth functions in a Hardy field, determine when every positive-upper-density \\(E\\subseteq\\mathbb N\\) has a positive-upper-density set of simultaneous returns arbitrarily close to \\(E-E\\).",
+        "main_result": "Equivalently, for every \\(M>0\\) and every such \\(E\\), the set of \\(n\\) for which \\(\\lfloor Mf_i(n)+1/2\\rfloor\\in E-E\\) for all \\(1\\leq i\\leq k\\) must have positive upper density. This holds exactly when the integer polynomials differing by \\(o(1)\\) from real linear combinations of the \\(f_i\\) are jointly intersective, and no such combination differs by \\(o(1)\\) from a polynomial with rational nonconstant coefficients and irrational constant term. These return sets are thick for every such \\(M,E\\) exactly when every real linear combination of the \\(f_i\\) and their derivatives tends in absolute value to zero or infinity. The authors also give negative answers to two cited questions.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "Hardy-field sequences, difference sets, and simultaneous recurrence.",
+        "keywords": [
+          "difference-set recurrence",
+          "Hardy fields",
+          "joint intersectivity",
+          "positive upper density",
+          "thick return sets"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2609.10580",
+        "versioned_id": "2609.10580v2",
+        "title": "Collective Hysteresis and Multistability in Threshold Networks",
+        "authors": [
+          "Moses Boudourides"
+        ],
+        "abstract": "In a mechanistic model of the dawn chorus, Kaye showed that heterogeneous activation thresholds and a shared feedback signal determined by the population's active fraction can produce abrupt collective activation and hysteresis. We extend Kaye's mechanism to a network of interacting agents, in which a nonnegative row-stochastic matrix determines how node activities contribute to each agent's feedback. We prove that weak feedback gives a unique globally attracting equilibrium. For every feedback strength, the homogeneous dynamics reproduce Kaye's scalar equation exactly, so network topology changes neither the folds nor the cusp of this branch, and no heterogeneous mode becomes unstable before the homogeneous mode. In an equitable partition, nodes in the same block receive the same total weight from every block, giving an exact quotient system. Under sufficiently weak interblock coupling, every assignment of stable scalar states to blocks persists as a stable full-network equilibrium. This combinatorial multistability does not require equitability: because the dynamics are cooperative, order intervals give the same count for any partition whose interblock weights stay below an explicit threshold, as we illustrate on a block model and on Zachary's karate club. Under a uniform stimulus, sweeps started from homogeneous states reproduce Kaye's loop; with block-specific stimulus offsets and weak coupling, they trace a staircase loop whose plateaus are, numerically, block states. For two symmetric blocks, branches with unequal activities terminate at a cusp in the plane of stimulus and coupling; weak asymmetry splits it into two, as does strong asymmetry numerically. Near the onset of scalar bistability, we derive scaling laws for the coupling at the cusp, the activity difference, and the stimulus shift, and confirm them for gamma, logistic, and normal thresholds.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "cs.SI",
+          "math.DS",
+          "nlin.AO"
+        ],
+        "announced_at": "2026-12-14T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2609.10580",
+        "pdf_url": "https://arxiv.org/pdf/2609.10580"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Threshold-network hysteresis and multistability are central, without a substantive entropy, dimension, or topological-dynamics connection stated in the abstract.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    }
+  ],
+  "counts": {
+    "HIGH PRIORITY": 5,
+    "RELATED / POSSIBLY INTERESTING": 4,
+    "LOW PRIORITY": 4
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2026-12-14T07:59:20.883799Z",
+      "feed_published_at": "2026-12-14T00:00:00-05:00",
+      "feed_build_at": "2026-12-14T05:03:13Z",
+      "feed_date": "2026-12-14",
+      "sha256": "7caf96be8c9c0f6739b324852f1c6fad50f841ef44c6b51ed0afec61eef3d87f",
+      "byte_length": 40074,
+      "capture_run_url": null
+    }
+  ]
+}
