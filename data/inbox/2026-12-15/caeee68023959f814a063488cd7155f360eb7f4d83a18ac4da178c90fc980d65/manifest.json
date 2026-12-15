@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_url": "https://rss.arxiv.org/rss/math.DS",
+  "category": "math.DS",
+  "fetched_at": "2026-12-15T07:22:28.441406Z",
+  "feed_published_at": "2026-12-15T00:00:00-05:00",
+  "feed_build_at": "2026-12-15T05:00:08Z",
+  "feed_date": "2026-12-15",
+  "sha256": "caeee68023959f814a063488cd7155f360eb7f4d83a18ac4da178c90fc980d65",
+  "byte_length": 900,
+  "capture_run_url": "https://github.com/shui-wang-98/daily-math-ds-digest/actions/runs/49487339020"
+}
