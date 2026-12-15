@@ -12002,8 +12002,8 @@
       "analysis_status": "ok"
     }
   },
-  "last_feed_build": "2026-12-14T05:03:13+00:00",
-  "updated_at": "2026-12-14T08:01:42.803456+00:00",
+  "last_feed_build": "2026-12-15T05:00:08+00:00",
+  "updated_at": "2026-12-15T08:11:28.925463+00:00",
   "processed_inputs": {
     "2026-09-15/c2ead384a44e73215e6b26a60449e1dc3fbca5cfc22a4cfeea11a9ac47ae2441": {
       "report_date": "2026-09-15",
@@ -12264,6 +12264,10 @@
     "2026-12-14/7caf96be8c9c0f6739b324852f1c6fad50f841ef44c6b51ed0afec61eef3d87f": {
       "report_date": "2026-12-14",
       "sha256": "7caf96be8c9c0f6739b324852f1c6fad50f841ef44c6b51ed0afec61eef3d87f"
+    },
+    "2026-12-15/caeee68023959f814a063488cd7155f360eb7f4d83a18ac4da178c90fc980d65": {
+      "report_date": "2026-12-15",
+      "sha256": "caeee68023959f814a063488cd7155f360eb7f4d83a18ac4da178c90fc980d65"
     }
   }
 }
