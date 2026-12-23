@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_url": "https://rss.arxiv.org/rss/math.DS",
+  "category": "math.DS",
+  "fetched_at": "2026-12-23T08:00:39.484453Z",
+  "feed_published_at": "2026-12-23T00:00:00-05:00",
+  "feed_build_at": "2026-12-23T06:15:45Z",
+  "feed_date": "2026-12-23",
+  "sha256": "173068cbd73af6c9a933847dab123ff95507cac5397a739c0073b0fa28fc1a17",
+  "byte_length": 106024,
+  "capture_run_url": null
+}
