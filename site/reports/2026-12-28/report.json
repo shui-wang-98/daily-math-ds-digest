@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "report_date": "2026-12-28",
+  "generated_at": "2026-12-28T08:01:21.510117Z",
+  "feed_build_at": "2026-12-28T05:00:09Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "No new papers.",
+  "papers": [],
+  "counts": {
+    "HIGH PRIORITY": 0,
+    "RELATED / POSSIBLY INTERESTING": 0,
+    "LOW PRIORITY": 0
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2026-12-28T08:00:04.736929Z",
+      "feed_published_at": "2026-12-28T00:00:00-05:00",
+      "feed_build_at": "2026-12-28T05:00:09Z",
+      "feed_date": "2026-12-28",
+      "sha256": "12fe8125ecd10826738cd39641e20b0b891013c43b969a0d45245085d00d3098",
+      "byte_length": 900,
+      "capture_run_url": null
+    }
+  ]
+}
