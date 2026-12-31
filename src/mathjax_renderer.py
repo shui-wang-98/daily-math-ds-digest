@@ -16,15 +16,29 @@ import threading
 import xml.etree.ElementTree as ET
 
 _VENDOR = Path(__file__).parent / 'vendor' / 'mathjax'
+MAX_FORMULA_LENGTH = 16_384
 _MAX_RESPONSE = 8_000_000
+# Bound the lifetime of a worker as the archive grows. A fresh worker
+# releases accumulated engine/font state without changing formula semantics.
+_MAX_REQUESTS_PER_WORKER = 512
 _TIMEOUT = 20
 _LOCK = threading.Lock()
 _PROCESS = None
 _REPLIES = None
+_REQUESTS = 0
+
+
+class MathJaxRenderError(ValueError):
+    """A rejected formula, as distinct from a transport or SVG validation error."""
+
+    def __init__(self, source: str, message: str, code: str | None):
+        super().__init__(f"Cannot faithfully render math: {source!r}: {message}")
+        self.code = code
 
 
 def _stop():
-    global _PROCESS, _REPLIES
+    global _PROCESS, _REPLIES, _REQUESTS
+    _REQUESTS = 0
     process, _PROCESS = _PROCESS, None
     _REPLIES = None
     if process is not None:
@@ -104,10 +118,12 @@ def _validate_svg(svg):
 
 @lru_cache(maxsize=128)
 def render(source: str, display: bool = False):
-    if not isinstance(source, str) or len(source) > 16384:
+    global _REQUESTS
+    if not isinstance(source, str) or len(source) > MAX_FORMULA_LENGTH:
         raise ValueError('Cannot faithfully render math: oversized formula')
     with _LOCK:
-        if _PROCESS is None or _PROCESS.poll() is not None:
+        if (_PROCESS is None or _PROCESS.poll() is not None
+                or _REQUESTS >= _MAX_REQUESTS_PER_WORKER):
             _stop()
             _start()
         try:
@@ -117,11 +133,12 @@ def render(source: str, display: bool = False):
             if line is None:
                 raise ValueError('MathJax worker stopped or exceeded the response limit')
             result = json.loads(line)
+            _REQUESTS += 1
         except (OSError, ValueError, queue.Empty) as error:
             _stop()
             raise ValueError('Cannot faithfully render math: MathJax worker failed or timed out') from error
     if not result.get('ok'):
-        raise ValueError(f"Cannot faithfully render math: {source!r}: {result.get('error')}")
+        raise MathJaxRenderError(source, result.get('error'), result.get('code'))
     svg = result['svg']
     _validate_svg(svg)
     width, depth = result['width'], result['depth']

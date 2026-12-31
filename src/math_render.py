@@ -9,8 +9,8 @@ import re
 from markupsafe import Markup
 from pylatexenc.latex2text import LatexNodes2Text, get_default_latex_context_db
 from .bare_math import bare_math_spans
-from .math_spans import spans
-from .mathjax_renderer import render
+from .math_spans import has_source_diagram, spans
+from .mathjax_renderer import MAX_FORMULA_LENGTH, MathJaxRenderError, render
 from .tex_references import ProseReferences, SourceLink, argument_source, explicit_labels
 
 _LATEX_CONTEXT = get_default_latex_context_db()
@@ -72,7 +72,7 @@ def _html_plain(value: str, unknown: set[str] | None = None) -> str:
 
 
 def html_source_text(value: str) -> Markup:
-    """Render immutable RSS metadata, with a narrow numeric-percent policy."""
+    """Render immutable RSS metadata, retaining unsupported layout source."""
     return html_text(value, _rss=True)
 
 
@@ -81,7 +81,8 @@ def html_text(value: str, *, _labels=None, _depth=0, _rss=False) -> Markup:
     if _depth > 32:
         raise ValueError('Source reference nesting limit exceeded')
     references = ProseReferences()
-    parts = list(spans(value, protected_command=references.command_end, rss_percentages=_rss))
+    parts = list(spans(value, protected_command=references.command_end,
+                       rss_percentages=_rss, rss_diagrams=_rss))
     labels = explicit_labels(parts) if _labels is None else _labels
     result, unknown = [], set()
     fragments, unresolved = [], False
@@ -104,14 +105,38 @@ def html_text(value: str, *, _labels=None, _depth=0, _rss=False) -> Markup:
     while prefix in value or prefix in plain_source:
         prefix += 'X'
 
+    def literal_formula(text, display, reason):
+        if len(text) > MAX_FORMULA_LENGTH:
+            raise ValueError('Cannot faithfully render math: oversized formula')
+        # This is deliberately inert source, not a purported rendering. Keep
+        # all tokens (including alignment markers, arrows and unknown commands)
+        # together. Never guess a missing preamble or diagram row separator.
+        original = (f'<span class="source-math-literal">'
+                    f'<span class="source-math-note">[{reason}; original LaTeX: </span>'
+                    f'<code style="white-space:pre-wrap;overflow-wrap:anywhere">'
+                    f'{html_escape(text, quote=True)}</code>]</span>')
+        return f'<span class="math-display">{original}</span>' if display else original
+
     def formula(text, display=False):
         nonlocal percentage
+        if has_source_diagram(text):
+            if not _rss:
+                raise ValueError('Cannot faithfully render math: unsupported diagram in authored math')
+            return literal_formula(text, display, 'Diagram not typeset by the offline renderer')
         rendered_text = text
         if _rss:
             rendered_text = re.sub(r'(?<=\d)([ \t]*)%([ \t]*)\Z',
                                    lambda m: m[1] + r'\%' + m[2], text)
             percentage |= rendered_text != text
-        _, names = _formula(rendered_text, display)
+        try:
+            _, names = _formula(rendered_text, display)
+        except MathJaxRenderError as error:
+            # A balanced environment whose package is not available is also
+            # source notation we cannot expand. Do not catch other parse errors,
+            # missing runtimes, timeouts, resource limits or unsafe SVG.
+            if _rss and error.code == 'UnknownEnv':
+                return literal_formula(text, display, 'Unsupported LaTeX environment')
+            raise
         unknown.update(names)
         svg, width, depth = _svg_formula(rendered_text, display)
         image = (f'<img class="math-formula" src="data:image/svg+xml;base64,{svg}" '

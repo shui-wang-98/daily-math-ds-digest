@@ -154,6 +154,28 @@ def test_worker_transport_failure_is_cleaned_up_and_next_render_recovers(monkeyp
         worker._stop()
 
 
+def test_long_archive_render_recycles_worker_without_changing_output(monkeypatch):
+    worker._stop()
+    worker.render.cache_clear()
+    monkeypatch.setattr(worker, '_MAX_REQUESTS_PER_WORKER', 2)
+    try:
+        initial = worker.render('x+42')
+        first = worker._PROCESS
+        worker.render('y+43')
+        assert worker._PROCESS is first
+        # Cache hits must not count as work or restart a healthy process.
+        assert worker.render('x+42') == initial
+        assert worker._PROCESS is first
+        worker.render.cache_clear()
+        assert worker.render('x+42') == initial
+        assert worker._PROCESS is not first
+        assert first.poll() is not None
+        assert worker._REQUESTS == 1
+    finally:
+        worker._stop()
+        worker.render.cache_clear()
+
+
 def test_missing_node_fails_without_installing_or_spawning_anything(monkeypatch):
     worker._stop()
     worker.render.cache_clear()

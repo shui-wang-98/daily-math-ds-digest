@@ -45,6 +45,20 @@ and legacy PDF/Markdown. Standard TeX support failures must not be reclassified
 as missing author definitions. Unrecognized commands retain literal names with
 an honest renderer diagnostic; never invent an expansion.
 
+The RSS-only layout policy preserves complete source spans containing
+recognized Xy-pic/TikZ and other unsupported diagram constructs as escaped,
+wrapping text, rather than passing their arrows and alignment tokens to the
+ordinary formula engine. Standalone recognized diagram environments are
+segmented with their wrappers intact. A typed MathJax `UnknownEnv` rejection
+also preserves the complete balanced RSS math span. The notice identifies it
+as original LaTeX, not a rendered diagram. No missing row separators, macro
+definitions or coordinates are inferred. Standard formulas (including AMS
+CD diagrams) continue through the existing SVG checks; no general catch-all
+for malformed mathematics, unsafe SVG, or runtime failures is used. Authored
+analysis cannot use this source-only path. The Python host replaces a worker
+after 512 actual requests to bound accumulated renderer state during long
+archive renders; formula caches and per-request validation remain in force.
+
 The build contains MathJax and font data licensed under Apache-2.0. See the
 bundled LICENSE and NOTICE files. The package registry does not ship a LICENSE
 file inside the TeX-font package; its package metadata declares Apache-2.0, so

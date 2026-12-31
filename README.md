@@ -186,7 +186,14 @@ notation locally, replacing the previous plotting-oriented Mathtext subset.
 Both inline and display formulas retain their original source in image alt text;
 long display formulas can be scrolled horizontally on narrow screens.
 Unrecognized commands remain visible with an explicit note; their meanings are
-never guessed. Malformed source aborts generation before state is advanced.
+never guessed. If an immutable RSS math span contains unsupported diagram
+syntax (for example Xy-pic or TikZ), or the engine rejects a balanced span
+because its LaTeX environment is unavailable, the page displays the complete,
+escaped original LaTeX with an explicit notice that it was not typeset.
+This keeps the source available without fabricating a diagram or losing the
+rest of the digest. Authored mathematics, malformed math boundaries, other
+math parser errors, and worker/security/resource failures remain strict and
+abort generation before state is advanced.
 Each formula has isolated macro/label state and bounded input, expansion,
 execution time and SVG output. Validate external URLs against IDs locally, without HTTP.
 

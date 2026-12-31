@@ -140,3 +140,100 @@ def test_source_policies_reach_report_and_homepage_without_changing_metadata(tmp
     finalize_run(data / 'analysis_run.json', data_dir=data, site_dir=site)
     assert before == {p: (p.read_bytes(), p.stat().st_mtime_ns)
                       for folder in (data, site) for p in folder.rglob('*') if p.is_file()}
+
+
+# The 2026-12-31 RSS contained an Xy-pic diagram with alignment markers,
+# spacing options, a curved arrow and no recoverable explicit row separators.
+# An unknown command printed by MathJax is not a faithful diagram rendering.
+DIAGRAM = (r'\xymatrix@C=3em@R=1.5em{ & \widetilde X \ar[dl]_{\eta}'
+           r' & X^* \ar@/^1.5pc/[dd]^{\pi^*} X & & Z \ar[d]_{\sigma}'
+           r' & Y & Y^* \ar[l]^{\theta} }')
+
+
+@pytest.mark.parametrize('formula,reason', [
+    (DIAGRAM, 'Diagram not typeset'),
+    (r'\xymatrix{A}', 'Diagram not typeset'),  # even if MathJax accepts it
+    (r'\begin{tikzcd} A \ar[r] & B\end{tikzcd}', 'Diagram not typeset'),
+    (r'\begin{customlayout}a&b\end{customlayout}', 'Unsupported LaTeX environment'),
+])
+@pytest.mark.parametrize('opener,closer', [('$', '$'), ('$$', '$$'), (r'\(', r'\)'), (r'\[', r'\]')])
+def test_unsupported_source_layout_remains_complete_beside_rendered_math(formula, reason, opener, closer):
+    source = r'Before \(x^2\) ' + opener + formula + closer + r' after \(\eta\).'
+    output = str(html_source_text(source))
+    visible = Visible(output)
+    assert f'[{reason}' in ''.join(visible.text)
+    assert formula in visible.text  # full original expression, not a reconstruction
+    assert [i['alt'] for i in visible.images] == ['x^2', r'\eta']
+    assert ' after ' in ''.join(visible.text)
+    assert 'source-math-literal' in output
+    assert 'merror' not in output
+    assert output == str(html_source_text(source))
+    with pytest.raises(ValueError, match='Cannot faithfully render math'):
+        html_text(source)
+
+
+def test_standalone_source_diagram_environment_does_not_absorb_adjacent_prose():
+    formula = r'\begin{tikzcd}A \ar[r] & B\end{tikzcd}'
+    source = 'Before ' + formula + r' after \(y\).'
+    visible = Visible(html_source_text(source))
+    assert formula in visible.text
+    assert 'Before ' in ''.join(visible.text) and ' after ' in ''.join(visible.text)
+    assert [i['alt'] for i in visible.images] == ['y']
+
+
+def test_layout_source_is_inert_even_when_it_contains_html():
+    formula = r'\xymatrix{A & <img src=x onerror=alert(1)> \input{private.tex}}'
+    visible = Visible(html_source_text(r'\[' + formula + r'\]'))
+    assert formula in visible.text
+    assert not visible.images and 'img' not in visible.tags
+    assert '<img' not in str(html_source_text(r'\[' + formula + r'\]'))
+
+
+def test_supported_diagram_and_similar_macro_names_still_use_mathjax():
+    for formula in (r'\begin{CD}A @>f>> B\end{CD}', r'\xymatrixOther{x}',
+                    'x% \\xymatrix{ignored}\n+y'):
+        visible = Visible(html_source_text(r'\[' + formula + r'\]'))
+        assert [i['alt'] for i in visible.images] == [formula]
+        assert 'source-math-literal' not in str(html_source_text(r'\[' + formula + r'\]'))
+
+
+@pytest.mark.parametrize('formula', [
+    r'\frac{1}', r'\begin{matrix}a&b\end{cases}',
+    r'\input{private.tex}', r'\color{url(https://example.invalid/x)}{a}',
+    r'\rule{1000000em}{1em}', r'\xymatrix{' + 'x' * 17000 + '}',
+])
+def test_source_layout_policy_does_not_hide_invalid_standard_math_or_resource_failures(formula):
+    with pytest.raises(ValueError):
+        html_source_text(r'\[' + formula + r'\]')
+
+
+def test_source_layout_policy_does_not_hide_worker_failure(monkeypatch):
+    from src import math_render
+    def broken(*args, **kwargs):
+        raise ValueError('MathJax worker failed or timed out')
+    monkeypatch.setattr(math_render, 'render', broken)
+    with pytest.raises(ValueError, match='worker failed or timed out'):
+        html_source_text(r'\(x_{404}\)')
+
+
+def test_unsupported_diagram_finalization_is_atomic_and_idempotent(tmp_path):
+    data, site = tmp_path / 'data', tmp_path / 'site'
+    pending = prepare_run(data_dir=data, local_feed=ROOT / 'tests/fixtures/math_ds.xml',
+                          report_date='2026-09-04')
+    analysis = AnalysisRun.model_validate_json(
+        (ROOT / 'tests/fixtures/analysis_run.json').read_text(encoding='utf-8'))
+    pending.papers[0].abstract = r'A diagram $$' + DIAGRAM + r'$$ and a formula \(x+y\).'
+    atomic_write_json(data / 'pending_run.json', pending)
+    atomic_write_json(data / 'analysis_run.json', analysis)
+    report = finalize_run(data / 'analysis_run.json', data_dir=data, site_dir=site)
+    assert report.papers[0].paper == pending.papers[0]
+    date = site / 'reports/2026-09-04'
+    published = json.loads((date / 'report.json').read_text(encoding='utf-8'))
+    assert published['papers'][0]['paper']['abstract'] == pending.papers[0].abstract
+    assert DIAGRAM in Visible((date / 'index.html').read_text(encoding='utf-8')).text
+    assert pending.papers[0].arxiv_id in json.loads((data / 'state.json').read_text())['seen']
+    before = {p: (p.read_bytes(), p.stat().st_mtime_ns)
+              for folder in (data, site) for p in folder.rglob('*') if p.is_file()}
+    finalize_run(data / 'analysis_run.json', data_dir=data, site_dir=site)
+    assert before == {p: (p.read_bytes(), p.stat().st_mtime_ns)
+                      for folder in (data, site) for p in folder.rglob('*') if p.is_file()}

@@ -22,6 +22,13 @@ _MATH_ENVIRONMENTS = frozenset({
 })
 _STRIP_ENVIRONMENTS = frozenset({"equation", "equation*", "displaymath"})
 _ENVIRONMENT = re.compile(r"\\(begin|end)\s*\{([A-Za-z][A-Za-z0-9]*\*?)\}")
+# Layout packages are not part of the bundled TeX engine. Recognize their
+# standalone environments only for immutable RSS fields, retaining the wrapper.
+_SOURCE_DIAGRAM_ENVIRONMENTS = frozenset({
+    "xy", "xymatrix", "tikzcd", "tikzpicture", "pspicture", "pspicture*",
+    "diagram", "commdiag",
+})
+_SOURCE_DIAGRAM_COMMANDS = frozenset({"xymatrix", "xymatrixopt", "tikz"})
 
 
 def _control_end(text: str, start: int) -> int:
@@ -32,6 +39,26 @@ def _control_end(text: str, start: int) -> int:
             end += 1
         return end
     return min(start + 2, len(text))
+
+
+def has_source_diagram(text: str) -> bool:
+    """Recognize layout tokens without interpreting arrows or row boundaries."""
+    i = 0
+    while i < len(text):
+        if text[i] == "%":
+            # Ignore TeX comments, including apparent commands in them.
+            i = next((j for j in range(i + 1, len(text)) if text[j] in "\r\n"), len(text))
+        elif text[i] == "\\":
+            match = _ENVIRONMENT.match(text, i)
+            if match and match[1] == "begin" and match[2] in _SOURCE_DIAGRAM_ENVIRONMENTS:
+                return True
+            end = _control_end(text, i)
+            if text[i + 1:end] in _SOURCE_DIAGRAM_COMMANDS:
+                return True
+            i = end
+        else:
+            i += 1
+    return False
 
 
 def _error(message: str, offset: int) -> ValueError:
@@ -110,7 +137,8 @@ def _math_end(text: str, start: int, delimiter: str | None,
     raise _error(f"unterminated math span; expected {expected}", start)
 
 
-def spans(text: str, *, protected_command=None, rss_percentages=False) -> Iterator[tuple[str, str]]:
+def spans(text: str, *, protected_command=None, rss_percentages=False,
+          rss_diagrams=False) -> Iterator[tuple[str, str]]:
     """Yield ``(text|inline|display, value)`` spans without rewriting source.
 
     Dollar and backslash delimiters are removed. The outer equation,
@@ -125,6 +153,8 @@ def spans(text: str, *, protected_command=None, rss_percentages=False) -> Iterat
     rss_percentages permits only terminal numeric percentages in delimited
     source math. Expression bytes remain unchanged; the caller must display
     that percent literally. Authored analysis uses the default strict policy.
+    rss_diagrams also recognizes standalone layout-package environments
+    so their complete source can be displayed without attempting typesetting.
     """
     if not isinstance(text, str):
         raise TypeError("Math span source must be a string")
@@ -146,7 +176,8 @@ def spans(text: str, *, protected_command=None, rss_percentages=False) -> Iterat
                     i = stop
                     continue
             match = _ENVIRONMENT.match(text, i)
-            if match and match[2] in _MATH_ENVIRONMENTS:
+            if match and (match[2] in _MATH_ENVIRONMENTS or
+                          (rss_diagrams and match[2] in _SOURCE_DIAGRAM_ENVIRONMENTS)):
                 if match[1] == "end":
                     raise _error(f"unmatched math environment end {match[2]!r}", i)
                 environment = match[2]
