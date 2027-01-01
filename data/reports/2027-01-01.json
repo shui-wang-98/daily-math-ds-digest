@@ -1,0 +1,1956 @@
+{
+  "schema_version": 2,
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T08:05:26.215823Z",
+  "feed_build_at": "2027-01-01T05:35:55Z",
+  "category": "math.DS",
+  "analysis_source": "Codex",
+  "overview": "This report covers 49 previously unseen announcements: 12 high priority, 18 related, and 19 low priority. Central themes include topological-entropy monotonicity, symbolic substitutions and period forcing, shadowing and chain recurrence, multiplicative circle actions, and conformal dimension. Related papers address geodesic-flow equidistribution, hyperbolic resonances, geometric Hamiltonian dynamics, and topological constructions for flows. The renormalization note is described as a program outline with ongoing components, and numerical complexity observations are kept distinct from proved formulas; no paper matches the frozen author watchlist.",
+  "papers": [
+    {
+      "paper": {
+        "arxiv_id": "2612.49329",
+        "versioned_id": "2612.49329v1",
+        "title": "Normal-Internal Resonance Gaps in a Periodically Forced Three-Body Problem",
+        "authors": [
+          "Beom Park",
+          "Kathleen C. Howell"
+        ],
+        "abstract": "The persistence of invariant tori under perturbation is generally not guaranteed at commensurabilities between the frequencies of the tori and those of the perturbation. The current analysis traces this resonant behavior in a periodically forced extension of the Circular Restricted Three-Body Problem (CR3BP), i.e., the Elliptic Restricted Three-Body Problem (ER3BP), within the Earth-Moon system. The mechanism is a normal-internal resonance, a commensurability between the normal (center-mode) frequency of a CR3BP periodic orbit and its orbital and forcing frequencies. The order of the resonance fixes the bifurcation induced, resulting in gaps along families of periodic orbits under the perturbation. A first-order resonance supplies a fold bifurcation that annihilates the counterpart continued from the CR3BP orbit and opens an existence gap in the family, whereas a second-order resonance induces a period-doubling bifurcation that destabilizes the orbit without destroying it (stability gap). The mechanism is demonstrated in detail along the Distant Retrograde Orbit (DRO) family. A combination of continuation and grid searches reveals gaps at several normal-internal resonance locations where the surrounding bounded motion is strongly depleted. The L2 halo orbit family serves as an extended case study, where two center modes open two independent resonance channels, consistent with the previously documented gaps in the literature. The normal-internal resonance, thus, plays an important role in the structural evolution of CR3BP periodic orbits into their perturbed analogs; the mechanism is expected to generalize to other orbital families with a center mode as well as to other types of perturbation.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49329",
+        "pdf_url": "https://arxiv.org/pdf/2612.49329"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Invariant tori and resonance-driven changes of periodic orbits give a geometric-dynamics connection.",
+        "tldr": "In an Earth-Moon restricted three-body model, normal-internal resonances produce distinct existence and stability gaps along continued orbit families.",
+        "problem": "Explain gaps arising when circular restricted three-body periodic orbits are continued into a periodically forced elliptic model.",
+        "main_result": "The abstract identifies a commensurability among the center-mode, orbital, and forcing frequencies. First-order resonance gives a fold that annihilates the continued counterpart and opens an existence gap; second-order resonance gives period doubling and a stability gap without destroying the orbit. Continuation and grid searches demonstrate the mechanism for distant retrograde orbits, with an additional two-channel halo-orbit case study. Extension to other families and perturbations is an expectation, not an established general theorem in the abstract.",
+        "methods": [
+          "Numerical continuation",
+          "Grid searches",
+          "Normal-internal resonance analysis"
+        ],
+        "context": "The results concern the specified orbital models and distinguish loss of existence from loss of stability.",
+        "keywords": [
+          "invariant tori",
+          "resonance",
+          "periodic orbits",
+          "restricted three-body problem"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49336",
+        "versioned_id": "2612.49336v1",
+        "title": "Diffusive stability and dispersive stability inversion of periodic waves in the generalized Kuramoto-Sivashinsky equation",
+        "authors": [
+          "Nikita V. Konev",
+          "Fedor A. Vyazanitsyn",
+          "Svetlana A. Fedorova"
+        ],
+        "abstract": "Barker, Johnson, Noble, Rodrigues and Zumbrun proved that diffusive spectral stability of periodic waves of the generalized Kuramoto-Sivashinsky equation implies nonlinear modulational stability, leaving concrete verification open. We give computer-assisted proofs of spectral stability and instability at finite parameters for odd stationary and non-symmetric dispersive waves of $v_t+vv_y+v_{yy}+\\delta v_{yyy}+\\nu v_{yyyy}=0$. Without reflection symmetry, conservation-law factorisation and the Galilean Jordan chain at $\\xi=0$ force the critical two-mode determinant to vanish to second order, reducing small-frequency diffusive decay down to $\\xi=0$ to the Bilharz-Hurwitz inequalities $G_R(\\xi^2)<0$ and $\\widetilde{\\mathcal B}(\\xi^2)>0$. At $\\delta=0$, interval enclosures prove diffusive stability on $\\nu\\in[0.5873,0.70065]$ ($\\theta_{\\rm pair}\\geq5.85\\cdot10^{-4}$), $L^2(\\mathbb R)$ instability on $[0.300,0.587185]\\cup[0.70066,0.895]$, separation of diffusivity reversal from Whitham hyperbolicity loss across the boundary windows with zeros in $(0.5871978,0.5871983)$ and $(0.7006562,0.7006567)$, and an interior real-axis collision at $\\nu=0.7005$. For $\\delta\\ne0$, validated non-symmetric waves exhibit stability inversion between $\\nu=9/20$ (unstable at $\\delta=0$, stable at $\\delta=1$) and $\\nu=16/25$ (stable at $\\delta=0$, unstable at $\\delta=1$ with $G_R<0$, $\\widetilde{\\mathcal B}<0$), a re-entrant window at $\\nu=29/50$, and transonic Whitham stability with $H_R(0)<0$ and $\\widetilde{\\mathcal B}>0$. A monodromy rank lemma verifies the remaining hypotheses of Barker et al., yielding nonlinear modulational stability for each certified stable wave.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.AP"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49336",
+        "pdf_url": "https://arxiv.org/pdf/2612.49336"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Computer-assisted spectral and modulational stability of a PDE wave family is central, without a stated connection to entropy, dimension, or topological dynamics.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49436",
+        "versioned_id": "2612.49436v1",
+        "title": "Smooth variations on the Sierpi\\'nski triangle",
+        "authors": [
+          "Bernat Espigul\\'e"
+        ],
+        "abstract": "In 2013 I designed a sculpture whose sections turn the Sierpi\\'nski triangle continuously into a fractal dendrite with right angles. The sections belong to a holomorphic family of connected self-similar sets $K_c$, $1/2<|c|<2$, generated by three similarities. We determine all parameters $c$ near which the pieces of $K_c$ keep meeting in the same way. They form two Jordan domains $\\Omega$ and $\\Upsilon$ in the upper half-plane and their reflections in the real axis, all bounded by algebraic arcs. Within each domain the sets are quasiconformally equivalent copies of the universal dendrite of order four. For $c\\in\\Omega$ and $c'\\in\\Upsilon$, no homeomorphism of the plane carries $K_c$ onto $K_{c'}$. At every branch point the pieces touch in $\\Omega$ and cross in $\\Upsilon$. Yet if $|c|=|c'|$, matching points by their addresses gives an isometry for the intrinsic path metrics. Between the two faces of the sculpture the dendrite bends, preserving the length of every arc up to scale. The Sierpi\\'nski triangle lies at a corner of $\\Omega$. Along one open side issuing from this corner the sets are pairwise nonhomeomorphic gaskets, each with trivial homeomorphism group. Outside the four domains, parameters with exact overlaps are dense.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.CV"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49436",
+        "pdf_url": "https://arxiv.org/pdf/2612.49436"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Self-similar dendrite topology and intrinsic geometry directly match fractal geometry.",
+        "tldr": "A holomorphic family interpolating from the Sierpinski triangle has four stable-intersection domains with sharply different planar embedding types.",
+        "problem": "Classify parameters where the pieces of the connected self-similar set retain their intersection pattern.",
+        "main_result": "For the three-similarity family \\(K_c\\), \\(1/2<|c|<2\\), the stable parameters form two Jordan domains in the upper half-plane and their reflections, with algebraic-arc boundaries. Within each domain the sets are quasiconformally equivalent copies of the universal order-four dendrite. Sets from the two upper domains are not ambiently homeomorphic: branches touch in one domain and cross in the other. At equal parameter modulus, address matching is an intrinsic-path-metric isometry. Along one open side from the Sierpinski corner, the gaskets are pairwise nonhomeomorphic with trivial homeomorphism groups. Exact-overlap parameters are dense outside the four domains.",
+        "methods": [
+          "Similarity addresses",
+          "Intrinsic path metrics",
+          "Quasiconformal and topological comparison"
+        ],
+        "context": "The distinction between intrinsic isometry and ambient planar equivalence is explicit in the abstract.",
+        "keywords": [
+          "self-similar sets",
+          "dendrites",
+          "Sierpinski triangle",
+          "quasiconformal equivalence"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49499",
+        "versioned_id": "2612.49499v1",
+        "title": "Implicit Port-Hamiltonian Dirac Structures and Lie-Algebraic Controllability of Foldable Mechanisms in Viscous Fluids",
+        "authors": [
+          "Pilhwa Lee"
+        ],
+        "abstract": "We present a geometric control and dynamical systems framework for hydrodynamically coupled foldable origami mechanisms in low-Reynolds-number creeping Stokes flow ($Re = 0$). Separating the structural and added-mass inertia tensor $M_k(q)$ from the uniformly coercive hydrodynamic pullback resistance tensor $G_k(q)$ ($0 < \\alpha_0 \\le \\alpha_1 < \\infty$), we formalize the fluid--structure system as an implicit differential-algebraic equation (DAE) port-Hamiltonian Dirac structure $\\mathcal{D}_{\\mathrm{Origami}}$ on $T^* M_k^{\\mathrm{reg}}$. Incorporating holonomic loop closures, enclosed fluid volume conservation, and hinge and viscous Stokes dissipation, we prove forward invariance away from kinematic singularities, global dissipative semiflow generation with energy contraction, and exponential trajectory error decay via a strict Lyapunov functional with position--momentum cross-terms. In the overdamped regime ($St \\to 0^+$) for neutrally buoyant, reflection-symmetric mechanisms, constrained singular perturbation theory yields the inertialess slow manifold on both the internal shape bundle and the principal bundle $P(M_k^{\\mathrm{reg}}, SE(2))$, recovering the Shapere--Wilczek connection 1-form $A(q)$. Using horizontal lifts, iterated Lie brackets ($W_1, W_2$), and non-vanishing gauge curvature determinants, we generalize Chow--Rashevsky nonholonomic controllability to $k$-link mechanisms on bounded-energy sublevel sets over generic regular submanifolds, proving full Lie-algebra rank ($\\operatorname{rank}(\\operatorname{Lie}) = d+3$). Finally, we demonstrate the framework on a three-dimensionally deforming, planar-locomoting closed four-bar origami micro-swimmer, deriving closed-form resistive-force coefficients, the curvature determinant, net geometric phase displacement under cyclic actuation, and numerical verification of $\\mathcal{O}(St)$ slow-manifold convergence.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "cs.RO",
+          "math-ph",
+          "math.MP",
+          "math.OC"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49499",
+        "pdf_url": "https://arxiv.org/pdf/2612.49499"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract focuses on hydrodynamic mechanism control, stability, and controllability rather than the frozen entropy and dimension interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49556",
+        "versioned_id": "2612.49556v1",
+        "title": "Signs and zeros of higher derivatives of the period function for two-term Hamiltonians",
+        "authors": [
+          "Kuilin Wu",
+          "Yongjin Li"
+        ],
+        "abstract": "We study the period as a function of energy near a planar center whose Hamiltonian is the sum of two quasi-homogeneous polynomials with the same positive integral weights. Assume that the lower weighted degree exceeds the sum of the weights and that the higher degree is odd. On the full period annulus every even derivative of positive order is strictly positive, and each odd derivative has exactly one simple zero. As the odd order $n$ increases, these zeros converge to the midpoint of the energy interval. We express the logarithmic displacement and the coefficient of the $1/n$ term in terms of the maxima of the square of the higher term on the unit level of the lower term. Examples with the same weights and degrees exhibit convergence from opposite sides. A probability measure representation extends both results to even values of the higher degree under angular symmetry. Without symmetry we obtain a sharp convexity criterion for ordinary even degrees and characterize equality.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49556",
+        "pdf_url": "https://arxiv.org/pdf/2612.49556"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Period functions and planar Hamiltonian centers connect to smooth Hamiltonian dynamics.",
+        "tldr": "Under weighted-degree assumptions, even period derivatives are positive and odd derivatives have unique zeros converging to the energy midpoint.",
+        "problem": "Determine derivative signs and zero locations for period functions of two-term quasi-homogeneous Hamiltonians.",
+        "main_result": "The two polynomials have the same positive integral weights; the lower weighted degree exceeds the sum of the weights and the higher degree is odd. On the full period annulus, every positive even-order derivative is strictly positive and each odd-order derivative has exactly one simple zero. As odd order \\(n\\) increases, these zeros approach the energy midpoint, with logarithmic displacement and a \\(1/n\\) coefficient expressed through specified maxima. Angular symmetry extends the conclusions to even higher degrees via a probability-measure representation. Without symmetry the abstract gives a sharp convexity criterion and an equality characterization, whose explicit forms are not supplied.",
+        "methods": [
+          "Probability-measure representation under angular symmetry",
+          "Analysis of maxima on a Hamiltonian level"
+        ],
+        "context": "Examples with identical weights and degrees can approach the limiting midpoint from opposite sides.",
+        "keywords": [
+          "Hamiltonian centers",
+          "period functions",
+          "quasi-homogeneous polynomials",
+          "derivative zeros"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49613",
+        "versioned_id": "2612.49613v1",
+        "title": "Chaos in contact Hamilton-Jacobi equations",
+        "authors": [
+          "Kaizhi Wang",
+          "Jun Yan",
+          "Kai Zhao"
+        ],
+        "abstract": "This paper focuses on the dynamics of a simple but typical contact Hamilton-Jacobi equation \\[ w_t(x,t)+\\frac{1}{2}w_x^2(x,t)+V(x)+\\lambda w(x,t)=0,\\quad x\\in\\mathbf{T},\\quad t\\in[0,+\\infty), \\] where $V(x)$ is a smooth Morse function on the unit circle $\\mathbf{T}$, and $\\lambda$ is a negative real number. When \\[ \\lambda<\\lambda_1:=-2 \\sqrt{\\max_{x\\in \\mathbf{T}} V''(x)}, \\] we prove that for any positive real number, there exist infinitely many time-periodic viscosity solutions of the equation with this positive real number as their fundamental period. Furthermore, we verify that the semiflow $\\{T^-_t\\}_{t\\geqslant 0}$ on the infinite-dimensional space $C(\\T,\\R)$ generated by viscosity solutions of the equation exhibits complexity in the sense of Devaney chaos. More precisely, for any $\\mathcal{T}>0$, there exists a subset $\\mathfrak{F}_\\mathcal{T}\\subset C(\\mathbf{T},\\R)$ such that $(\\mathfrak{F}_\\mathcal{T}, T^-_\\mathcal{T})$ is topologically conjugate to the symbolic dynamical system $(\\Sigma_2,\\sigma)$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49613",
+        "pdf_url": "https://arxiv.org/pdf/2612.49613"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "An explicit symbolic subsystem and Devaney chaos directly match topological and symbolic dynamics.",
+        "tldr": "A negatively discounted contact Hamilton-Jacobi equation admits infinitely many solutions of every prescribed positive fundamental period and symbolic subsystems for every time map.",
+        "problem": "Determine topological complexity of the viscosity-solution semiflow on continuous circle functions.",
+        "main_result": "For \\(w_t+\\tfrac12w_x^2+V(x)+\\lambda w=0\\) on the unit circle, assume that \\(V\\) is a smooth Morse function and \\(\\lambda<-2\\sqrt{\\max V^{\\prime\\prime}}\\). For every positive period there are infinitely many time-periodic viscosity solutions having that fundamental period. For each \\(\\mathcal T>0\\), a subset \\(\\mathfrak F_{\\mathcal T}\\subset C(\\mathbf T,\\mathbb R)\\) with time map \\(T^-_{\\mathcal T}\\) is topologically conjugate to \\((\\Sigma_2,\\sigma)\\). The abstract describes the generated semiflow as exhibiting Devaney chaos.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The result relates a PDE-generated infinite-dimensional semiflow to symbolic dynamics; the abstract does not describe the construction of the conjugacy.",
+        "keywords": [
+          "Devaney chaos",
+          "symbolic dynamics",
+          "contact Hamilton-Jacobi equation",
+          "viscosity solutions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49748",
+        "versioned_id": "2612.49748v1",
+        "title": "Local connectivity and rigidity of complex polynomials",
+        "authors": [
+          "Ning Gao",
+          "Wenjuan Peng"
+        ],
+        "abstract": "Let $f$ be a complex polynomial with connected Julia set $J(f)$. Suppose that $f$ is at most finitely renormalizable and has no irrationally indifferent cycles. We prove that $J(f)$ is locally connected and carries no invariant line field. We also prove that if two such polynomials are combinatorially equivalent, then they are quasiconformally conjugate. In parameter space, we show that every polynomial on the boundary of a bounded hyperbolic component is at most finitely renormalizable.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49748",
+        "pdf_url": "https://arxiv.org/pdf/2612.49748"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Julia-set local connectivity and combinatorial rigidity directly concern fractal topology in complex dynamics.",
+        "tldr": "Connected polynomial Julia sets are locally connected and have no invariant line fields under finite-renormalizability and cycle restrictions.",
+        "problem": "Establish local connectivity and rigidity for complex polynomials beyond a single hyperbolic setting.",
+        "main_result": "Assume a connected Julia set, at most finite renormalizability, and absence of irrationally indifferent cycles. The Julia set is locally connected and carries no invariant line field. Any two such combinatorially equivalent polynomials are quasiconformally conjugate. In parameter space, every polynomial on the boundary of a bounded hyperbolic component is at most finitely renormalizable.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The dynamical rigidity assertion requires both stated restrictions; the separate parameter-space statement concerns bounded hyperbolic-component boundaries.",
+        "keywords": [
+          "Julia sets",
+          "local connectivity",
+          "renormalization",
+          "combinatorial rigidity"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49826",
+        "versioned_id": "2612.49826v1",
+        "title": "Subcritical Hopf bifurcation in the Lorenz equations by perturbation analysis",
+        "authors": [
+          "Prakash Pant"
+        ],
+        "abstract": "We use perturbation analysis to derive the normal form of the subcritical Hopf bifurcation in the Lorenz equations. We first take $b=1$ and $\\sigma=3$ and show that the fixed point $(2\\sqrt{5},2\\sqrt{5},20)$ undergoes a subcritical Hopf bifurcation at $r=21$. We then carry out the same analysis for general $b$ and $\\sigma$ and show that whenever $b>0$ and $\\sigma>b+1$, the coefficient of the cubic term in the radial amplitude equation in normal form is positive. Using the leading and second order solutions, we obtain an analytical approximation of the unstable limit cycle. We compare this prediction with the numerically computed limit cycle for $b=1$, $\\sigma=3$ and also for the Lorenz parameters $b=8/3$, $\\sigma=10$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49826",
+        "pdf_url": "https://arxiv.org/pdf/2612.49826"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Perturbative Hopf normal forms and numerical limit-cycle comparison in the Lorenz equations are central, without a substantive entropy or dimension result.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49852",
+        "versioned_id": "2612.49852v1",
+        "title": "Spectral Correspondence and Bifurcation Analysis of Differential-Algebraic Equations via Stabilized ODE Completions",
+        "authors": [
+          "Qiyao Shi",
+          "Mingwu Li"
+        ],
+        "abstract": "Numerical continuation and bifurcation analysis of differential-algebraic equations (DAEs) often require specialized algorithms to accommodate algebraic constraints. In this work, we establish a unified framework that enables these analyses for regular semi-explicit index-one DAEs by applying existing ordinary differential equation (ODE) continuation tools to stabilized ODE completions. By deriving a block upper triangular representation of the variational dynamics, we establish spectral correspondences between the original DAE and its completion for equilibria, periodic solutions, and quasiperiodic solutions. The completion preserves the intrinsic spectra of the DAE and introduces only strictly stable spectral components for any positive stabilization parameter. Consequently, numerical continuation, stability assessment, and local bifurcation detection can be performed directly on the completed ODE without explicitly eliminating the algebraic variables. Two numerical examples, a continuous stirred-tank reactor and a periodically forced elastic rod, demonstrate the applicability of the framework.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49852",
+        "pdf_url": "https://arxiv.org/pdf/2612.49852"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main contribution is a numerical continuation framework for constrained equations and their spectra, outside the central profile.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49898",
+        "versioned_id": "2612.49898v1",
+        "title": "Generic spectral determination of semiclassical Schr\\\"odinger operators in dimension two",
+        "authors": [
+          "Qiaoling Wei"
+        ],
+        "abstract": "We prove a generic inverse spectral theorem for semiclassical Schr\\\"odinger operators in dimension two without any symmetry assumption. The main result establishes that the first five layers of the quantum Birkhoff normal form generically determine the full Taylor series of the potential at a nondegenerate minimum with rationally independent harmonic frequencies, up to independent reflections in the principal axes. The genericity condition concerns a finite jet of the potential alone and holds on a dense $G_\\delta$ set of full measure in the corresponding jet space. Consequently, for real analytic potentials with a unique global minimum at the origin and compact low sublevel sets, the low-lying semiclassical spectrum generically determines the potential on the whole plane up to the axis reflections.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49898",
+        "pdf_url": "https://arxiv.org/pdf/2612.49898"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Quantum Birkhoff normal forms and nonresonant frequencies provide a connection to Hamiltonian spectral problems.",
+        "tldr": "Five quantum normal-form layers generically determine the Taylor series of a two-dimensional potential up to axis reflections.",
+        "problem": "Recover a semiclassical Schrodinger potential without a symmetry assumption.",
+        "main_result": "At a nondegenerate minimum with rationally independent harmonic frequencies, the first five quantum Birkhoff-normal-form layers generically determine the full Taylor series up to independent principal-axis reflections. The genericity condition uses only a finite potential jet and holds on a dense residual set of full measure in that jet space. For real-analytic potentials with a unique global minimum at the origin and compact low sublevel sets, the low-lying semiclassical spectrum generically determines the potential on the whole plane up to those reflections.",
+        "methods": [
+          "Quantum Birkhoff normal form",
+          "Finite-jet genericity"
+        ],
+        "context": "The result is an inverse spectral theorem rather than a dynamical entropy or fractal-dimension theorem.",
+        "keywords": [
+          "inverse spectral problems",
+          "Birkhoff normal form",
+          "semiclassical operators"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50208",
+        "versioned_id": "2612.50208v1",
+        "title": "Singularities of integrable dynamical systems: A survey from a personal perspective",
+        "authors": [
+          "Nguyen Tien Zung"
+        ],
+        "abstract": "This survey paper covers many topics about the singularities of integrable Hamiltonian and non-Hamiltonian systems. It is written from my very personal perspective, with a bias in favor of what I know best. Dedicated to the memory of Professor L\\^e D\\~ung Tr\\'ang, Professor Mich\\`ele Audin and Professor L\\^e H{\\^o}ng V\\^an",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.SG"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50208",
+        "pdf_url": "https://arxiv.org/pdf/2612.50208"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Singularities of integrable Hamiltonian and non-Hamiltonian systems connect to geometric dynamics.",
+        "tldr": "This survey presents a personal account of singularities of integrable systems.",
+        "problem": "Survey singularities in integrable Hamiltonian and non-Hamiltonian dynamics.",
+        "main_result": "The abstract states the scope and personal perspective of a survey. Individual theorem statements, hypotheses, and quantitative conclusions: Not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The abstract presents a survey, so no new general theorem is attributed to it.",
+        "keywords": [
+          "integrable systems",
+          "Hamiltonian systems",
+          "singularities"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50233",
+        "versioned_id": "2612.50233v1",
+        "title": "Weak exponential attractors for non-strict multivalued semiflows with application to reaction-diffusion equations",
+        "authors": [
+          "Jimmy Lloreda",
+          "Jos\\'e Valero"
+        ],
+        "abstract": "In this paper, we study the existence of weak exponential attractors for non-strict multivalued semiflows, extending previous work in which the existence of exponential attractors for strict semiflows was established. The concept of an exponential attractor is weakened with respect to the single-valued case as no estimates of the Hausdorff or fractal dimensions are required. As an application, we consider a reaction-diffusion equation lacking uniqueness of solutions and prove the existence of exponential attractors for the multivalued semiflows generated by its weak, regular and strong solutions. The results are obtained without assuming Lipschitz conditions on the nonlinearity or boundedness of its derivative, thus extending previous results to a broader class of nonlinearities. The price for this greater generality is that no estimates for the fractal dimension of the resulting attractors are obtained.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50233",
+        "pdf_url": "https://arxiv.org/pdf/2612.50233"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Attractors of multivalued semiflows offer a structural dynamical connection, with an explicit limitation on dimension estimates.",
+        "tldr": "Weak exponential attractors extend to non-strict multivalued semiflows and reaction-diffusion equations without solution uniqueness.",
+        "problem": "Extend exponential-attractor theory to non-strict semiflows and broader nonlinearities.",
+        "main_result": "The abstract establishes weak exponential attractors for non-strict multivalued semiflows. For a reaction-diffusion equation lacking uniqueness, it gives exponential attractors for semiflows generated by weak, regular, and strong solutions without Lipschitz assumptions on the nonlinearity or a bounded derivative. The notion is weakened from the single-valued case: Hausdorff or fractal-dimension estimates are not required and no fractal-dimension estimates are obtained.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The stated tradeoff is broader existence theory without a finite-dimensional estimate.",
+        "keywords": [
+          "multivalued semiflows",
+          "weak exponential attractors",
+          "reaction-diffusion equations"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50237",
+        "versioned_id": "2612.50237v1",
+        "title": "Dynamical Mordell-Lang Conjecture for Endomorphisms of $\\mathbb G_m\\times \\mathbb A^1$",
+        "authors": [
+          "Han Hu"
+        ],
+        "abstract": "In this paper, we prove the dynamical Mordell-Lang conjecture for endomorphisms of $\\mathbb G_m\\times \\mathbb A^1$ defined over $\\mathbb C$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.AG"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50237",
+        "pdf_url": "https://arxiv.org/pdf/2612.50237"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "An orbit-intersection conjecture for algebraic endomorphisms gives an arithmetic-dynamics connection.",
+        "tldr": "The abstract states the dynamical Mordell-Lang conjecture for endomorphisms of a specific algebraic surface over the complex numbers.",
+        "problem": "Establish the dynamical Mordell-Lang conjecture for endomorphisms of \\(\\mathbb G_m\\times\\mathbb A^1\\).",
+        "main_result": "The conjecture is proved for endomorphisms of \\(\\mathbb G_m\\times\\mathbb A^1\\) defined over \\(\\mathbb C\\), according to the abstract. The precise orbit-intersection formulation, proof hypotheses beyond the named setting, and proof methods: Not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The supplied abstract consists of one theorem-level scope statement; further details are not inferred.",
+        "keywords": [
+          "arithmetic dynamics",
+          "dynamical Mordell-Lang",
+          "endomorphisms"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50253",
+        "versioned_id": "2612.50253v1",
+        "title": "Nonconcentration for circle endomorphisms and lacunary Kazhdan sets",
+        "authors": [
+          "Shirali Kadyrov"
+        ],
+        "abstract": "Let $g_1,\\ldots,g_d$ be multiplicatively independent integers greater than one. For $d\\ge5$ we prove that \\[ \\mu\\{x:0<\\|x\\|<r\\}\\longrightarrow0\\qquad(r\\downarrow0) \\] uniformly over all Borel probability measures $\\mu$ on the circle invariant under multiplication by each $g_i$. Here $\\|x\\|$ denotes the distance to the nearest integer. If $\\mu$ is ergodic for the semigroup action and its natural extension is distal, then $\\mu$ has finite support. The semigroup generated by any six distinct primes contains a Hadamard lacunary sequence $(n_k)$ for which \\[ \\liminf_{N\\to\\infty}\\frac1N\\sum_{k=1}^N\\|U^{n_k}v-v\\|^2\\ge\\rho>0 \\] with the same $\\rho$ for every unitary operator $U$ without nonzero fixed vectors and every unit vector $v$. Thus $\\{n_k:k\\ge k_0\\}$ is a Kazhdan set in $\\mathbb Z$ for every $k_0\\ge1$. For each $\\lambda>1$ sufficiently close to one, we can choose exactly one term in each interval $[\\lambda^j,\\lambda^{j+1})$ for all sufficiently large integers $j$. Both results follow from a bound on the number of dyadic scales at which a real number admits many close rational approximations with denominators supported on a fixed set of primes. For $d\\ge5$ we also study the base-$g_1$ digits of $a g_2^{v_2}\\cdots g_d^{v_d}$, where $a$ is a positive integer and $0\\le v_i<H$. Given a finite word and $\\delta>0$, there is a $c>0$ such that, for all large $H$, the word occurs at least $cH$ times for at least a proportion $1-\\delta$ of the exponent vectors, uniformly in $a$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50253",
+        "pdf_url": "https://arxiv.org/pdf/2612.50253"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Invariant measures for circle semigroup actions, symbolic digits, and Kazhdan sets directly match group-action dynamics.",
+        "tldr": "Five independent integer multipliers give uniform near-zero nonconcentration, while six primes generate lacunary Kazhdan sequences.",
+        "problem": "Control invariant measures and digit patterns for multiplicative circle actions and construct sparse unitary noninvariance sets.",
+        "main_result": "For \\(d\\ge5\\) multiplicatively independent integers greater than one, \\(\\mu\\{x:0<\\|x\\|<r\\}\\to0\\) uniformly over circle probabilities invariant under all multipliers. If such a measure is ergodic and its natural extension is distal, it has finite support. Any six distinct primes generate a Hadamard-lacunary sequence with a uniform positive lower bound for averaged squared unitary displacements, so every tail is a Kazhdan set. For \\(\\lambda>1\\) sufficiently near one, terms can be selected one per \\([\\lambda^j,\\lambda^{j+1})\\) eventually. The abstract also gives uniform-in-the-initial-integer lower occurrence bounds for any finite digit word for most exponent vectors.",
+        "methods": [
+          "Dyadic-scale bounds for rational approximations with prime-supported denominators",
+          "Unitary displacement estimates"
+        ],
+        "context": "The nonconcentration statement excludes the point zero from its shrinking neighborhoods and uses five multipliers; the lacunary construction is stated for six primes.",
+        "keywords": [
+          "circle endomorphisms",
+          "invariant measures",
+          "Kazhdan sets",
+          "digit patterns"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50376",
+        "versioned_id": "2612.50376v1",
+        "title": "Long-time stability of nonlinear Klein-Gordon equations on compact manifolds with boundary",
+        "authors": [
+          "Mingjie Sun",
+          "Xiong Li",
+          "Yingdu Dong"
+        ],
+        "abstract": "We prove long-time stability for nonlinear Klein-Gordon equations with homogeneous Dirichlet boundary conditions on smooth compact Riemannian manifolds of dimension two or three. We consider smooth nonlinearities depending on both $x$ and $u$ and vanishing to order at least three at $u=0$. For almost every mass, every integer $h\\ge4$ and every $R\\ge1$, compatible initial data of size $\\varepsilon$ in $H^h\\times H^{h-1}$ and bounded in a sufficiently high Sobolev norm give rise to solutions that remain of size $O(\\varepsilon)$ in $H^h\\times H^{h-1}$ for $|t|\\le\\varepsilon^{-R}$. To overcome the loss of spectral regularity caused by the boundary, we establish an abstract stability theorem for Hamiltonian systems under a weak nonresonance condition. The proof combines a temporal normal form transformation with the construction of an auxiliary variable of high spectral regularity from time derivatives in a fixed spectral space. Ordinary Sobolev estimates are then recovered by elliptic regularity.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50376",
+        "pdf_url": "https://arxiv.org/pdf/2612.50376"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Weak nonresonance and temporal normal forms provide a Hamiltonian-dynamics connection to a PDE stability result.",
+        "tldr": "Small compatible Klein-Gordon data remain small for arbitrarily prescribed polynomial time scales on compact manifolds with boundary.",
+        "problem": "Prove long-time stability despite boundary-induced loss of spectral regularity.",
+        "main_result": "On smooth compact Riemannian manifolds of dimension two or three with homogeneous Dirichlet conditions, take smooth nonlinearities depending on position and value and vanishing at least cubically at zero. For almost every mass, every integer \\(h\\ge4\\), and every \\(R\\ge1\\), compatible data of size \\(\\varepsilon\\) in \\(H^h\\times H^{h-1}\\), bounded in a sufficiently high Sobolev norm, yield solutions of size \\(O(\\varepsilon)\\) there for \\(|t|\\le\\varepsilon^{-R}\\). An abstract Hamiltonian stability theorem uses weak nonresonance.",
+        "methods": [
+          "Temporal normal form",
+          "High-spectral-regularity auxiliary variable built from time derivatives",
+          "Elliptic regularity"
+        ],
+        "context": "The result is stability, with the stated almost-every-mass and high-regularity restrictions, rather than a global-in-time assertion.",
+        "keywords": [
+          "Hamiltonian PDEs",
+          "normal forms",
+          "weak nonresonance",
+          "long-time stability"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50426",
+        "versioned_id": "2612.50426v1",
+        "title": "Krasnosel'skii's Bifurcation Theorem for Several-Parameter Families",
+        "authors": [
+          "Robert Skiba",
+          "Nils Waterstraat"
+        ],
+        "abstract": "We prove a several-parameter version of Krasnosel'skii's bifurcation theorem for nonlinear equations on real Banach spaces whose linearisations along the trivial branch are compact perturbations of the identity; the nonlinearity itself need not be compact. The bifurcation invariant is obtained from Whitehead's unstable $J$-homomorphism, applied to the linearisation restricted to the spectral subspaces of the eigenvalues near $1$, and its non-vanishing yields a continuum of bifurcating solutions. While several-parameter bifurcation invariants have previously been computed mainly in their stable form or at isolated singular points, we compute the unstable invariant directly in terms of integer-valued homotopy invariants: in low dimensions it reduces to winding numbers and degrees. As an application, we detect bifurcation in coupled critical elliptic systems which can be invisible to classical bifurcation invariants.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.FA"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50426",
+        "pdf_url": "https://arxiv.org/pdf/2612.50426"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Homotopy invariants and continua of solutions provide a topological bifurcation connection.",
+        "tldr": "An unstable J-homomorphism invariant detects multiparameter bifurcation even when the nonlinearity is not compact.",
+        "problem": "Extend Krasnoselskii bifurcation to several parameters and compute an unstable invariant.",
+        "main_result": "For nonlinear equations on real Banach spaces with trivial-branch linearizations that are compact perturbations of the identity, nonvanishing of the invariant yields a continuum of bifurcating solutions. The invariant applies Whitehead's unstable J-homomorphism to near-one spectral subspaces and is computed through integer-valued homotopy invariants, including winding numbers and degrees in low dimensions. An application detects bifurcation in coupled critical elliptic systems that can evade classical invariants.",
+        "methods": [
+          "Whitehead unstable J-homomorphism",
+          "Spectral subspace reduction",
+          "Winding numbers and degrees"
+        ],
+        "context": "Compactness is imposed on the linear perturbation of identity, not on the nonlinear map itself.",
+        "keywords": [
+          "multiparameter bifurcation",
+          "homotopy invariants",
+          "Banach spaces"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50456",
+        "versioned_id": "2612.50456v1",
+        "title": "Codimension-two grazing bifurcations and complete degeneracy in multi-degree-of-freedom rigid impact pairs via unimodular center-of-mass--relative coordinates",
+        "authors": [
+          "Yumu Lu"
+        ],
+        "abstract": "This paper develops an analytical and computational framework for codimension-two grazing bifurcations, weak-degeneracy torus generation, and complete degeneracy in general $n$-degree-of-freedom forced linear systems with unilateral rigid impacts between two moving masses. Introducing unimodular center-of-mass--relative coordinates $W$ ($|\\det S_W|=1$, $\\det T_W=1$), we straighten the moving constraint $x_2-x_1=b$ into a fixed hyperplane $y=b$ while simultaneously diagonalizing the mass matrix $M_W$ and the impact Jacobian $Dg_W=\\mathrm{diag}(1,-r,1,\\dots,1)$, eliminating all off-diagonal restitution couplings. We prove that the codimension-two grazing indicator $\\xi_n=(1+r)a_+^* g(nT)$, where $g(t)$ is the relative-displacement impulse response, is invariant across absolute, semi-relative, and $W$ frames and satisfies $\\mathrm{PDM}=\\mathrm{ZDM}$ at leading order. A rank-one saltation decomposition yields closed-form single-impact $nT$-periodic orbits and an exact characteristic equation $P_n(\\lambda)+(1+r)\\kappa N_n(\\lambda)=0$ ($\\kappa=a_+/z$). Whenever $p\\ge 2$ relative modes participate, $\\xi_n=0$ is only weakly degenerate with $O(z^{-1/2})$ diverging multipliers and Neimark--Sacker torus cutoff, whereas continuous emergence of stable single-impact motion requires complete degeneracy $g(jnT)=0$ ($j=1,\\dots,2n$) of codimension $p+1$. Under mass symmetry breaking of amplitude $\\varepsilon$, critical boundaries scale as $\\kappa_c\\propto\\varepsilon^{-2}$, $z_c\\propto\\varepsilon^2$, and $\\Delta_c\\propto\\varepsilon^4$. Six verifications (V1--V6) and three benchmarks (symmetry-breaking pair, seismic pounding, and a 3-DOF gear chain) confirm machine-precision agreement and $14.43\\times$--$24.02\\times$ speedups over adaptive RK45 with events.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50456",
+        "pdf_url": "https://arxiv.org/pdf/2612.50456"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Applied vibro-impact bifurcations and computational mechanical benchmarks dominate, without a central entropy or dimension theorem.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50476",
+        "versioned_id": "2612.50476v1",
+        "title": "Quadratic tangency bifurcations and codimension-three double resonance in fixed-stop multi-degree-of-freedom vibro-impact systems",
+        "authors": [
+          "Yumu Lu"
+        ],
+        "abstract": "Forced linear multi-degree-of-freedom (MDOF) oscillators impacting a rigid fixed unilateral stop serve as foundational models for impact microactuators, vibration energy harvesters, and mechanical stops. Using the volume-preserving reflection transformation $S_W=\\mathrm{diag}(-1,1,\\dots,1)$ to recast $x_1\\ge -b$ as $y=-x_1\\le b$, we preserve exact diagonality of both the mass matrix $M_W$ and the impact Jacobian $Dg_W=\\mathrm{diag}(1,-r,1,\\dots,1)$. A rank-one saltation decomposition yields closed-form single-impact $nT$-periodic orbits, an exact characteristic equation $P_n(\\lambda)+(1+r)\\kappa N_n(\\lambda)=0$ ($\\kappa=a_+/z$), and the modal impulse response $g(t)=\\sum_{k=1}^n c_k e^{-\\eta_k t}\\sin(\\omega_{dk}t)/\\omega_{dk}$. Three analytical results follow: (i) for single-degree-of-freedom ($p=1$) oscillators, $N_n(\\lambda)\\equiv g(nT)\\lambda$ independently recovers closed-form quadratic tangency coefficients $Q_{\\mathrm{SN}},Q_{\\mathrm{PD}}$ and side-selection laws at $\\omega^*=2n\\omega_d/k$, matching local resonant-grazing theory to machine precision while quantifying even-$k$ reversal and $\\sim 10^4\\times$ curvature amplification; (ii) for $p\\ge 2$ coupled modes, $\\xi_n=(1+r)a_+^* g(nT)=0$ yields only weak degeneracy with $O(z^{-1/2})$ diverging multipliers and Neimark--Sacker torus cutoff; and (iii) for $p=2$, rational frequency locking creates codimension-three double resonance ($N_n\\equiv 0$) with first-order detuning laws $|g(2T)|\\propto|\\delta\\mu_k|$, $\\kappa_c\\propto|\\delta\\mu_k|^{-1}$, $z_c\\propto|\\delta\\mu_k|$, and $\\Delta_c/b_g\\propto|\\delta\\mu_k|^2$. Six verifications (V1--V6) and three benchmarks ($p=1,2,3$) confirm machine-precision accuracy and $15.79\\times$--$21.64\\times$ speedups over adaptive RK45 event integration.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50476",
+        "pdf_url": "https://arxiv.org/pdf/2612.50476"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract centers on grazing and resonance calculations for mechanical impact oscillators and numerical benchmarks.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50553",
+        "versioned_id": "2612.50553v1",
+        "title": "Bounded and periodic shadowing in linear dynamics",
+        "authors": [
+          "Manuel Saavedra",
+          "Helmuth Villavicencio"
+        ],
+        "abstract": "We prove that bounded shadowing, periodic shadowing and strict periodic shadowing are equivalent for invertible operators on complex Banach spaces. We also establish a common spectral characterization of these properties. More precisely, an invertible operator \\(T\\) has bounded shadowing if and only if \\(\\lambda I-T\\) is semi-regular for every \\(\\lambda\\) on the unit circle. We further show that every invertible hypercyclic operator with bounded shadowing satisfies the Frequent Hypercyclicity Criterion and characterize periodic shadowing for invertible bilateral weighted shifts on Banach sequence spaces. Finally, we prove that the interior of the class of invertible operators with bounded shadowing consists precisely of those having the shadowing property or uniform expansivity.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.FA"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50553",
+        "pdf_url": "https://arxiv.org/pdf/2612.50553"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Shadowing, periodic approximation, hypercyclicity, and expansivity directly match structural topological dynamics.",
+        "tldr": "For invertible complex Banach-space operators, bounded, periodic, and strict periodic shadowing are equivalent with a common spectral criterion.",
+        "problem": "Characterize bounded and periodic shadowing and the interior of their operator class.",
+        "main_result": "An invertible operator \\(T\\) has bounded shadowing exactly when \\(\\lambda I-T\\) is semi-regular for every \\(\\lambda\\) on the unit circle. This is equivalent to periodic and strict periodic shadowing. Every invertible hypercyclic operator with bounded shadowing satisfies the Frequent Hypercyclicity Criterion. The interior of the invertible bounded-shadowing class consists precisely of operators with shadowing or uniform expansivity. Periodic shadowing is also characterized for invertible bilateral weighted shifts; the explicit shift criterion is not supplied.",
+        "methods": [
+          "Semi-regularity on the unit circle",
+          "Spectral characterization"
+        ],
+        "context": "Invertibility and the complex Banach-space setting are part of the stated equivalence.",
+        "keywords": [
+          "shadowing",
+          "linear dynamics",
+          "hypercyclicity",
+          "uniform expansivity"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50724",
+        "versioned_id": "2612.50724v1",
+        "title": "Visual Gap Distributions on Veech Surfaces",
+        "authors": [
+          "Sirui Huang"
+        ],
+        "abstract": "We study normalized gaps between consecutive directions of visible holonomy vectors on Veech surfaces. For every star-shaped region, we establish the existence of the associated visual gap distribution. We call the distribution associated with the unit disk centered at the origin the canonical distribution. Our explicit integral formula expresses the visual gap distribution for any star-shaped region as a weighted average of rescaled canonical distributions. We also show that the support of the visual gap distribution is a half-line with a positive left endpoint. For each fixed Veech surface, the left endpoint of this support, which depends on the region, is maximal precisely for disks centered at the origin. In addition, we show that both the slope gap distribution associated with the triangle $\\{(x,y):0\\le y\\le x\\le1\\}$ and the visual gap distribution associated with the circular sector $\\{(x,y):0\\le y\\le x,\\ x^2+y^2\\le1\\}$ equal the canonical distribution. Finally, we prove that the visual gap distribution is invariant under the $\\mathrm{SL}(2,\\mathbb R)$-action on the Veech surface with the region fixed.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.PR"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50724",
+        "pdf_url": "https://arxiv.org/pdf/2612.50724"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Directional statistics on Veech surfaces and an invariant group action connect to geometric and homogeneous dynamics.",
+        "tldr": "Visual holonomy-direction gaps have distributions for every star-shaped region, expressible through a canonical disk distribution.",
+        "problem": "Relate gap statistics for different observation regions on a Veech surface.",
+        "main_result": "The visual gap distribution is a weighted average of rescaled canonical distributions and has half-line support with positive left endpoint. For a fixed surface, that endpoint is maximal exactly for origin-centered disks. The specified triangular slope-gap distribution and circular-sector visual-gap distribution both equal the canonical distribution. The visual distribution is invariant under the \\(\\mathrm{SL}(2,\\mathbb R)\\)-action on the surface while the region remains fixed.",
+        "methods": [
+          "Explicit integral formula",
+          "Weighted rescaling of canonical distributions"
+        ],
+        "context": "The abstract concerns visible holonomy vectors and retains the distinction between slope and visual gaps.",
+        "keywords": [
+          "Veech surfaces",
+          "gap distributions",
+          "holonomy vectors",
+          "group actions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50748",
+        "versioned_id": "2612.50748v1",
+        "title": "Expanding translates of horospheres and the decay of matrix coefficients",
+        "authors": [
+          "Samuel C. Edwards"
+        ],
+        "abstract": "Let $G$ be a connected semisimple Lie group with finite center and $\\Gamma$ a lattice in $G$. We give a short proof that expanding translates of pieces of horospheres in $\\Gamma\\backslash G$ equidistribute with the same rate as the matrix coefficients of the translating elements decay. The result is uniform over a closed Weyl chamber, and the orders of the Sobolev norms depend only on the dimensions of $G$ and of a maximal compact subgroup of $G$.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50748",
+        "pdf_url": "https://arxiv.org/pdf/2612.50748"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Quantitative equidistribution of homogeneous group actions is a substantial connection to ergodic theory.",
+        "tldr": "Expanding horosphere pieces equidistribute at the matrix-coefficient decay rate, uniformly over a closed Weyl chamber.",
+        "problem": "Relate equidistribution rates of expanding translates to representation-theoretic decay.",
+        "main_result": "For connected semisimple \\(G\\) with finite center and lattice \\(\\Gamma\\), expanding translates of pieces of horospheres in \\(\\Gamma\\backslash G\\) equidistribute with the same rate as decay of matrix coefficients of the translating elements. Uniformity holds over a closed Weyl chamber. Required Sobolev orders depend only on the dimensions of \\(G\\) and a maximal compact subgroup.",
+        "methods": [
+          "Decay of matrix coefficients",
+          "Sobolev norm estimates"
+        ],
+        "context": "The abstract does not supply a numerical decay exponent.",
+        "keywords": [
+          "homogeneous dynamics",
+          "horospheres",
+          "equidistribution",
+          "matrix coefficients"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50776",
+        "versioned_id": "2612.50776v1",
+        "title": "Morse indices of Tonelli extremals and their graph limits",
+        "authors": [
+          "Jinqiao Duan",
+          "Zhihao Zhao"
+        ],
+        "abstract": "We study the Morse indices of fixed-time extremals of an autonomous Tonelli Lagrangian. The extremals join prescribed equilibria and their energies decrease to the Ma\\~n\\'e critical value. Under bounds on the lengths and a condition on the critical rest points, we obtain a connecting orbit $w$ from the graph limit. We prove that the Morse index is lower semicontinuous in this limit. For hyperbolic equilibria we express the index difference in terms of the boundary momenta of Jacobi fields. Under a positivity condition at the two equilibria, the index difference plus the Dirichlet nullity is at most $\\dim\\ker J_w-1$, where $J_w$ is the Jacobi operator along $w$. In particular, if $\\ker J_w=\\mathbb{R}\\dot w$, the indices agree and the finite extremals are eventually nondegenerate along the selected subsequence. An example shows that the estimate is sharp even when all the curves have the same normalized arc-length parametrization.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50776",
+        "pdf_url": "https://arxiv.org/pdf/2612.50776"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Connecting orbits, hyperbolic equilibria, and Morse indices connect to variational Hamiltonian dynamics.",
+        "tldr": "Morse indices are lower semicontinuous for specified Tonelli extremals converging through graph limits to a connecting orbit.",
+        "problem": "Compare finite-time extremal indices with the index of a limiting equilibrium connection.",
+        "main_result": "Autonomous Tonelli extremals join prescribed equilibria and have energies decreasing to the Mane critical value. Under length bounds and a critical-rest-point condition, a connecting orbit \\(w\\) is obtained from the graph limit and its Morse index is lower semicontinuous. For hyperbolic equilibria, boundary momenta of Jacobi fields express the index difference. With a further endpoint positivity condition, the index difference plus Dirichlet nullity is at most \\(\\dim\\ker J_w-1\\). If \\(\\ker J_w=\\mathbb R\\dot w\\), indices agree and the selected finite extremals are eventually nondegenerate. The precise rest-point and positivity conditions: Not specified in the abstract.",
+        "methods": [
+          "Graph limits",
+          "Jacobi fields and boundary momenta"
+        ],
+        "context": "A sharpness example retains a common normalized arc-length parametrization.",
+        "keywords": [
+          "Tonelli Lagrangians",
+          "connecting orbits",
+          "Morse index",
+          "Jacobi operators"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50808",
+        "versioned_id": "2612.50808v1",
+        "title": "Sharkovsky ordering in the tangent map",
+        "authors": [
+          "Henrique M. Oliveira"
+        ],
+        "abstract": "We determine the period-forcing relation for the three-branch real return of $z\\mapsto i\\beta\\tan z$. It is the Sharkovsky order with period two removed, together with the implication from two to one. Every nonempty terminal subset of the restricted order occurs. The proof combines a continuous symmetry quotient with the orientation of its periodic returns. We also determine the two parameter intervals supporting two-cycles and the exact threshold for three-cycles.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50808",
+        "pdf_url": "https://arxiv.org/pdf/2612.50808"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Exact periodic-orbit forcing orders directly match one-dimensional topological dynamics.",
+        "tldr": "A three-branch real tangent return has the Sharkovsky order with period two removed, together with the implication from period two to period one.",
+        "problem": "Determine realizable period sets and forcing thresholds for the specified real return map.",
+        "main_result": "For the three-branch real return of \\(z\\mapsto i\\beta\\tan z\\), the forcing relation is the restricted Sharkovsky order plus the implication from two to one. Every nonempty terminal subset of the restricted order occurs. The abstract also determines two parameter intervals supporting two-cycles and the exact threshold for three-cycles; their explicit endpoints and threshold: Not specified in the abstract.",
+        "methods": [
+          "Continuous symmetry quotient",
+          "Orientation of periodic returns"
+        ],
+        "context": "The forcing statement is for the specified three-branch return, not for all tangent-map dynamics.",
+        "keywords": [
+          "Sharkovsky order",
+          "period forcing",
+          "tangent maps",
+          "period sets"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50816",
+        "versioned_id": "2612.50816v1",
+        "title": "Monotonicity of entropy in a quintic Newton family",
+        "authors": [
+          "Francisco Balibrea",
+          "Henrique M. Oliveira"
+        ],
+        "abstract": "We prove that the topological entropy of the real Newton maps associated with $x^5-cx+1$ is nondecreasing throughout the interval of positive real parameters for which the quintic polynomial has a unique real root. We provide a complete parameter argument for this previously announced result by orienting critical encounters and proving that the number of turning points of every iterate is nondecreasing. A reduced kneading determinant also yields two exact entropy values. We determine the logarithmic decay of entropy near zero and show that its continuous extension is not H\\\"older continuous.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50816",
+        "pdf_url": "https://arxiv.org/pdf/2612.50816"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Topological-entropy monotonicity and kneading theory directly match entropy and symbolic dynamics.",
+        "tldr": "Real Newton maps of a quintic family have nondecreasing entropy in the positive-parameter unique-root regime, with a non-Holder continuous extension near zero.",
+        "problem": "Prove monotonicity and quantify the small-parameter behavior of topological entropy.",
+        "main_result": "For Newton maps associated with \\(x^5-cx+1\\), topological entropy is nondecreasing throughout the positive-real-parameter interval where the polynomial has a unique real root. The number of turning points of every iterate is nondecreasing, using an orientation of critical encounters. A reduced kneading determinant gives two exact entropy values. Entropy decays logarithmically near zero and its continuous extension is not Holder continuous. The two exact values: Not specified in the abstract.",
+        "methods": [
+          "Orientation of critical encounters",
+          "Counting turning points of iterates",
+          "Reduced kneading determinant"
+        ],
+        "context": "The monotonicity is restricted to the unique-real-root parameter interval.",
+        "keywords": [
+          "topological entropy",
+          "Newton maps",
+          "kneading theory",
+          "monotonicity"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51039",
+        "versioned_id": "2612.51039v1",
+        "title": "Continuous-time dynamical systems corresponding to dioecious and multi-locus populations",
+        "authors": [
+          "Abduqahhor M. Diyorov"
+        ],
+        "abstract": "In this paper we study continuous-time dynamical systems corresponding to three nonlinear evolution operators of population genetics. These are the rational evolution operator of a dioecious population, the quadratic stochastic operator (QSO) of a two-locus system, and a six-parameter QSO on the 6-dimensional simplex. The last operator contains the operator of a three-locus system as a particular case. We pass from each operator $V$ to the continuous-time system $dx/dt = V(x) - x$. In this system the change of a state over one generation becomes its rate of change, so the continuous-time system has the same fixed points as the discrete one. For the rational operator with strictly positive parameters we show that every solution is defined for all time and stays in the square. We also find the types of the fixed points and, in two symmetric cases, give the limit of each trajectory. For the multi-locus systems we find the set of all fixed points (a continuum set) and show that each system splits into uncountably many linear systems. Using this, for any initial point we find the limit of its trajectory explicitly and show that the population goes to linkage equilibrium exponentially fast. Finally, we compare the results with the discrete-time case. The fixed points and the limit points are the same. However, the rate of convergence and the conditions on the parameters may be different, and for the rational operator the sets of initial points attracted to a given fixed point may also be different",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51039",
+        "pdf_url": "https://arxiv.org/pdf/2612.51039"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The stated focus is population-genetic ODEs, equilibria, and explicit convergence to linkage equilibrium, without a central profile theme.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51074",
+        "versioned_id": "2612.51074v1",
+        "title": "Dry or Wet? A Model Study of the Effect of a Water Film on a Skipping Stone",
+        "authors": [
+          "Dawid Hanrahan",
+          "Marcin Waryszak"
+        ],
+        "abstract": "We ask whether a stone that is wet when it leaves the hand skips on water better or worse than an identical dry one. No published study that we found addresses the question directly, so we combine a literature review, order-of-magnitude estimates and Monte Carlo simulations of a simplified model of the collision of a spinning disc with water. In the idealised description, spin thins a continuous film during the flight to at most about 18 micrometres, which is 0.2% of the mass of the stone; the collision is inertial; and a dry stone is wetted within its first few collisions. With a fixed attitude, a wet stone gains $0.010 \\pm 0.001$ skips out of 11 at equal launch speed and loses 0.009 at equal momentum. When the spin axis is allowed to precess, wetting often changes the number of skips in individual throws, but increases and decreases largely cancel. In the original runs, in all six configurations tested for equivalence, the 90% confidence interval for the mean difference between wet and dry stones lay within a margin of $\\pm 0.1$ skips. An independent implementation confirmed this in eleven comparisons of twelve, and a confirmatory run planned in advance confirmed it for the twelfth as well, where it found a small difference from zero ($-0.026 \\pm 0.010$). The sign of the difference depends on the variant of the model and on the convention of comparison. The model underestimates the number of skips and has not been validated quantitatively, so for a real stone the equivalence of the two surface states remains a hypothesis. Moisture is more likely to matter through the friction between the fingers and the stone.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "physics.flu-dyn"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51074",
+        "pdf_url": "https://arxiv.org/pdf/2612.51074"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "A simplified physical skipping-stone model and simulations dominate; no structural entropy, dimension, or invariant-measure result is stated.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51121",
+        "versioned_id": "2612.51121v1",
+        "title": "Dynamical Renormalization and MLC",
+        "authors": [
+          "Dzmitry Dudko",
+          "Jeremy Kahn",
+          "Mikhail Lyubich"
+        ],
+        "abstract": "In this Note we outline our 35 years long program on the MLC Conjecture to which we are now putting final touches. We view it as part of a general Dynamical Renormalization Theory in complex dimension one. Our results are obtained in the Near-Degenerate Regime, initiated 20 years ago, that provides uniform a priori bounds (precompactness of renormalizations) over all combinatorics in the Mandelbrot set. We recognize seven cases; each has its own history and deals with particular dynamical patterns. The first two cases (bounded primitive and puzzle) were settled in the 2000s [Kah06, KL09b]. The next two cases (bounded satellite and neutral) were settled around 2020 [DLy22, DLy26b] (with two supplements [DLy26a, DLL25] to the latter, one of which is developed jointly with Yusheng Luo). The molecule case (general satellite unified with neutral) away from the cauliflower is the subject of [DLy25]. Finally, the primitive near molecule case is the subject of virtual renormalization [DKL25] and [DKKLL], where the latter case (primitive near neutral) is currently being treated jointly with Alex Kapiamba and Willie Rush Lim. In \\S 5.3 we will indicate our strategy of how to deal with the final subtleties of this scenario. The general molecule case that incorporates a cauliflower neighborhood is obtained by combining the above ingredients (see \\S 5.3.4). Altogether, these renormalization schemes control all dynamically relevant scales of the Mandelbrot set in all locations. It implies Combinatorial Rigidity, which is equivalent to MLC (see \\S 6), and provides a foundation for a complete Renormalization Theory in complex dimension one.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51121",
+        "pdf_url": "https://arxiv.org/pdf/2612.51121"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Mandelbrot-set topology and renormalization control directly match complex dynamics and fractal topology.",
+        "tldr": "This note outlines a long-running renormalization program toward MLC, organizing seven regimes and explaining a route to combinatorial rigidity.",
+        "problem": "Describe how near-degenerate renormalization schemes control the relevant Mandelbrot-set scales.",
+        "main_result": "The abstract reports uniform a priori bounds, interpreted as precompactness of renormalizations over all combinatorics, and organizes the program into bounded primitive, puzzle, bounded satellite, neutral, molecule, and primitive-near-molecule regimes. Some cases are attributed to earlier works; the primitive-near-neutral case is described as currently being treated, with a strategy for final subtleties indicated. Combining ingredients is said to cover the general molecule case including a cauliflower neighborhood and to imply combinatorial rigidity, described as equivalent to MLC. This is an outline with ongoing components; the abstract alone does not supply a completed proof of every case.",
+        "methods": [
+          "Near-degenerate renormalization",
+          "Uniform a priori bounds",
+          "Virtual renormalization"
+        ],
+        "context": "The digest preserves the distinction between the outlined implication and components explicitly described as ongoing.",
+        "keywords": [
+          "MLC",
+          "renormalization",
+          "Mandelbrot set",
+          "combinatorial rigidity"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51194",
+        "versioned_id": "2612.51194v1",
+        "title": "(Don't) Mind the Gap II",
+        "authors": [
+          "Enya McCarthy",
+          "May Mei"
+        ],
+        "abstract": "We investigate behaviors of a specific family of gapped digit substitutions, such as the existence of fixed points and patches of consecutive digits. We also look at predicting the location of patches in the integers and the length of the longest patch of consecutive digits, which we will refer to as the \\emph{central patch}. Having established a sufficient condition to discuss arbitrarily long sequences of symbols, we present numerical results about word \\emph{complexity}.",
+        "announce_type": "new",
+        "categories": [
+          "math.DS",
+          "math.NT"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51194",
+        "pdf_url": "https://arxiv.org/pdf/2612.51194"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Digit substitutions and word complexity directly match symbolic dynamics.",
+        "tldr": "A family of gapped digit substitutions is studied through fixed points, consecutive-digit patches, and numerical word-complexity data.",
+        "problem": "Locate patches in the integers and determine the behavior of the longest central patch.",
+        "main_result": "The abstract investigates fixed points and consecutive-digit patches for a specific substitution family. It establishes a sufficient condition for discussing arbitrarily long symbol sequences and then presents numerical word-complexity results. The substitution rules, explicit sufficient condition, and a proved complexity-growth formula: Not specified in the abstract.",
+        "methods": [
+          "Gapped digit substitutions",
+          "Numerical word-complexity investigation"
+        ],
+        "context": "The complexity results are described as numerical and are not promoted to an exact asymptotic theorem.",
+        "keywords": [
+          "symbolic dynamics",
+          "digit substitutions",
+          "word complexity",
+          "fixed points"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49325",
+        "versioned_id": "2612.49325v1",
+        "title": "The linear BBM equation on the quarter-plane, revisited: A comprehensive rigorous analytical theory via the unified transform",
+        "authors": [
+          "Jerry L. Bona",
+          "Andreas Chatziafratis",
+          "Hongqiu Chen",
+          "Spyridon Kamvissis"
+        ],
+        "abstract": "We develop a rigorous technique for explicitly solving and analysing fully inhomogeneous initial-boundary-value problems (IBVPs) for the linearised Benjamin-Bona-Mahony equation on the spacetime quarter-plane, with arbitrary parameters, initial data, boundary data and forcing, subject to appropriate admissibility conditions. We treat Dirichlet, Neumann and Robin problems within a unified framework inspired by the unified transform method of Fokas. Explicit integral representations are first derived formally through contour deformation in the complex spectral plane and subsequently justified through a rigorous a posteriori analysis. Particular attention is devoted to the interpretation and convergence of the integrals and to the recovery, in the limit, of the prescribed initial and boundary conditions. Necessary and sufficient compatibility conditions at the spacetime corner are identified for the validity of the representations in the relevant solution classes. The resulting formulae provide a basis for a detailed investigation of boundary regularity, well-posedness and asymptotic behaviour as time or space tends to infinity. In particular, we establish eventual periodicity at fixed spatial positions under eventually time-periodic boundary forcing for Dirichlet and Neumann problems and for certain critical Robin cases determined by the problem parameters, under appropriate assumptions on the remaining data. Worked examples illuminate the extent to which the boundary data govern the long-time behaviour of the solutions, including their asymptotic recovery up to temporal translations. The analysis also reveals unexpected effects near the boundaries of the spacetime domain and at infinity. These results extend the rigorous applicability of the unified transform method to evolution equations involving mixed space-time derivatives.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math-ph",
+          "math.CV",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49325",
+        "pdf_url": "https://arxiv.org/pdf/2612.49325"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract develops linear PDE initial-boundary-value analysis and asymptotic forcing response without a central entropy or dimension component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49500",
+        "versioned_id": "2612.49500v1",
+        "title": "Translunar Mean-Motion Resonance Zones, Heteroclinic Transport, and Circumterrestrial Interlopers",
+        "authors": [
+          "Anjali Rawat",
+          "Bhanu Kumar",
+          "Aaron J. Rosengren",
+          "Shane D. Ross"
+        ],
+        "abstract": "The translunar realm - the region beyond the Moon yet within Earth's Hill sphere, a circumterrestrial analogue of the trans-Neptunian region - is dominated by a complex network of lunar and solar mean-motion resonances (MMRs). We study the $1{:}2$, $1{:}3$, and $1{:}4$ exterior lunar MMRs in the Earth-Moon planar circular restricted three-body problem (PCR3BP) via apogee Poincar\\'e maps in the synodic longitude of perigee-semi-major axis plane. Each $1{:}n$ resonance exhibits an embedded manifold structure comprising weak and strong unstable periodic orbits. We delineate their regions of influence - resonance zones - using the semi-major-axis extent of the bounding separatrices and assemble a global dynamical map in the semi-major axis-eccentricity plane, revealing zones whose semi-major-axis extents range from cislunar values to nearly Earth's Hill radius within this model, with substantial mutual overlap. Heteroclinic connections between translunar ($1{:}3$) and cislunar ($2{:}1$, $3{:}1$) resonances are identified through $L_1$-$L_2$ Lyapunov-orbit-tube dynamics, and operational times-of-flight are estimated via a point-to-set proximity measure. Catalog-anchored dynamical reconstructions of three circumterrestrial interlopers that undergo translunar-cislunar transitions (Explorer 33, Falcon 9 R/B 40391, and CZ-3B R/B 39459) and a wholly translunar comparator (CZ-3B R/B 43846) are overlaid onto PCR3BP Poincar\\'e maps, and spatial CR3BP propagations qualitatively reproduce the principal resonant and chaotic regions sampled by these trajectories and, in several cases, their resonance transitions. The resulting framework applies to artificial circumterrestrial interlopers and may also contribute to understanding the temporary capture and transport of natural small bodies.",
+        "announce_type": "cross",
+        "categories": [
+          "astro-ph.EP",
+          "math.DS",
+          "nlin.CD"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49500",
+        "pdf_url": "https://arxiv.org/pdf/2612.49500"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Separatrices, unstable manifolds, and heteroclinic transport provide a geometric-dynamics connection.",
+        "tldr": "Poincare maps of a restricted three-body model reveal overlapping translunar resonance zones and heteroclinic connections to cislunar regions.",
+        "problem": "Describe resonance-zone geometry and mechanisms for translunar-cislunar transport.",
+        "main_result": "The Earth-Moon planar circular restricted three-body model is studied at exterior lunar \\(1{:}2\\), \\(1{:}3\\), and \\(1{:}4\\) resonances through apogee Poincare maps. Weak and strong unstable periodic orbits and bounding separatrices define overlapping zones. Heteroclinic connections between translunar \\(1{:}3\\) and cislunar \\(2{:}1\\), \\(3{:}1\\) resonances are identified through Lyapunov-orbit tubes, with time-of-flight estimates from point-to-set proximity. Catalog-based reconstructions and spatial-model propagations give qualitative comparisons with selected artificial interlopers; proposed natural-body applications are not independently validated by the abstract.",
+        "methods": [
+          "Apogee Poincare maps",
+          "Separatrix and orbit-tube analysis",
+          "Point-to-set proximity",
+          "Numerical orbit propagation"
+        ],
+        "context": "Geometric structures and transport are model-dependent; the observational overlays are qualitative.",
+        "keywords": [
+          "heteroclinic transport",
+          "resonances",
+          "unstable manifolds",
+          "three-body dynamics"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.49542",
+        "versioned_id": "2612.49542v1",
+        "title": "Infinite WARM graphs II: Critical regime",
+        "authors": [
+          "Mark Holmes",
+          "Victor Kleptsyn"
+        ],
+        "abstract": "We examine the behaviour of a class of reinforcement models (called WARMs) which are among the models loosely described as ``interacting Polya urns''. Of particular interest is the graphical setting in which the edges represent different colours of balls. Independent Poisson processes are associated to the vertices of the graph, and when a Poisson firing occurs at a vertex $v$, one of the edges incident to $v$ is (selected and) reinforced. The strength of reinforcement is expressed via a parameter $\\alpha$, which in this paper is set to the ``critical'' value $\\alpha=1$ (corresponding to \\emph{linear reinforcement}). The main quantity of study in such models is the limiting linear growth rate of the number of times that each colour is selected (and in particular for which colours this is non-zero). For finite colour sets $E$ we prove in complete generality that the a.s. limit exists and is supported on the set of (non-linearly unstable) equilibria of a deterministic dynamical system. The limit can be deterministic or random (with explicit criteria for each), but the set of colours that vanish is deterministic. We provide a ``checkable'' criterion that enables us to explicitly determine the limits for many examples. We conjecture that (for Poisson clocks with equal rates) on $\\mathbb{Z}$ with nearest neighbour edges every edge is selected equally often in the limit. We prove a version of this result on $\\mathbb{Z}_+$. The proofs of the main results are based on martingale arguments and coupling.",
+        "announce_type": "cross",
+        "categories": [
+          "math.PR",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.49542",
+        "pdf_url": "https://arxiv.org/pdf/2612.49542"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Random reinforcement limits supported on dynamical equilibria give a probabilistic-dynamics connection.",
+        "tldr": "In finite-color linearly reinforced WARM models, growth-rate limits exist almost surely and are supported on nonlinearly unstable equilibria of a deterministic system.",
+        "problem": "Determine limiting color growth rates in the critical reinforcement regime.",
+        "main_result": "At \\(\\alpha=1\\), for finite color sets the limiting linear selection-growth rates exist almost surely and are supported on the specified equilibrium set. Criteria distinguish deterministic from random limits, while the set of vanishing colors is deterministic. A checkable criterion determines many examples. Equal limiting selection on nearest-neighbor \\(\\mathbb Z\\) with equal Poisson rates remains a conjecture; a version is proved on \\(\\mathbb Z_+\\). The explicit criteria: Not specified in the abstract.",
+        "methods": [
+          "Martingale arguments",
+          "Coupling"
+        ],
+        "context": "The general finite-color theorem is separate from the infinite-line conjecture.",
+        "keywords": [
+          "reinforcement models",
+          "random limits",
+          "deterministic dynamical systems",
+          "interacting urns"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50168",
+        "versioned_id": "2612.50168v1",
+        "title": "On the long-time asymptotics for the Toda lattice with low-regularity initial data",
+        "authors": [
+          "Zhuojie Lin",
+          "Zhenya Yan",
+          "Guoqiang Zhang"
+        ],
+        "abstract": "In this paper, we investigate the long-time asymptotical behaviors of the Toda lattice for low-regularity initial data in the weighted space $\\ell^{3,1}$ by using the $\\bar\\partial$-nonlinear steepest-descent method. In the similarity region, we derive the soliton-resolution asymptotics, with the local radiation contribution described by a parabolic-cylinder model. We also analyze the Transition zones near the critical rays, where a Painlev\\'e-II structure emerges in the leading asymptotics. These results extend the asymptotic analysis of the Toda lattice to the weaker initial-data regularity and incorporate the transition behavior into the long-time picture.",
+        "announce_type": "cross",
+        "categories": [
+          "nlin.SI",
+          "math-ph",
+          "math.AP",
+          "math.DS",
+          "math.MP",
+          "nlin.PS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50168",
+        "pdf_url": "https://arxiv.org/pdf/2612.50168"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "medium",
+        "relevance_note": "Integrable-lattice asymptotics and soliton resolution offer a Hamiltonian-dynamics connection.",
+        "tldr": "Low-regularity Toda data yield soliton-resolution asymptotics in a similarity region and Painleve-II transition behavior near critical rays.",
+        "problem": "Extend the Toda long-time asymptotic picture to weaker initial regularity and transition zones.",
+        "main_result": "For initial data in the weighted space \\(\\ell^{3,1}\\), the similarity-region asymptotics have soliton resolution and a local parabolic-cylinder radiation model. Near critical rays, a Painleve-II structure appears in the leading transition asymptotics. Explicit error rates and additional data assumptions: Not specified in the abstract.",
+        "methods": [
+          "\\(\\bar\\partial\\)-nonlinear steepest descent",
+          "Parabolic-cylinder local model",
+          "Painleve-II transition model"
+        ],
+        "context": "The conclusions distinguish the similarity region from critical-ray transition zones.",
+        "keywords": [
+          "Toda lattice",
+          "soliton resolution",
+          "integrable systems",
+          "long-time asymptotics"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50478",
+        "versioned_id": "2612.50478v1",
+        "title": "Complexity and Stability of a Bump Function Based Temperature dependent Plankton system",
+        "authors": [
+          "Dheeraj Kumar",
+          "Poulomi Basak",
+          "Abhishek Kumawat",
+          "Jai Prakash Tripathi",
+          "Satish Kumar Tiwari"
+        ],
+        "abstract": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling. Climate-driven temperature changes affect their growth, mortality, and interactions, highlighting the need for temperature-dependent mathematical models to understand plankton dynamics and ecosystem sustainability. In this study, we developed a three-compartment model coupling surface water temperature with phytoplankton and zooplankton populations. The model incorporates a smooth bump function for phytoplankton growth, an exponential function for temperature-induced zooplankton mortality, and a biological carbon pump cooling feedback linking plankton abundance to surface temperature. Mathematical analysis addresses positivity, boundedness, and permanence of solutions, along with the existence and stability of feasible equilibria. The system exhibits Hopf bifurcation with respect to the zooplankton ingestion half-saturation constant and transcritical bifurcation with respect to zooplankton assimilation efficiency. Numerical simulations illustrate temperature-dependent variations in phytoplankton growth and zooplankton mortality. Time series and phase portraits show that higher half-saturation constants induce stable coexistence. Two-parameter bifurcation diagrams reveal that strong grazing, anthropogenic warming, and higher thermal sensitivity of zooplankton mortality destabilize coexistence, whereas enhanced biothermal cooling promotes stability. Furthermore, thermal thresholds for the coexistence equilibrium and fold bifurcation conditions are investigated, offering insights into potential hysteresis under climate change. Overall, this study highlights the role of reciprocal thermal-plankton interactions in ecosystem stability, resilience, and regime shifts under global warming.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.PE",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50478",
+        "pdf_url": "https://arxiv.org/pdf/2612.50478"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Temperature-dependent plankton modeling and local bifurcations are central, without a substantive connection to the frozen entropy or dimension interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50507",
+        "versioned_id": "2612.50507v1",
+        "title": "A $C^\\infty$ closing lemma for geodesic flows on surfaces via equidistribution in every conformal class",
+        "authors": [
+          "Xinze Li",
+          "Yangyang Li"
+        ],
+        "abstract": "We prove that on every closed connected Riemannian surface, any prescribed unit tangent vector can be made periodic by an arbitrarily small $C^\\infty$ perturbation of the metric while preserving its unit length. In each conformal class, conformal perturbations suffice for a dense $G_\\delta$ set of oriented tangent rays common to all metrics in the class. Both results follow from an equidistribution theorem for closed geodesics. We obtain a single dense $G_\\delta$ set of metrics whose intersection with every conformal class is dense in that class. For each such metric, a sequence of oriented primitive closed geodesics, counted by arclength and with repetitions allowed, equidistributes in the unit tangent bundle with respect to Liouville probability.",
+        "announce_type": "cross",
+        "categories": [
+          "math.DG",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50507",
+        "pdf_url": "https://arxiv.org/pdf/2612.50507"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Geodesic-flow closing and Liouville equidistribution directly connect to smooth ergodic dynamics.",
+        "tldr": "Any unit tangent vector on a closed Riemannian surface can be made periodic by a small smooth metric perturbation, with a conformal generic-ray version.",
+        "problem": "Close geodesic trajectories while controlling the metric class and obtain equidistributed closed-geodesic sequences.",
+        "main_result": "On every closed connected Riemannian surface, any prescribed unit tangent vector becomes periodic under arbitrarily small \\(C^\\infty\\) metric perturbations preserving its unit length. Within each conformal class, conformal perturbations suffice for a dense residual set of oriented tangent rays common to all metrics in that class. A single residual metric set intersects every conformal class densely; for each of its metrics, oriented primitive closed geodesics counted by arclength, with repetitions allowed, have a sequence equidistributing in the unit tangent bundle for Liouville probability.",
+        "methods": [
+          "Equidistribution theorem for closed geodesics",
+          "Smooth metric perturbations",
+          "Conformal perturbations"
+        ],
+        "context": "The all-vectors assertion uses general metric perturbations; the conformal assertion restricts the rays to a common residual set.",
+        "keywords": [
+          "geodesic flows",
+          "closing lemma",
+          "equidistribution",
+          "Liouville measure"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50600",
+        "versioned_id": "2612.50600v1",
+        "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+        "authors": [
+          "Alexandru Cr\\u{a}ciun",
+          "Debarghya Ghoshdastidar",
+          "Harish Guruprasad Ramaswamy"
+        ],
+        "abstract": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant conservation laws exist, and whether the neuron laws account for all of them. For fully connected networks of any depth and width with biases and a non-affine real-analytic activation, a nonconstant law exists if and only if the activation is a shifted power or an exponential. In both cases every conservation law is, near a generic parameter, a function of the neuron laws. Without biases only monomials remain, and we count all laws for scalar output. The proof reduces the question to a single neuron. The gradient of a law acts on each hidden neuron through one number, and perturbing the neuron shows that this number vanishes unless the activation is a power or an exponential. The same idea classifies the laws of a recurrent layer, and it shows that deep convolutional networks have no laws for activations such as softplus, GELU, and $\\tanh$. We also describe how the laws behave when attention, convolutional, and fully connected blocks are composed, and we bound the drift of the neuron laws when they are not exact. All theorems and propositions of the main text are formalized in Lean 4.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.LG",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50600",
+        "pdf_url": "https://arxiv.org/pdf/2612.50600"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract classifies neural-network gradient-flow conservation laws and training architectures, outside the central research profile.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50623",
+        "versioned_id": "2612.50623v1",
+        "title": "Designing Bursting Types on the Nyquist Plot",
+        "authors": [
+          "Arthur Fyon",
+          "Julien Brandoit",
+          "Pierre Sacr\\'e",
+          "Guillaume Drion",
+          "Christian Fernandez Lorden",
+          "Gustave Bainier"
+        ],
+        "abstract": "A static nonlinearity in positive feedback around a linear frequency selector forms a spiking primitive, and one slow negative loop makes it a bursting primitive. We ask which types of bursting it produces, for any rational selector. Bursting requires that rest and spiking coexist in the spiking primitive, and we show that this coexistence is read where the Nyquist plot of the selector crosses the positive real axis. A zero DC gain, as in the high-pass primitive, excludes folds of equilibria, hence square-wave bursting. The largest crossing and its frequency decide how rest is lost. At a finite frequency, a criticality index computed from the selector decides whether the Hopf bifurcation is subcritical. When this crossing is only reached as the frequency goes to infinity, the spiking primitive behaves as a relay with hysteresis, and coexistence requires an impulse response that changes sign. These results give design rules, illustrated by three bursting primitives of minimal order two.",
+        "announce_type": "cross",
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50623",
+        "pdf_url": "https://arxiv.org/pdf/2612.50623"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The contribution is feedback design for spiking and bursting primitives through frequency-response criteria, without a central profile theorem.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50700",
+        "versioned_id": "2612.50700v1",
+        "title": "Critical Convergence and Transition Laws for Tyler and Sinkhorn Iterations",
+        "authors": [
+          "Mark H. Holmes"
+        ],
+        "abstract": "Balancing iterations can converge very slowly when their limiting weights become singular. For Tyler's iteration at a unique critical subspace we determine the leading scatter error and a common, explicit logarithmic coefficient for the scatter, leverages and fitting operator. The leverage deficit is asymptotic to $d(m-d)/(mk)$, where $d$ is the critical dimension and $m$ the ambient dimension. A transverse perturbation of size $\\sigma$ restores geometric convergence. We establish a transition law uniform in the iteration index: the profile on the scale $k\\sigma$ is displaced in time by the critical logarithmic coefficient. For two connected Sinkhorn blocks with arbitrary positive marginals of matching block masses, the same analysis gives the exact leading and logarithmic marginal-error coefficients and the crossover when entries of size $\\sigma^2$ open a zero block. In scale-invariant least squares, the perturbed limiting fit can jump by order one even as the scatter converges continuously. Early stopping and deficit extrapolation quantify how to recover the unperturbed fit.",
+        "announce_type": "cross",
+        "categories": [
+          "math.ST",
+          "math.DS",
+          "math.OC",
+          "stat.TH"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50700",
+        "pdf_url": "https://arxiv.org/pdf/2612.50700"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The main subject is convergence and perturbation asymptotics of statistical balancing algorithms, rather than entropy or geometric dynamical invariants.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.50911",
+        "versioned_id": "2612.50911v1",
+        "title": "Error bounds for kernel interpolation in delay coordinates",
+        "authors": [
+          "Manuel Schaller",
+          "Seth Taylor"
+        ],
+        "abstract": "Delay-coordinate methods enable the prediction of a measurement of a dynamical system from a sequence of past measurements without requiring access to its internal state. Their theoretical foundation lies in embedding theorems that establish an equivalent representation of the dynamics in delay coordinates. In this work, we derive error bounds for kernel-based approximation of these dynamics constructed solely from measurement data. Our analysis leverages the fact that the delay vectors lie on a lower-dimensional submanifold in the embedding space and that kernel interpolation of the delay-embedded system is equivalent to kernel interpolation on the state domain using a pullback kernel. We show that the native space of the pullback kernel is a Sobolev space on the state domain, whose order is the Sobolev order of the kernel reduced by half the codimension of this submanifold. Combined with existing sampling inequalities, this yields uniform bounds for the one-step error in terms of the fill distance of the states and of the delay vectors. By formulating the approximation problem on the embedded state domain, we obtain bounds in which the fill distance scales with the intrinsic dimension of the state space, independently of the number of delays. We further derive multi-step error bounds as well as bounds for the reconstruction of the state. We illustrate these findings with numerical experiments for the chaotic H\\'enon map, the Duffing oscillator, and the Lorenz 63 system.",
+        "announce_type": "cross",
+        "categories": [
+          "math.NA",
+          "cs.NA",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.50911",
+        "pdf_url": "https://arxiv.org/pdf/2612.50911"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "medium",
+        "relevance_note": "Delay embeddings and intrinsic-dimension-dependent approximation connect directly to embedding and dimension interests.",
+        "tldr": "Kernel interpolation in delay coordinates has error bounds governed by intrinsic state dimension rather than the number of delays.",
+        "problem": "Quantify prediction and state-reconstruction errors when dynamics are approximated only from measurement-delay data.",
+        "main_result": "Using the lower-dimensional delay submanifold and equivalence with a pullback kernel on the state domain, the abstract identifies the pullback native space as a Sobolev space whose order drops by half the embedding codimension. Sampling inequalities give uniform one-step bounds in terms of state and delay fill distances. On the embedded state domain, fill-distance scaling depends on intrinsic dimension independently of delay count. Multi-step and state-reconstruction bounds are also derived. Precise smoothness and sampling hypotheses: Not specified in the abstract.",
+        "methods": [
+          "Delay-coordinate embeddings",
+          "Pullback kernels",
+          "Sobolev native spaces",
+          "Sampling inequalities"
+        ],
+        "context": "Examples use Henon, Duffing, and Lorenz systems; they illustrate the bounds rather than replace their hypotheses.",
+        "keywords": [
+          "delay embeddings",
+          "intrinsic dimension",
+          "kernel interpolation",
+          "prediction error"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51006",
+        "versioned_id": "2612.51006v1",
+        "title": "Chain recurrence for weighted composition operators",
+        "authors": [
+          "Jo\\~ao V. A. Pinto"
+        ],
+        "abstract": "In this paper, we characterize the dynamical property of chain recurrence for weighted composition operators acting on spaces of the form $C_0(\\Omega)$, $C_b(\\Omega)$, and $L^p(\\mu)$ for $p\\in[1,\\infty)$. As corollaries, we obtain characterizations in the setting of weighted translation operators on the spaces $C_0(\\mathbb{R})$, $C_b(\\mathbb{R})$, and $L^p(\\mathbb{R})$ for $p\\in[1,\\infty)$.",
+        "announce_type": "cross",
+        "categories": [
+          "math.FA",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51006",
+        "pdf_url": "https://arxiv.org/pdf/2612.51006"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Chain recurrence is a central topological-dynamics property.",
+        "tldr": "Chain recurrence is characterized for weighted composition operators on several continuous-function and integrable-function spaces.",
+        "problem": "Determine chain recurrence and weighted-translation consequences in linear dynamics.",
+        "main_result": "The characterizations cover weighted composition operators on \\(C_0(\\Omega)\\), \\(C_b(\\Omega)\\), and \\(L^p(\\mu)\\) for \\(1\\le p<\\infty\\). Corollaries characterize weighted translations on \\(C_0(\\mathbb R)\\), \\(C_b(\\mathbb R)\\), and \\(L^p(\\mathbb R)\\) in the same range. The explicit criteria and assumptions on weights and symbols: Not specified in the abstract.",
+        "methods": [
+          "Not specified in the abstract."
+        ],
+        "context": "The abstract supplies the operator classes and spaces but not the formulas for their characterizations.",
+        "keywords": [
+          "chain recurrence",
+          "weighted composition operators",
+          "linear dynamics",
+          "weighted translations"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51051",
+        "versioned_id": "2612.51051v1",
+        "title": "Emergence of wave dynamics from Anosov geodesic flows",
+        "authors": [
+          "Fr\\'ed\\'eric Faure"
+        ],
+        "abstract": "On a closed connected Riemannian manifold $\\mathcal{N}$ with Anosov geodesic flow, assuming that the first Pollicott--Ruelle band is isolated, we construct a first-order wave generator $A$ on $L^{2}(\\mathcal{N})$ that realizes this band at sufficiently large positive frequencies. This operator is uniquely determined, modulo finite-rank operators with smooth kernels, by the long-time behavior of the geodesic flow. We show that \\[ A=i\\sqrt{\\Delta_{\\mathcal{N}}}-\\frac{1}{2}\\operatorname{Op}(k)+R, \\] where $\\Delta_{\\mathcal{N}}=d^{\\dagger}d$ is the Hodge Laplacian on functions, $k$ is the unstable expansion rate measured on the base manifold, and $R$ is an operator of negative order in the Sobolev scale. The resulting damped wave group $e^{tA}$ describes the long-time fluctuations of spherical means and correlation functions of the geodesic flow beyond statistical equilibrium, up to finitely many resonant modes and an exponentially smaller remainder. We also obtain a Gutzwiller trace formula for the wave group $e^{tA}$, with an exponentially decaying remainder in time.",
+        "announce_type": "cross",
+        "categories": [
+          "math.AP",
+          "math-ph",
+          "math.DS",
+          "math.MP"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51051",
+        "pdf_url": "https://arxiv.org/pdf/2612.51051"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Anosov flows, correlations, and resonance bands directly connect to hyperbolic ergodic theory.",
+        "tldr": "An isolated first Pollicott-Ruelle band of an Anosov geodesic flow is realized by a high-frequency damped-wave generator.",
+        "problem": "Extract wave dynamics and long-time fluctuation descriptions from a geodesic flow.",
+        "main_result": "On a closed connected Riemannian manifold with Anosov geodesic flow and an isolated first Pollicott-Ruelle band, a first-order operator \\(A\\) on \\(L^2\\) realizes that band at sufficiently large positive frequencies. It is determined by long-time flow behavior modulo finite-rank smoothing operators, with \\(A=i\\sqrt{\\Delta_{\\mathcal N}}-\\tfrac12\\operatorname{Op}(k)+R\\), where \\(k\\) is the base-measured unstable expansion rate and \\(R\\) has negative Sobolev order. The wave group describes spherical-mean and correlation fluctuations beyond equilibrium up to finite resonant modes and an exponentially smaller remainder. A Gutzwiller trace formula has an exponentially decaying time remainder.",
+        "methods": [
+          "Pollicott-Ruelle resonance bands",
+          "Pseudodifferential wave generator",
+          "Gutzwiller trace formula"
+        ],
+        "context": "Band isolation and the sufficiently high positive-frequency restriction are retained.",
+        "keywords": [
+          "Anosov geodesic flows",
+          "Pollicott-Ruelle resonances",
+          "correlations",
+          "wave dynamics"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51110",
+        "versioned_id": "2612.51110v1",
+        "title": "Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points",
+        "authors": [
+          "Zhiwen Xiao",
+          "Gexue Ren"
+        ],
+        "abstract": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraft, state transformations vary along the trajectory, so valid linearizations can report divergent frozen spectra or miss self-excited instabilities. This paper develops a post-linearization theory and procedure realizing exported linearizations in user-specified physical variables without modifying solver code. Compatibility conditions pair frozen-readout exports with cross-time fixed-chart factors and moving-readout LTV exports with direct differentiation. A row-normalized, column-equilibrated residual $\\rho_{P,\\infty}$ tests reduced-subspace closure invariantly under diagonal unit scaling. Complex resolvent identities, Bauer-Fike bounds, and generalized multi-blade coordinate (MBC) relations quantify approximate closure and harmonic cancellation, with 23 declarations (17 theorems/corollaries, 6 lemmas) machine-checked in Lean 4/Mathlib4. Five implementations (INSIDES, MSC Adams 2020, MuJoCo 4.2.0, Exudyn 1.14.6, symbolic Kane/Lagrange) validate the method on a rolling disk, spinning rotors ($\\max|\\mu|=2.311$), the IFToMM bicycle in straight motion (0-10 m/s, error $\\le 3.97\\times 10^{-8}$ s$^{-1}$ vs. 22.2 s$^{-1}$ frozen drift) and steady turning ($\\kappa\\in[0,0.357]$ m$^{-1}$, $p=4\\to 5$ re-closure $\\rho_{P,\\infty}\\le 1.50\\times 10^{-5}$), segmented flexible blades ($O(k_{\\mathrm{bend}}^{-1})$ decay), and a 118-state (265-coordinate, nine-element 3D Timoshenko-beam) four-loop swashplate rotorcraft, capturing $+1.83$ to $+4.30$ s$^{-1}$ ground resonance across $\\Omega\\in[28,54]$ rad/s (confirmed at $\\Omega=28$ rad/s by nonlinear DAE integration and 8-slice piecewise-constant Floquet analysis) missed by raw frozen spectra.",
+        "announce_type": "cross",
+        "categories": [
+          "cs.RO",
+          "cs.SY",
+          "eess.SY",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51110",
+        "pdf_url": "https://arxiv.org/pdf/2612.51110"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract focuses on engineering state realization and stability diagnostics for constrained multibody solvers.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.51191",
+        "versioned_id": "2612.51191v1",
+        "title": "Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport",
+        "authors": [
+          "Alexis Farman",
+          "Adriana T. Dawes",
+          "Benjamin J. Walker"
+        ],
+        "abstract": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This second part of a two-part study considers the with-the-flux hypothesis, where each membrane recruits PIN proportionally to the outgoing auxin flux. Transport then reinforces itself into polarised channels, in which every cell places PIN on the membrane facing the direction of transport and almost none on the opposite membrane. Here, in Part 2, we combine direct lattice analysis with a systematic discrete-to-continuum reduction, complementing our analysis of the up-the-gradient hypothesis in Part 1. With-the-flux feedback creates an auxin threshold that separates weak, diffusive transport below it from self-sustained directed transport above it. Once polarity develops, transport can remain steady, form circulating pulses, or repeatedly reverse, depending on the conditions imposed at the boundaries of the domain. Our multiple-scales analysis identifies which parts of this behaviour admit a continuum description, which require independent PIN dynamics, and which retain essential cell-scale structure.",
+        "announce_type": "cross",
+        "categories": [
+          "q-bio.TO",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.51191",
+        "pdf_url": "https://arxiv.org/pdf/2612.51191"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Plant hormone transport modeling and discrete-to-continuum reductions dominate, without a central entropy or dimension theorem.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "1611.10293",
+        "versioned_id": "1611.10293v5",
+        "title": "Iterated Minimax Convergence for Contact Hamilton--Jacobi Equations",
+        "authors": [
+          "Juliho David Castillo Colmenares"
+        ],
+        "abstract": "We study the contact Hamilton--Jacobi Cauchy problem $u_t + H(t, x, D_x u, u) = 0$, $u(0, \\cdot) = v$, for a bounded $C^3$ Hamiltonian with uniform compact support in the momentum and value variables and bounded Lipschitz initial data, without convexity in momentum or spatial decay. Such value-dependent equations remain within classical monotone half-relaxed-limit theory; we supply a purely geometric family of short-time approximations to which that theory applies. A short contact flow carries the initial $1$-jet to a Legendrian wavefront represented by a generating family quadratic at infinity, and a critical value is selected by the nonzero generator of the relative homology determined by the negative space of its quadratic part, excluding topologically trivial cycles escaping along negative directions. For smooth data we prove invariance under strictification, fibre-preserving changes of variables, and stabilization. The operator extends to bounded Lipschitz data by uniform smooth approximation, independently of the approximation via the feedback estimate $\\|R_H^{s,t}v - R_H^{s,t}w\\|_\\infty \\leq e^{\\|H_z\\|_\\infty(t-s)}\\|v - w\\|_\\infty$. Gronwall estimates for the contact characteristics give spatial compactness, the endpoint Hamilton--Jacobi identity gives temporal equicontinuity, and short-time classical consistency identifies every half-relaxed limit with the unique viscosity solution. Consequently, iterates of the minimax operator along partitions whose mesh tends to zero converge locally uniformly to the viscosity solution. The limit is obtained only as the locally uniform limit of repeated short-time selections, not as the homological selector of a single limiting generating family or global front, giving a finite-horizon, fibre-compact contact analogue of limiting-minimax convergence.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.AP",
+          "math.DS",
+          "math.SG"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/1611.10293",
+        "pdf_url": "https://arxiv.org/pdf/1611.10293"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Contact flows, Legendrian geometry, and homological selection give a geometric-dynamics connection.",
+        "tldr": "Repeated short-time homological minimax selections converge to the viscosity solution for a specified nonconvex contact Hamilton-Jacobi problem.",
+        "problem": "Construct geometric approximations for value-dependent Hamilton-Jacobi equations without momentum convexity or spatial decay.",
+        "main_result": "Assume a bounded \\(C^3\\) Hamiltonian with uniform compact support in momentum and value, and bounded Lipschitz initial data. Short contact flows transport jets to Legendrian wavefronts represented by generating families quadratic at infinity. A nonzero relative-homology generator selects a critical value, excluding trivial escaping cycles. The construction extends to Lipschitz data via uniform smooth approximation and a feedback bound. Iterates along partitions with vanishing mesh converge locally uniformly to the unique viscosity solution. The limit is a repeated-selection limit, not the selector of one limiting generating family or global front.",
+        "methods": [
+          "Contact characteristics",
+          "Generating families quadratic at infinity",
+          "Relative-homology minimax selection",
+          "Half-relaxed limits and Gronwall estimates"
+        ],
+        "context": "The theorem retains finite-horizon and fiber-compact restrictions and does not assume convexity in momentum.",
+        "keywords": [
+          "contact Hamilton-Jacobi equations",
+          "minimax selection",
+          "Legendrian wavefronts",
+          "viscosity solutions"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2512.11413",
+        "versioned_id": "2512.11413v2",
+        "title": "Stability and bifurcations of a minimal model for the effect of PrEP-related risk compensation in epidemics of sexually transmitted infections",
+        "authors": [
+          "Piklu Mallick",
+          "Laura M\\\"uller",
+          "Antonio B. Mar\\'in-Carballo",
+          "Philipp D\\\"onges",
+          "Seba Contreras"
+        ],
+        "abstract": "HIV pre-exposure prophylaxis (PrEP) greatly reduces HIV infection risk when taken as prescribed, offering near-complete protection even without condoms. However, this protection may prompt increased risk behaviors (through risk compensation), facilitating the spread of other sexually transmitted infections (STIs). We analyze a minimal model describing how PrEP-related risk compensation affects STI epidemics among high-infection-risk men who have sex with men, focusing on two primary parameters: PrEP uptake ($P$) and risk awareness ($H$). These factors shape STI transmission through feedback mechanisms involving risk compensation and testing. We derive the system's basic reproduction number, $\\mathcal{R}_0$, and identify a transcritical bifurcation at $\\mathcal{R}_0 = 1$, where the disease-free equilibrium becomes unstable, and an asymptotically stable endemic equilibrium appears. We determine critical behavioral and policy thresholds separating these regimes and analyze typical parameter values. Notably, saturation of behavioral response produces a \"back-bending\" $\\mathcal{R}_0=1$ curve in the $(P, H)$ plane, where increasing risk awareness may paradoxically hinder containment. We analytically characterize the conditions under which this effect occurs. More broadly, our model provides a general framework for studying nonlinear feedbacks among behavioral adaptation, interventions, and disease dynamics, revealing how feedbacks can drive complex epidemic responses.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "q-bio.PE",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2512.11413",
+        "pdf_url": "https://arxiv.org/pdf/2512.11413"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Epidemic and behavioral-feedback bifurcation modeling is the stated focus, without a central entropy, dimension, or structural ergodic result.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2601.22066",
+        "versioned_id": "2601.22066v2",
+        "title": "Canonical chain complexes for Morse-Smale vector fields",
+        "authors": [
+          "Clemens Bannwart",
+          "Claudia Landi"
+        ],
+        "abstract": "In 1960, Smale defined a filtration of a closed manifold by the unstable manifolds of fixed points and closed orbits of a Morse-Smale vector field and derived Morse inequalities. We show that these inequalities can be derived from a canonical chain complex, despite the presence of closed orbits. This improves the state of the art, which only offers non-canonical chain complexes. Technically, we start with the unstable manifold filtration of a Morse-Smale vector field introduced by Smale. Applying \\v{C}ech homology then yields an exact couple. Finally, we employ a novel method to turn any essentially finite exact couple into a chain complex. Each step is realized as a functor. In particular, we define a category of Morse-Smale vector fields with topological equivalences as isomorphisms. The obtained chain complex is interpretable in terms of critical elements, generalizing the Morse chain complex of a gradient-like vector field.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.AT",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2601.22066",
+        "pdf_url": "https://arxiv.org/pdf/2601.22066"
+      },
+      "analysis": {
+        "priority": "RELATED / POSSIBLY INTERESTING",
+        "confidence": "high",
+        "relevance_note": "Canonical invariants of Morse-Smale flows and topological equivalence provide a smooth topological-dynamics connection.",
+        "tldr": "A canonical functorial chain complex recovers Morse inequalities for Morse-Smale vector fields even in the presence of closed orbits.",
+        "problem": "Replace noncanonical chain complexes for Morse-Smale flows by a canonical construction.",
+        "main_result": "Starting from Smale's unstable-manifold filtration on a closed manifold, Cech homology yields an exact couple. A method turns any essentially finite exact couple into a chain complex, with each step functorial. The category of Morse-Smale vector fields has topological equivalences as isomorphisms. The resulting complex is interpretable through critical elements and generalizes the gradient-like Morse complex while admitting closed orbits.",
+        "methods": [
+          "Unstable-manifold filtration",
+          "Cech homology",
+          "Exact couples",
+          "Functorial chain-complex construction"
+        ],
+        "context": "The canonical construction, rather than a new numerical orbit-growth bound, is central.",
+        "keywords": [
+          "Morse-Smale flows",
+          "canonical chain complexes",
+          "topological equivalence",
+          "closed orbits"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2603.04802",
+        "versioned_id": "2603.04802v2",
+        "title": "The Archimedean height pairing for differential forms on degeneration of Riemann surfaces",
+        "authors": [
+          "Junyu Cao"
+        ],
+        "abstract": "We define the Archimedean height pairing for fiberwise cohomologically trivial differential forms on a one-parameter degeneration of Riemann surfaces, and we study its asymptotic behavior. The proof relies on recent work by Dai--Yoshikawa on the asymptotics of small eigenvalues. As an application, we relate this pairing to the current-valued pairing of Filip--Tosatti, extending their construction to broader geometric settings.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.DG",
+          "math.AG",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2603.04802",
+        "pdf_url": "https://arxiv.org/pdf/2603.04802"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "The abstract concerns height pairings and degeneration of Riemann surfaces without an explicit dynamical entropy, dimension, or group-action component.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.21310",
+        "versioned_id": "2612.21310v2",
+        "title": "On the stability and robust stability of subanalytic subgradient systems",
+        "authors": [
+          "Hoang Phi Dung",
+          "Hong Duc Nguyen"
+        ],
+        "abstract": "We study the local stability of subgradient flows generated by finite-valued, locally semiconvex subanalytic functions on $\\mathbb{R}^n$. We characterize Lyapunov stability and asymptotic stability of an equilibrium by local minimality and strict local minimality, respectively. Our main result determines the exact robustness radius for perturbations that are measurable in time, locally Lipschitz in the state uniformly in time, and bounded in norm by a multiple of the distance to the equilibrium. The uniform Lyapunov, local asymptotic, and local exponential stability radii coincide with the positive part of the lower quadratic growth modulus. In particular, the radius is unchanged when constant matrix perturbations are replaced by arbitrary measurable time-dependent linear perturbations or nonlinear perturbations in the stated class. We derive exact slope moduli, identify the corresponding strong metric subregularity modulus, and obtain uniform exponential and finite-length estimates below the robustness threshold. A tangency characterization connects the radius with the local geometry of the objective function. Examples illustrate the behavior at the threshold and applicability to nonsmooth, nonconvex systems.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.OC",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.21310",
+        "pdf_url": "https://arxiv.org/pdf/2612.21310"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Subanalytic optimization-flow stability and robustness radii dominate, without a central connection to the frozen entropy and dimension interests.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.43275",
+        "versioned_id": "2612.43275v2",
+        "title": "Conformal Dimension and One-Step Energies of Inverse Branches for Expanding Thurston Maps",
+        "authors": [
+          "Bian Yao Kai",
+          "Shen Yang Tan"
+        ],
+        "abstract": "We prove the Bonk--Geyer--Pilgrim conjecture for expanding Thurston maps with hyperbolic orbifold and no periodic critical points. We reduce the test over all stable multicurves to the canonical obstruction. If it is empty, the Ahlfors regular conformal dimension $Q$ of the visual sphere is two. If it is nonempty, let $r_p$ be the spectral radius of its weighted transition matrix. Then $Q$ is the unique solution of $r_p=1$ in $[2,\\infty)$. For $p$ in a neighborhood of $[2,Q]$, combinatorial modulus has exponential growth rate $r_p$. Both inverse branch energies of the $n$th iterate have infimum $r_p^n$, and neither infimum is attained. We also construct two degree-four maps with identical energies for all $1\\le p<\\infty$ and all iterates. Only one admits a minimizer.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "math.AP",
+          "math.DS"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.43275",
+        "pdf_url": "https://arxiv.org/pdf/2612.43275"
+      },
+      "analysis": {
+        "priority": "HIGH PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Ahlfors regular conformal dimension and expanding maps directly match dimension theory in dynamics.",
+        "tldr": "For the specified expanding Thurston maps, the canonical obstruction determines conformal dimension through a transition-matrix spectral-radius equation.",
+        "problem": "Relate conformal dimension, combinatorial modulus, and inverse-branch energy infima.",
+        "main_result": "Assume an expanding Thurston map with hyperbolic orbifold and no periodic critical points. The all-stable-multicurve test reduces to the canonical obstruction. If empty, the visual sphere has Ahlfors regular conformal dimension \\(Q=2\\); otherwise \\(Q\\) is the unique \\(p\\in[2,\\infty)\\) solving \\(r_p=1\\). For \\(p\\) near \\([2,Q]\\), combinatorial modulus has exponential growth rate \\(r_p\\), and both inverse-branch energies of the \\(n\\)th iterate have unattained infima \\(r_p^n\\). Two degree-four maps have identical energies for every \\(1\\le p<\\infty\\) and all iterates, although only one admits a minimizer. The abstract does not explain how this final minimizer comparison relates to the preceding unattained infima.",
+        "methods": [
+          "Canonical obstruction",
+          "Weighted transition matrices",
+          "Combinatorial modulus",
+          "Inverse-branch energies"
+        ],
+        "context": "The abstract states the Bonk-Geyer-Pilgrim conjecture under the given restrictions; its energy equalities do not erase minimizer distinctions.",
+        "keywords": [
+          "conformal dimension",
+          "expanding Thurston maps",
+          "Ahlfors regularity",
+          "combinatorial modulus"
+        ]
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.43486",
+        "versioned_id": "2612.43486v2",
+        "title": "Sharp Order Thresholds for Robust Strictly Positive Real Synthesis of Interval Polynomials",
+        "authors": [
+          "Tiancheng Xu",
+          "Guowei Dou",
+          "Xiang Ji",
+          "ZhengTai Xiong",
+          "Long Wang",
+          "Wensheng Yu"
+        ],
+        "abstract": "For interval families of real polynomials whose coefficients vary independently in closed intervals, we determine exactly the orders at which Hurwitz stability guarantees a common strictly positive real (SPR) numerator of the same degree. With a fixed leading coefficient, for every order $n \\le 9$, robust Hurwitz stability guarantees a single real numerator of degree $n$ such that every associated transfer function is strictly positive real at all real frequencies; for every $n \\ge 10$ there is a counterexample. When the leading coefficient also varies independently in a positive interval, the threshold drops to eight: a common numerator always exists for $n \\le 8$, and counterexamples exist for every $n \\ge 9$. Both thresholds are sharp, and the monic case extends the known interval-family synthesis result to order nine. The complete order classification has been formally verified in Lean 4.",
+        "announce_type": "replace-cross",
+        "categories": [
+          "eess.SY",
+          "cs.SY",
+          "math.DS",
+          "math.OC"
+        ],
+        "announced_at": "2027-01-01T00:00:00-05:00",
+        "abstract_url": "https://arxiv.org/abs/2612.43486",
+        "pdf_url": "https://arxiv.org/pdf/2612.43486"
+      },
+      "analysis": {
+        "priority": "LOW PRIORITY",
+        "confidence": "high",
+        "relevance_note": "Robust transfer-function synthesis for interval polynomials is a control-theory classification rather than a central profile result.",
+        "tldr": "",
+        "problem": "",
+        "main_result": "",
+        "methods": [],
+        "context": "",
+        "keywords": []
+      },
+      "analysis_status": "ok",
+      "analysis_error": null,
+      "followed_authors": []
+    }
+  ],
+  "counts": {
+    "HIGH PRIORITY": 12,
+    "RELATED / POSSIBLY INTERESTING": 18,
+    "LOW PRIORITY": 19
+  },
+  "source_inputs": [
+    {
+      "schema_version": 1,
+      "source_url": "https://rss.arxiv.org/rss/math.DS",
+      "category": "math.DS",
+      "fetched_at": "2027-01-01T07:57:28.643308Z",
+      "feed_published_at": "2027-01-01T00:00:00-05:00",
+      "feed_build_at": "2027-01-01T05:35:55Z",
+      "feed_date": "2027-01-01",
+      "sha256": "8ab49d1df694bd260a6ee913cf4b678ae71bf51c52a8981c36dc03dfbbf79110",
+      "byte_length": 117366,
+      "capture_run_url": null
+    }
+  ]
+}
